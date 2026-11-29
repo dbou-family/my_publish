@@ -666,6 +666,7 @@
       { id: 'boulangerie', name: 'Boulangerie', emoji: '🥖', bg: '#fffbeb', color: '#92400e' },
       { id: 'cremerie', name: 'Produits Laitiers & Œufs', emoji: '🧀', bg: '#eff6ff', color: '#1e40af' },
       { id: 'boucherie-poisson', name: 'Boucherie & Poissonnerie', emoji: '🥩', bg: '#fef2f2', color: '#991b1b' },
+      { id: 'epicerie-asiatique', name: 'Produits asiatiques', emoji: '🍜', bg: '#fff7ed', color: '#9a3412' },
       { id: 'epicerie-salee', name: 'Épicerie Salée', emoji: '🍝', bg: '#f5f3ff', color: '#5b21b6' },
       { id: 'epicerie-sucree', name: 'Épicerie Sucrée', emoji: '🍫', bg: '#fdf2f8', color: '#9d174d' },
       { id: 'boissons', name: 'Boissons', emoji: '🥤', bg: '#ecfeff', color: '#155e75' },
@@ -678,6 +679,7 @@
       'boulangerie': ['pain', 'baguette', 'croissant', 'brioche', 'pain au chocolat', 'chocolatine', 'pain de mie', 'wrap', 'tortilla', 'pita', 'cake'],
       'cremerie': ['lait', 'beurre', 'yaourt', 'fromage', 'gruyère', 'emmental', 'camembert', 'chèvre', 'mozzarella', 'crème', 'œuf', 'oeuf', 'oeufs', 'œufs', 'skyr', 'kefir'],
       'boucherie-poisson': ['poulet', 'boeuf', 'bœuf', 'porc', 'steak', 'jambon', 'lardon', 'saucisse', 'viande', 'saumon', 'thon', 'cabillaud', 'crevette', 'poisson', 'dinde', 'agneau'],
+      'epicerie-asiatique': ['wasabi', 'sauce soja', 'sauce soya', 'sauce teriyaki', 'miso', 'nori', 'algue', 'ramen', 'soba', 'udon', 'panko', 'vinaigre de riz', 'nouilles de riz', 'vermicelle de riz'],
       'epicerie-salee': ['pâte', 'pâtes', 'riz', 'semoule', 'lentille', 'pois chiche', 'farine', 'huile', 'vinaigre', 'sel', 'poivre', 'sauce', 'coulis', 'moutarde', 'mayonnaise', 'conserve', 'olive', 'bouillon', 'épice'],
       'epicerie-sucree': ['sucre', 'chocolat', 'biscuit', 'gâteau', 'gateau', 'miel', 'confiture', 'pâte à tartiner', 'nutella', 'céréale', 'cereale', 'compote', 'bonbon', 'farine'],
       'boissons': ['eau', 'jus', 'nectar', 'smoothie', 'soda', 'café', 'cafe', 'thé', 'the', 'vin', 'bière', 'biere', 'sirop', 'limonade', 'lait d\'amande', 'combucha'],
@@ -772,8 +774,10 @@
         const result = await response.json().catch(() => ({}));
         if (!response.ok) throw new Error(result.error || `Lecture impossible (${response.status}).`);
         shoppingFileSha = result.sha || null;
+        let categoryChanged = false;
         if (shoppingFileSha) {
-          state.items = result.items;
+          state.items = normalizeShoppingItems(result.items);
+          categoryChanged = state.items.some((item, index) => item.category !== result.items[index]?.category);
           state.initialTotal = Number(result.initialTotal) || state.items.length;
           localStorage.setItem(STORAGE_KEY, JSON.stringify({ items: state.items, initialTotal: Math.max(state.initialTotal, state.items.length), sha: shoppingFileSha }));
           render();
@@ -783,6 +787,7 @@
           await persistShoppingList();
         }
         shoppingSyncEnabled = true;
+        if (categoryChanged) scheduleShoppingSync();
       } catch (error) {
         shoppingSyncEnabled = false;
         setShoppingSyncStatus(error.message || 'Synchronisation GitHub impossible', true);
@@ -819,6 +824,12 @@
       return null;
     }
 
+    function normalizeShoppingItems(items) {
+      return items.map(item => detectCategory(item.name || '') === 'epicerie-asiatique'
+        ? { ...item, category: 'epicerie-asiatique' }
+        : item);
+    }
+
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
         items: state.items,
@@ -833,7 +844,7 @@
         const raw = localStorage.getItem(STORAGE_KEY);
         if (raw) {
           const parsed = JSON.parse(raw);
-          state.items = Array.isArray(parsed.items) ? parsed.items : [];
+          state.items = normalizeShoppingItems(Array.isArray(parsed.items) ? parsed.items : []);
           state.initialTotal = typeof parsed.initialTotal === 'number' ? parsed.initialTotal : state.items.length;
           shoppingFileSha = parsed.sha || shoppingFileSha;
         }

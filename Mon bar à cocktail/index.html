@@ -905,6 +905,7 @@
         // Modal Détails
         function missingShoppingCategory(name) {
             const key = tokens(name);
+            if (key.some(token => ['wasabi', 'miso', 'nori', 'ramen', 'soba', 'udon', 'panko', 'soja', 'soya', 'teriyaki'].includes(token))) return 'epicerie-asiatique';
             if (key.some(token => ['citron', 'lime', 'orange', 'menthe', 'ananas', 'fraise'].includes(token))) return 'fruits-legumes';
             if (key.some(token => ['sucre', 'miel', 'orgeat'].includes(token))) return 'epicerie-sucree';
             if (key.some(token => ['sel', 'poivre', 'bitters', 'angostura'].includes(token))) return 'epicerie-salee';
