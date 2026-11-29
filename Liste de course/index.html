@@ -603,7 +603,6 @@
         <a class="btn-ghost" href="../index.html">← Retour au sommaire</a>
         <span id="shoppingSyncStatus" class="subtitle" role="status" aria-live="polite">Connexion à GitHub…</span>
         <button type="button" class="btn-ghost" id="btnSync" title="Synchroniser maintenant">↻ Synchroniser</button>
-        <button type="button" class="btn-ghost" id="btnExample">✨ Exemple</button>
         <button type="button" class="btn-ghost btn-danger-ghost" id="btnClear">🗑️ Vider</button>
       </div>
     </header>
@@ -687,20 +686,6 @@
       'hygiene-entretien': ['savon', 'shampoing', 'gel douche', 'dentifrice', 'papier toilette', 'essuie-tout', 'lessive', 'liquide vaisselle', 'éponge', 'sac poubelle', 'déodorant', 'crème hydratante']
     };
 
-    const SAMPLE_ITEMS = [
-      { id: 's1', name: 'Avocats mûrs', qty: '3', category: 'fruits-legumes' },
-      { id: 's2', name: 'Tomates cerises', qty: '500g', category: 'fruits-legumes' },
-      { id: 's3', name: 'Baguette tradition', qty: '2', category: 'boulangerie' },
-      { id: 's4', name: 'Œufs plein air', qty: 'x12', category: 'cremerie' },
-      { id: 's5', name: 'Yaourts nature', qty: 'x8', category: 'cremerie' },
-      { id: 's6', name: 'Filets de poulet', qty: '600g', category: 'boucherie-poisson' },
-      { id: 's7', name: 'Pâtes fusilli', qty: '500g', category: 'epicerie-salee' },
-      { id: 's8', name: 'Huile d’olive vierge extra', qty: '1L', category: 'epicerie-salee' },
-      { id: 's9', name: 'Chocolat noir 70%', qty: '2 tablettes', category: 'epicerie-sucree' },
-      { id: 's10', name: 'Eau pétillante', qty: '6x1L', category: 'boissons' },
-      { id: 's11', name: 'Liquide vaisselle', qty: '1', category: 'hygiene-entretien' }
-    ];
-
     const STORAGE_KEY = 'mes_courses_moderne_v1';
     const SHOPPING_API = new URL('../api/shopping-list', window.location.href).toString();
 
@@ -723,7 +708,6 @@
       progressLabel: document.getElementById('progressLabel'),
       progressStats: document.getElementById('progressStats'),
       progressFill: document.getElementById('progressFill'),
-      btnExample: document.getElementById('btnExample'),
       btnClear: document.getElementById('btnClear'),
       toast: document.getElementById('toast'),
       toastText: document.getElementById('toastText'),
@@ -970,12 +954,9 @@
           <div class="empty-state">
             <div class="empty-icon">🛍️</div>
             <div class="empty-title">Aucune course en attente</div>
-            <p class="empty-desc">Ajoutez des articles ci-dessus ou chargez une liste exemple pour tester le tri par rayon.</p>
-            <button type="button" class="btn-ghost" id="emptyExampleBtn">✨ Charger une liste exemple</button>
+            <p class="empty-desc">Ajoutez des articles ci-dessus pour commencer.</p>
           </div>
         `;
-        const emptyBtn = document.getElementById('emptyExampleBtn');
-        if (emptyBtn) emptyBtn.addEventListener('click', loadExample);
         return;
       }
 
@@ -1030,17 +1011,6 @@
 
     function render() {
       renderList();
-    }
-
-    function loadExample() {
-      state.items = SAMPLE_ITEMS.map(item => ({
-        ...item,
-        id: `${item.id}_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`
-      }));
-      state.initialTotal = state.items.length;
-      state.filter = 'all';
-      saveState();
-      render();
     }
 
     /* Événements */
@@ -1122,8 +1092,6 @@
     });
 
     els.toastUndo.addEventListener('click', undoDelete);
-
-    els.btnExample.addEventListener('click', loadExample);
 
     els.btnSync.addEventListener('click', () => {
       if (shoppingSyncEnabled) {
