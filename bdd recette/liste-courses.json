@@ -1,0 +1,17 @@
+{
+  "items": [
+    {
+      "id": "item_1795969027950_yfn2b",
+      "name": "7Up",
+      "qty": "100 ml",
+      "category": "boissons"
+    },
+    {
+      "id": "item_1795969027957_rmdx2",
+      "name": "Citron jaune",
+      "qty": "0,2 unité(s)",
+      "category": "fruits-legumes"
+    }
+  ],
+  "initialTotal": 2
+}
