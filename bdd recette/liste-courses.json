@@ -1,11 +1,4 @@
 {
-  "items": [
-    {
-      "id": "item_1795974215431_jxriq",
-      "name": "7Up",
-      "qty": "100 ml",
-      "category": "boissons"
-    }
-  ],
+  "items": [],
   "initialTotal": 4
 }
