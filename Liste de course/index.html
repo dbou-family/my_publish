@@ -85,6 +85,9 @@
 
     .header-actions {
       display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
       gap: 8px;
     }
 
@@ -598,6 +601,8 @@
       </div>
       <div class="header-actions">
         <a class="btn-ghost" href="../index.html">← Retour au sommaire</a>
+        <span id="shoppingSyncStatus" class="subtitle" role="status" aria-live="polite">Connexion à GitHub…</span>
+        <button type="button" class="btn-ghost" id="btnSync" title="Synchroniser maintenant">↻ Synchroniser</button>
         <button type="button" class="btn-ghost" id="btnExample">✨ Exemple</button>
         <button type="button" class="btn-ghost btn-danger-ghost" id="btnClear">🗑️ Vider</button>
       </div>
@@ -695,6 +700,7 @@
     ];
 
     const STORAGE_KEY = 'mes_courses_moderne_v1';
+    const SHOPPING_API = new URL('../api/shopping-list', window.location.href).toString();
 
     let state = {
       items: [],
@@ -719,10 +725,68 @@
       btnClear: document.getElementById('btnClear'),
       toast: document.getElementById('toast'),
       toastText: document.getElementById('toastText'),
+      shoppingSyncStatus: document.getElementById('shoppingSyncStatus'),
+      btnSync: document.getElementById('btnSync'),
       toastUndo: document.getElementById('toastUndo')
     };
 
     let manualCategoryOverride = false;
+    let shoppingFileSha = null;
+    let shoppingSyncEnabled = false;
+    let shoppingSyncTimer = null;
+    let shoppingSyncQueue = Promise.resolve();
+
+    function setShoppingSyncStatus(message, isError = false) {
+      els.shoppingSyncStatus.textContent = message;
+      els.shoppingSyncStatus.style.color = isError ? '#dc2626' : '#15803d';
+    }
+
+    async function persistShoppingList() {
+      const payload = { items: state.items, initialTotal: Math.max(state.initialTotal, state.items.length) };
+      if (shoppingFileSha) payload.sha = shoppingFileSha;
+      const response = await fetch(SHOPPING_API, {
+        method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload)
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || `Échec de la synchronisation (${response.status}).`);
+      shoppingFileSha = result.sha || null;
+      setShoppingSyncStatus('Synchronisé avec GitHub');
+    }
+
+    function scheduleShoppingSync() {
+      if (!shoppingSyncEnabled) return;
+      setShoppingSyncStatus('Synchronisation…');
+      clearTimeout(shoppingSyncTimer);
+      shoppingSyncTimer = setTimeout(() => {
+        shoppingSyncQueue = shoppingSyncQueue.then(persistShoppingList).catch(error => {
+          setShoppingSyncStatus(error.message || 'Synchronisation GitHub impossible', true);
+        });
+      }, 600);
+    }
+
+    async function loadShoppingListFromGitHub() {
+      setShoppingSyncStatus('Connexion à GitHub…');
+      try {
+        const response = await fetch(SHOPPING_API);
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(result.error || `Lecture impossible (${response.status}).`);
+        shoppingFileSha = result.sha || null;
+        if (shoppingFileSha) {
+          state.items = result.items;
+          state.initialTotal = Number(result.initialTotal) || state.items.length;
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({ items: state.items, initialTotal: Math.max(state.initialTotal, state.items.length) }));
+          render();
+          setShoppingSyncStatus('Synchronisé avec GitHub');
+        } else {
+          shoppingSyncEnabled = true;
+          await persistShoppingList();
+        }
+        shoppingSyncEnabled = true;
+      } catch (error) {
+        shoppingSyncEnabled = false;
+        setShoppingSyncStatus(error.message || 'Synchronisation GitHub impossible', true);
+      }
+    }
 
     function initSelect() {
       els.categorySelect.innerHTML = CATEGORIES.map(
@@ -748,6 +812,7 @@
         items: state.items,
         initialTotal: Math.max(state.initialTotal, state.items.length)
       }));
+      scheduleShoppingSync();
     }
 
     function loadState() {
@@ -1022,6 +1087,17 @@
 
     els.btnExample.addEventListener('click', loadExample);
 
+    els.btnSync.addEventListener('click', () => {
+      if (shoppingSyncEnabled) {
+        clearTimeout(shoppingSyncTimer);
+        shoppingSyncQueue = shoppingSyncQueue.then(persistShoppingList).catch(error => {
+          setShoppingSyncStatus(error.message || 'Synchronisation GitHub impossible', true);
+        });
+      } else {
+        loadShoppingListFromGitHub();
+      }
+    });
+
     els.btnClear.addEventListener('click', () => {
       if (state.items.length === 0) return;
       if (confirm('Voulez-vous vraiment vider toute votre liste de courses ?')) {
@@ -1036,6 +1112,7 @@
     initSelect();
     loadState();
     render();
+    loadShoppingListFromGitHub();
   </script>
 </body>
 </html>
