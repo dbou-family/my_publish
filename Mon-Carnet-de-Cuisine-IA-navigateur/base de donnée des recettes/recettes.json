@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T09:16:12.431Z",
+  "updatedAt": "2026-11-29T09:16:16.692Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -2865,7 +2865,7 @@
         "Laisser reposer au frais 1 h"
       ],
       "favorite": true,
-      "weekend": false,
+      "weekend": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:59.123Z"
     },
