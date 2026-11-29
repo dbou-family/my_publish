@@ -680,7 +680,7 @@
       'boucherie-poisson': ['poulet', 'boeuf', 'bœuf', 'porc', 'steak', 'jambon', 'lardon', 'saucisse', 'viande', 'saumon', 'thon', 'cabillaud', 'crevette', 'poisson', 'dinde', 'agneau'],
       'epicerie-salee': ['pâte', 'pâtes', 'riz', 'semoule', 'lentille', 'pois chiche', 'farine', 'huile', 'vinaigre', 'sel', 'poivre', 'sauce', 'coulis', 'moutarde', 'mayonnaise', 'conserve', 'olive', 'bouillon', 'épice'],
       'epicerie-sucree': ['sucre', 'chocolat', 'biscuit', 'gâteau', 'gateau', 'miel', 'confiture', 'pâte à tartiner', 'nutella', 'céréale', 'cereale', 'compote', 'bonbon', 'farine'],
-      'boissons': ['eau', 'jus', 'soda', 'café', 'cafe', 'thé', 'the', 'vin', 'bière', 'biere', 'sirop', 'limonade', 'lait d\'amande', 'combucha'],
+      'boissons': ['eau', 'jus', 'nectar', 'smoothie', 'soda', 'café', 'cafe', 'thé', 'the', 'vin', 'bière', 'biere', 'sirop', 'limonade', 'lait d\'amande', 'combucha'],
       'surgeles': ['glace', 'sorbet', 'pizza surgelée', 'frites', 'petits pois', 'légumes surgelés', 'poisson pané', 'surgelé'],
       'hygiene-entretien': ['savon', 'shampoing', 'gel douche', 'dentifrice', 'papier toilette', 'essuie-tout', 'lessive', 'liquide vaisselle', 'éponge', 'sac poubelle', 'déodorant', 'crème hydratante']
     };
@@ -797,6 +797,17 @@
 
     function detectCategory(text) {
       const normalized = text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+      // Les boissons sont testées en premier, sur mots entiers,
+      // pour que « jus d'orange » aille dans Boissons et non dans Fruits.
+      for (const word of KEYWORDS['boissons']) {
+        const cleanWord = word.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        const escaped = cleanWord.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        if (new RegExp(`(^|[^a-z0-9])${escaped}($|[^a-z0-9])`).test(normalized)) {
+          return 'boissons';
+        }
+      }
+
       for (const [catId, words] of Object.entries(KEYWORDS)) {
         for (const word of words) {
           const cleanWord = word.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
