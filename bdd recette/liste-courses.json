@@ -1,4 +1,11 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "item_1795974754193_9cm4a",
+      "name": "wasabi",
+      "qty": "",
+      "category": "fruits-legumes"
+    }
+  ],
   "initialTotal": 4
 }
