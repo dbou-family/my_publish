@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T09:15:41.122Z",
+  "updatedAt": "2026-11-29T09:16:12.431Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -2827,13 +2827,13 @@
     },
     {
       "id": "imp1795269116123_57",
-      "name": "Crêpes",
+      "name": "Crepes",
       "category": "Dessert",
       "time": 70,
       "servings": 6,
-      "difficulty": "",
+      "difficulty": "Facile",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Crepes_dsc07085.jpg/960px-Crepes_dsc07085.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "farine",
@@ -2865,17 +2865,9 @@
         "Laisser reposer au frais 1 h"
       ],
       "favorite": true,
+      "weekend": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:59.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "David Monniaux",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
-      "imageLicense": "CC BY-SA 3.0",
-      "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Crepes dsc07085",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:50:59.123Z"
     },
     {
       "id": "imp1795269116123_58",
