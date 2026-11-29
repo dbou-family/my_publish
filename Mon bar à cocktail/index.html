@@ -183,6 +183,12 @@
         </div>
     </main>
 
+    <!-- Pop-up confirmation liste de courses -->
+    <div id="shoppingPop" class="flex items-center gap-3 fixed bottom-6 left-1/2 -translate-x-1/2 z-[90] max-w-[calc(100%-2rem)] rounded-xl border border-emerald-400/40 bg-slate-900/95 px-5 py-3 text-sm font-semibold text-emerald-200 shadow-xl transition duration-300 opacity-0 translate-y-2 pointer-events-none" role="status" aria-live="polite">
+        <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-500 text-slate-950" aria-hidden="true">✓</span>
+        <span id="shoppingPopText"></span>
+    </div>
+
     <!-- Modal Détails Recette -->
     <div id="detailModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
         <div class="bg-slate-900 border border-slate-800 rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl animate-in fade-in zoom-in duration-150">
@@ -211,13 +217,13 @@
                     </div>
                 </section>
                 <div>
-                    <h3 class="text-xs uppercase tracking-wider text-slate-400 font-bold mb-3">Ingrédients</h3>
-                    <ul id="detailIngredients" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-slate-300"></ul>
-                    <div id="missingIngredientsActions" class="hidden mt-3 rounded-xl border border-amber-500/20 bg-amber-500/5 p-3">
-                        <p id="missingIngredientsSummary" class="text-sm text-amber-100"></p>
-                        <button id="addMissingToShoppingList" type="button" onclick="addMissingIngredientsToShoppingList()" class="mt-3 px-4 py-2 bg-amber-500 hover:bg-amber-400 text-slate-950 rounded-lg text-sm font-bold">Ajouter les ingrédients manquants à ma liste de courses</button>
-                        <p id="shoppingListFeedback" class="hidden mt-2 text-sm text-emerald-300" role="status" aria-live="polite"></p>
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="text-xs uppercase tracking-wider text-slate-400 font-bold">Ingrédients</h3>
+                        <button id="addMissingToShoppingList" type="button" onclick="addMissingIngredientsToShoppingList()" class="hidden h-10 w-10 flex items-center justify-center rounded-lg border transition" aria-label="Ajouter les ingrédients manquants à ma liste de courses">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                        </button>
                     </div>
+                    <ul id="detailIngredients" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-slate-300"></ul>
                 </div>
                 <div>
                     <h3 class="text-xs uppercase tracking-wider text-slate-400 font-bold mb-2">Préparation</h3>
@@ -905,18 +911,51 @@
             return 'boissons';
         }
 
+        function readShoppingList() {
+            try {
+                const state = JSON.parse(localStorage.getItem('mes_courses_moderne_v1') || '{}');
+                if (state && Array.isArray(state.items)) return state;
+            } catch {}
+            return { items: [], initialTotal: 0 };
+        }
+
+        // Caddy rouge = ingrédients manquants à envoyer ; vert = tous déjà dans la liste de courses.
+        function refreshShoppingCartButton(recipe) {
+            const button = document.getElementById('addMissingToShoppingList');
+            const missing = guestMode || !recipe ? [] : analyserRecette(recipe).manquants;
+            button.classList.toggle('hidden', missing.length === 0);
+            if (!missing.length) return;
+            const listState = readShoppingList();
+            const sent = missing.every(ingredient => {
+                const name = parseRecipeIngredient(ingredient).name.trim();
+                return !name || listState.items.some(item => tokens(item.name || '').join(' ') === tokens(name).join(' '));
+            });
+            button.classList.toggle('text-emerald-400', sent);
+            button.classList.toggle('border-emerald-500/50', sent);
+            button.classList.toggle('bg-emerald-500/15', sent);
+            button.classList.toggle('text-rose-500', !sent);
+            button.classList.toggle('border-rose-500/50', !sent);
+            button.classList.toggle('bg-rose-500/15', !sent);
+            const label = sent ? 'Ingrédients déjà dans la liste de courses' : 'Ajouter les ingrédients manquants à ma liste de courses';
+            button.title = label;
+            button.setAttribute('aria-label', label);
+        }
+
+        let shoppingPopTimer;
+        function showShoppingPop(message) {
+            const pop = document.getElementById('shoppingPop');
+            document.getElementById('shoppingPopText').textContent = message;
+            pop.classList.remove('opacity-0', 'translate-y-2');
+            clearTimeout(shoppingPopTimer);
+            shoppingPopTimer = setTimeout(() => pop.classList.add('opacity-0', 'translate-y-2'), 2600);
+        }
+
         function addMissingIngredientsToShoppingList() {
             if (guestMode || !selectedGuestRecipe) return;
             const missing = analyserRecette(selectedGuestRecipe).manquants;
             if (!missing.length) return;
             const storageKey = 'mes_courses_moderne_v1';
-            let listState;
-            try {
-                listState = JSON.parse(localStorage.getItem(storageKey) || '{}');
-                if (!listState || !Array.isArray(listState.items)) listState = { items: [], initialTotal: 0 };
-            } catch {
-                listState = { items: [], initialTotal: 0 };
-            }
+            const listState = readShoppingList();
             let added = 0;
             missing.forEach(ingredient => {
                 const parsed = parseRecipeIngredient(ingredient);
@@ -928,9 +967,10 @@
             });
             listState.initialTotal = Math.max(Number(listState.initialTotal) || 0, listState.items.length);
             localStorage.setItem(storageKey, JSON.stringify(listState));
-            const feedback = document.getElementById('shoppingListFeedback');
-            feedback.textContent = added ? `${added} ingrédient${added > 1 ? 's ajoutés' : ' ajouté'} à votre liste de courses.` : 'Tous les ingrédients manquants sont déjà dans votre liste.';
-            feedback.classList.remove('hidden');
+            refreshShoppingCartButton(selectedGuestRecipe);
+            showShoppingPop(added
+                ? `${added} ingrédient${added > 1 ? 's ajoutés' : ' ajouté'} à votre liste de courses`
+                : 'Ces ingrédients sont déjà dans votre liste de courses');
         }
 
         function openDetailModal(id) {
@@ -955,12 +995,7 @@
                 li.innerHTML = `<span class="h-1.5 w-1.5 rounded-full ${ingredientDisponible(ing, pantry) ? 'bg-emerald-500' : 'bg-rose-500'}" title="${ingredientDisponible(ing, pantry) ? 'Disponible dans le bar' : 'Non disponible dans le bar'}"></span> ${ing}`;
                 ingList.appendChild(li);
             });
-            const missingActions = document.getElementById('missingIngredientsActions');
-            missingActions.classList.toggle('hidden', guestMode || missingIngredients.length === 0);
-            document.getElementById('missingIngredientsSummary').textContent = missingIngredients.length
-                ? `${missingIngredients.length} ingrédient${missingIngredients.length > 1 ? 's manquants' : ' manquant'} dans votre bar : ${missingIngredients.map(nomIngredient).join(', ')}.`
-                : '';
-            document.getElementById('shoppingListFeedback').classList.add('hidden');
+            refreshShoppingCartButton(recipe);
 
             document.getElementById('detailInstructions').textContent = recipe.instructions;
             document.getElementById('recipePreferences').classList.toggle('hidden', Boolean(recipe.isSimpleAlcohol));
