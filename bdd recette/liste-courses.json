@@ -1,17 +1,71 @@
 {
   "items": [
     {
-      "id": "item_1795969027950_yfn2b",
-      "name": "7Up",
-      "qty": "100 ml",
+      "id": "s1_1795971165877_94ec",
+      "name": "Avocats mûrs",
+      "qty": "3",
+      "category": "fruits-legumes"
+    },
+    {
+      "id": "s2_1795971165877_nzkx",
+      "name": "Tomates cerises",
+      "qty": "500g",
+      "category": "fruits-legumes"
+    },
+    {
+      "id": "s3_1795971165877_ymiw",
+      "name": "Baguette tradition",
+      "qty": "2",
+      "category": "boulangerie"
+    },
+    {
+      "id": "s4_1795971165877_f91k",
+      "name": "Œufs plein air",
+      "qty": "x12",
+      "category": "cremerie"
+    },
+    {
+      "id": "s5_1795971165877_yqzf",
+      "name": "Yaourts nature",
+      "qty": "x8",
+      "category": "cremerie"
+    },
+    {
+      "id": "s6_1795971165877_d4ix",
+      "name": "Filets de poulet",
+      "qty": "600g",
+      "category": "boucherie-poisson"
+    },
+    {
+      "id": "s7_1795971165877_4hpq",
+      "name": "Pâtes fusilli",
+      "qty": "500g",
+      "category": "epicerie-salee"
+    },
+    {
+      "id": "s8_1795971165877_60cq",
+      "name": "Huile d’olive vierge extra",
+      "qty": "1L",
+      "category": "epicerie-salee"
+    },
+    {
+      "id": "s9_1795971165877_nx5e",
+      "name": "Chocolat noir 70%",
+      "qty": "2 tablettes",
+      "category": "epicerie-sucree"
+    },
+    {
+      "id": "s10_1795971165877_i8nm",
+      "name": "Eau pétillante",
+      "qty": "6x1L",
       "category": "boissons"
     },
     {
-      "id": "item_1795969027957_rmdx2",
-      "name": "Citron jaune",
-      "qty": "0,2 unité(s)",
-      "category": "fruits-legumes"
+      "id": "s11_1795971165877_wqf0",
+      "name": "Liquide vaisselle",
+      "qty": "1",
+      "category": "hygiene-entretien"
     }
   ],
-  "initialTotal": 2
+  "initialTotal": 11
 }
