@@ -5,12 +5,6 @@
       "name": "7Up",
       "qty": "100 ml",
       "category": "boissons"
-    },
-    {
-      "id": "item_1795974224236_kajy6",
-      "name": "Orange",
-      "qty": "1 unité(s)",
-      "category": "fruits-legumes"
     }
   ],
   "initialTotal": 4
