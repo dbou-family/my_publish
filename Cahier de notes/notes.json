@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T07:02:10.072Z",
+  "updatedAt": "2026-11-29T08:55:51.068Z",
   "notes": [
     {
       "id": 1795764263908,
@@ -19,6 +19,12 @@
       "text": "Cré une appli pour me dire quand est-ce qu'il va geler l'ami pour mettre la pompe de la piscine  S.",
       "cat": "appli",
       "date": "29/11/2026 08:02:09"
+    },
+    {
+      "id": 1795942550229,
+      "text": "Des flotteurs pour la piscine à ne pas oublier",
+      "cat": "oublier",
+      "date": "29/11/2026 09:55:50"
     }
   ]
 }
