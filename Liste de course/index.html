@@ -750,6 +750,7 @@
       const result = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(result.error || `Échec de la synchronisation (${response.status}).`);
       shoppingFileSha = result.sha || null;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ items: state.items, initialTotal: payload.initialTotal, sha: shoppingFileSha }));
       setShoppingSyncStatus('Synchronisé avec GitHub');
     }
 
@@ -774,7 +775,7 @@
         if (shoppingFileSha) {
           state.items = result.items;
           state.initialTotal = Number(result.initialTotal) || state.items.length;
-          localStorage.setItem(STORAGE_KEY, JSON.stringify({ items: state.items, initialTotal: Math.max(state.initialTotal, state.items.length) }));
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({ items: state.items, initialTotal: Math.max(state.initialTotal, state.items.length), sha: shoppingFileSha }));
           render();
           setShoppingSyncStatus('Synchronisé avec GitHub');
         } else {
@@ -810,7 +811,8 @@
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
         items: state.items,
-        initialTotal: Math.max(state.initialTotal, state.items.length)
+        initialTotal: Math.max(state.initialTotal, state.items.length),
+        sha: shoppingFileSha
       }));
       scheduleShoppingSync();
     }
@@ -822,6 +824,7 @@
           const parsed = JSON.parse(raw);
           state.items = Array.isArray(parsed.items) ? parsed.items : [];
           state.initialTotal = typeof parsed.initialTotal === 'number' ? parsed.initialTotal : state.items.length;
+          shoppingFileSha = parsed.sha || shoppingFileSha;
         }
       } catch (e) {
         state.items = [];
@@ -1113,6 +1116,12 @@
     loadState();
     render();
     loadShoppingListFromGitHub();
+    window.addEventListener('storage', event => {
+      if (event.key !== STORAGE_KEY) return;
+      loadState();
+      render();
+      setShoppingSyncStatus('Liste mise à jour depuis le bar');
+    });
   </script>
 </body>
 </html>

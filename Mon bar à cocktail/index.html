@@ -950,28 +950,90 @@
             shoppingPopTimer = setTimeout(() => pop.classList.add('opacity-0', 'translate-y-2'), 2600);
         }
 
-        function addMissingIngredientsToShoppingList() {
+        const SHOPPING_LIST_API = new URL('../api/shopping-list', window.location.href).toString();
+        async function fetchShoppingList() {
+            const response = await fetch(SHOPPING_LIST_API);
+            const data = await response.json().catch(() => ({}));
+            if (!response.ok) throw new Error(data.error || `Lecture GitHub impossible (${response.status}).`);
+            return data;
+        }
+        async function writeShoppingList(listState, sha) {
+            const response = await fetch(SHOPPING_LIST_API, {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ items: listState.items, initialTotal: Math.max(Number(listState.initialTotal) || 0, listState.items.length), ...(sha ? { sha } : {}) })
+            });
+            const data = await response.json().catch(() => ({}));
+            if (!response.ok) throw Object.assign(new Error(data.error || `Écriture GitHub impossible (${response.status}).`), { status: response.status });
+            return data;
+        }
+
+        async function addMissingIngredientsToShoppingList() {
             if (guestMode || !selectedGuestRecipe) return;
             const missing = analyserRecette(selectedGuestRecipe).manquants;
             if (!missing.length) return;
             const storageKey = 'mes_courses_moderne_v1';
-            const listState = readShoppingList();
-            let added = 0;
-            missing.forEach(ingredient => {
-                const parsed = parseRecipeIngredient(ingredient);
-                const name = parsed.name.trim();
-                if (!name || listState.items.some(item => tokens(item.name || '').join(' ') === tokens(name).join(' '))) return;
-                const qty = parsed.amount ? `${parsed.amount} ${parsed.unit === 'unite' ? 'unité(s)' : parsed.unit}` : '';
-                listState.items.push({ id: `item_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`, name, qty, category: missingShoppingCategory(name) });
-                added++;
-            });
-            listState.initialTotal = Math.max(Number(listState.initialTotal) || 0, listState.items.length);
-            localStorage.setItem(storageKey, JSON.stringify(listState));
-            refreshShoppingCartButton(selectedGuestRecipe);
-            showShoppingPop(added
-                ? `${added} ingrédient${added > 1 ? 's ajoutés' : ' ajouté'} à votre liste de courses`
-                : 'Ces ingrédients sont déjà dans votre liste de courses');
+            const button = document.getElementById('addMissingToShoppingList');
+            button.disabled = true;
+            try {
+                const localState = readShoppingList();
+                let remote = await fetchShoppingList();
+                // If local changes are based on the current GitHub version, keep them before adding the recipe items.
+                const baseItems = !remote.sha || localState.sha === remote.sha ? localState.items : remote.items;
+                let listState = { items: baseItems.map(item => ({ ...item })), initialTotal: remote.initialTotal };
+                const addMissing = () => {
+                    let added = 0;
+                    missing.forEach(ingredient => {
+                        const parsed = parseRecipeIngredient(ingredient);
+                        const name = parsed.name.trim();
+                        if (!name || listState.items.some(item => tokens(item.name || '').join(' ') === tokens(name).join(' '))) return;
+                        const qty = parsed.amount ? `${parsed.amount} ${parsed.unit === 'unite' ? 'unité(s)' : parsed.unit}` : '';
+                        listState.items.push({ id: `item_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`, name, qty, category: missingShoppingCategory(name) });
+                        added++;
+                    });
+                    return added;
+                };
+                let added = addMissing();
+                if (!added) {
+                    listState.initialTotal = Math.max(Number(listState.initialTotal) || 0, listState.items.length);
+                    localStorage.setItem(storageKey, JSON.stringify({ ...listState, sha: remote.sha || null }));
+                    refreshShoppingCartButton(selectedGuestRecipe);
+                    showShoppingPop('Ces ingrédients sont déjà dans votre liste de courses');
+                    return;
+                }
+                let result;
+                try {
+                    result = await writeShoppingList(listState, remote.sha);
+                } catch (error) {
+                    if (error.status !== 409) throw error;
+                    remote = await fetchShoppingList();
+                    listState = { items: remote.items.map(item => ({ ...item })), initialTotal: remote.initialTotal };
+                    added = addMissing();
+                    if (!added) {
+                        listState.initialTotal = Math.max(Number(listState.initialTotal) || 0, listState.items.length);
+                        localStorage.setItem(storageKey, JSON.stringify({ ...listState, sha: remote.sha || null }));
+                        refreshShoppingCartButton(selectedGuestRecipe);
+                        showShoppingPop('Ces ingrédients sont déjà dans votre liste de courses');
+                        return;
+                    }
+                    result = await writeShoppingList(listState, remote.sha);
+                }
+                listState.initialTotal = Math.max(Number(listState.initialTotal) || 0, listState.items.length);
+                localStorage.setItem(storageKey, JSON.stringify({ ...listState, sha: result.sha || null }));
+                refreshShoppingCartButton(selectedGuestRecipe);
+                showShoppingPop(added
+                    ? `${added} ingrédient${added > 1 ? 's ajoutés' : ' ajouté'} et synchronisé${added > 1 ? 's' : ''} avec GitHub`
+                    : 'Ces ingrédients sont déjà dans votre liste de courses');
+            } catch (error) {
+                showShoppingPop(`Synchronisation impossible : ${error.message}`);
+            } finally {
+                button.disabled = false;
+            }
         }
+
+        window.addEventListener('storage', event => {
+            if (event.key === 'mes_courses_moderne_v1') refreshShoppingCartButton(selectedGuestRecipe);
+        });
 
         function openDetailModal(id) {
             if (guestMode && !barIsOpen) return;
