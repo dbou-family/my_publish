@@ -927,6 +927,7 @@
       for (const item of state.items) {
         counts[item.category] = (counts[item.category] || 0) + 1;
       }
+      const allRaysCount = state.items.filter(item => item.category !== 'epicerie-asiatique').length;
 
       if (state.filter !== 'all' && !counts[state.filter]) {
         state.filter = 'all';
@@ -934,7 +935,7 @@
 
       const pills = [
         `<button type="button" class="filter-pill ${state.filter === 'all' ? 'active' : ''}" data-filter="all">
-          Tous les rayons <span class="pill-count">${state.items.length}</span>
+          Tous les rayons <span class="pill-count">${allRaysCount}</span>
         </button>`
       ];
 
@@ -980,8 +981,20 @@
 
       const activeCategories = CATEGORIES.filter(cat => {
         if (state.filter !== 'all' && cat.id !== state.filter) return false;
+        if (state.filter === 'all' && cat.id === 'epicerie-asiatique') return false;
         return state.items.some(item => item.category === cat.id);
       });
+
+      if (state.filter === 'all' && activeCategories.length === 0 && state.items.some(item => item.category === 'epicerie-asiatique')) {
+        els.categoriesContainer.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-icon">🍜</div>
+            <div class="empty-title">Aucune course dans les autres rayons</div>
+            <p class="empty-desc">Les produits asiatiques sont disponibles dans leur filtre dédié.</p>
+          </div>
+        `;
+        return;
+      }
 
       els.categoriesContainer.innerHTML = activeCategories.map(cat => {
         const catItems = state.items.filter(item => item.category === cat.id);
