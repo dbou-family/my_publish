@@ -728,7 +728,7 @@
     }
 
     async function persistShoppingList() {
-      const payload = { items: state.items, initialTotal: Math.max(state.initialTotal, state.items.length) };
+      const payload = { items: state.items, initialTotal: Math.max(state.initialTotal, countMainItems()) };
       if (shoppingFileSha) payload.sha = shoppingFileSha;
       const response = await fetch(SHOPPING_API, {
         method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload)
@@ -762,8 +762,8 @@
         if (shoppingFileSha) {
           state.items = normalizeShoppingItems(result.items);
           categoryChanged = state.items.some((item, index) => item.category !== result.items[index]?.category);
-          state.initialTotal = Number(result.initialTotal) || state.items.length;
-          localStorage.setItem(STORAGE_KEY, JSON.stringify({ items: state.items, initialTotal: Math.max(state.initialTotal, state.items.length), sha: shoppingFileSha }));
+          state.initialTotal = Number(result.initialTotal) || countMainItems();
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({ items: state.items, initialTotal: Math.max(state.initialTotal, countMainItems()), sha: shoppingFileSha }));
           render();
           setShoppingSyncStatus('Synchronisé avec GitHub');
         } else {
@@ -817,7 +817,7 @@
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
         items: state.items,
-        initialTotal: Math.max(state.initialTotal, state.items.length),
+        initialTotal: Math.max(state.initialTotal, countMainItems()),
         sha: shoppingFileSha
       }));
       scheduleShoppingSync();
@@ -829,7 +829,7 @@
         if (raw) {
           const parsed = JSON.parse(raw);
           state.items = normalizeShoppingItems(Array.isArray(parsed.items) ? parsed.items : []);
-          state.initialTotal = typeof parsed.initialTotal === 'number' ? parsed.initialTotal : state.items.length;
+          state.initialTotal = typeof parsed.initialTotal === 'number' ? parsed.initialTotal : countMainItems();
           shoppingFileSha = parsed.sha || shoppingFileSha;
         }
       } catch (e) {
@@ -886,8 +886,13 @@
       showToast(`« ${removed.name} » supprimé`, removed);
     }
 
+    // Les produits asiatiques ont leur propre filtre : ils ne comptent pas dans la progression.
+    function countMainItems() {
+      return state.items.filter(item => item.category !== 'epicerie-asiatique').length;
+    }
+
     function renderProgress() {
-      const remaining = state.items.length;
+      const remaining = countMainItems();
       const totalBase = Math.max(state.initialTotal, remaining);
       const boughtCount = Math.max(0, totalBase - remaining);
       const pct = totalBase === 0 ? 0 : Math.round((boughtCount / totalBase) * 100);
@@ -1045,8 +1050,8 @@
         category
       });
 
-      if (state.items.length > state.initialTotal) {
-        state.initialTotal = state.items.length;
+      if (countMainItems() > state.initialTotal) {
+        state.initialTotal = countMainItems();
       }
 
       saveState();
