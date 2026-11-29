@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T07:01:53.363Z",
+  "updatedAt": "2026-11-29T07:02:10.072Z",
   "notes": [
     {
       "id": 1795764263908,
@@ -13,6 +13,12 @@
       "text": "Les courses ajoute  Pour uniquement les les achats asiatiques",
       "cat": "appli",
       "date": "29/11/2026 08:01:04"
+    },
+    {
+      "id": 1795935729428,
+      "text": "Cré une appli pour me dire quand est-ce qu'il va geler l'ami pour mettre la pompe de la piscine  S.",
+      "cat": "appli",
+      "date": "29/11/2026 08:02:09"
     }
   ]
 }
