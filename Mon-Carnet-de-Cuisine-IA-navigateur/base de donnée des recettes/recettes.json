@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T16:04:48.037Z",
+  "updatedAt": "2026-11-30T12:08:28.181Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -393,7 +393,7 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:51:48.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216612
     },
     {
@@ -432,7 +432,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:47.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216612
     },
     {
@@ -879,7 +879,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:39.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216613
     },
     {
@@ -1284,7 +1284,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:33.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216624
     },
     {
@@ -1390,7 +1390,7 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:51:31.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216626
     },
     {
@@ -1415,7 +1415,7 @@
       "favorite": true,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:30.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216627
     },
     {
@@ -1549,7 +1549,7 @@
       "steps": [],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:27.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216633
     },
     {
@@ -1799,7 +1799,7 @@
       "favorite": true,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:23.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216636
     },
     {
@@ -1858,7 +1858,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:21.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216640
     },
     {
@@ -1959,7 +1959,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:19.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216645
     },
     {
@@ -2442,7 +2442,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:09.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216646
     },
     {
@@ -2986,7 +2986,7 @@
       "favorite": false,
       "rating": 4,
       "createdAt": "2026-11-21T13:50:56.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216647
     },
     {
@@ -3279,7 +3279,7 @@
       "favorite": false,
       "rating": 4,
       "createdAt": "2026-11-21T13:50:49.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216652
     },
     {
@@ -3326,7 +3326,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:50:48.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216655
     },
     {
@@ -3369,7 +3369,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:50:47.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216655
     },
     {
@@ -3404,7 +3404,7 @@
       "favorite": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:46.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216660
     },
     {
@@ -3493,7 +3493,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:44.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216662
     },
     {
@@ -3768,7 +3768,7 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:50:39.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216663
     },
     {
@@ -4003,7 +4003,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:50:34.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216667
     },
     {
@@ -4119,7 +4119,7 @@
       "steps": [],
       "favorite": false,
       "createdAt": "2026-11-21T13:50:32.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216668
     },
     {
@@ -4318,7 +4318,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:29.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216670
     },
     {
@@ -4492,7 +4492,7 @@
       "favorite": true,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:50:26.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216673
     },
     {
@@ -4546,7 +4546,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:25.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216673
     },
     {
@@ -6107,7 +6107,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:55.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216675
     },
     {
@@ -6491,7 +6491,7 @@
       "favorite": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:47.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216683
     },
     {
@@ -6510,7 +6510,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:46.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216676
     },
     {
@@ -6558,7 +6558,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:45.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216684
     },
     {
@@ -7368,7 +7368,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:49:33.123Z",
       "sourceUrl": "https://www.meilleurduchef.com/fr/recette/paris-brest.html",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216686
     },
     {
@@ -7581,7 +7581,7 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:49:29.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216690
     },
     {
@@ -7682,7 +7682,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:27.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216692
     },
     {
@@ -7852,7 +7852,7 @@
       "favorite": true,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:49:23.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216695
     },
     {
@@ -8046,7 +8046,7 @@
       "favorite": true,
       "rating": 4,
       "createdAt": "2026-11-21T13:49:19.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216701
     },
     {
@@ -8345,7 +8345,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:49:12.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216701
     },
     {
@@ -8362,7 +8362,7 @@
       "favorite": false,
       "rating": 2.5,
       "createdAt": "2026-11-21T13:49:11.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216700
     },
     {
@@ -8469,7 +8469,7 @@
       "favorite": false,
       "rating": 3,
       "createdAt": "2026-11-21T13:49:09.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216710
     },
     {
@@ -8802,7 +8802,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:49:02.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216710
     },
     {
@@ -9009,7 +9009,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:48:58.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216709
     },
     {
@@ -9418,7 +9418,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:48:48.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216712
     },
     {
@@ -9469,7 +9469,7 @@
       "favorite": true,
       "rating": 4,
       "createdAt": "2026-11-21T13:48:47.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216719
     },
     {
@@ -9657,7 +9657,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:48:42.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216714
     },
     {
@@ -9882,7 +9882,7 @@
       "favorite": true,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:36.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216722
     },
     {
@@ -9964,7 +9964,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:34.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216722
     },
     {
@@ -10002,7 +10002,7 @@
       "favorite": false,
       "rating": 4,
       "createdAt": "2026-11-21T13:48:33.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216727
     },
     {
@@ -10167,7 +10167,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:48:31.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216729
     },
     {
@@ -10203,7 +10203,7 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:48:30.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216730
     },
     {
@@ -10426,7 +10426,7 @@
       "favorite": true,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:26.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216732
     },
     {
@@ -10626,7 +10626,7 @@
       "steps": [],
       "favorite": true,
       "createdAt": "2026-11-21T13:48:22.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216733
     },
     {
@@ -10964,7 +10964,7 @@
       "favorite": false,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:16.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216736
     },
     {
@@ -11023,7 +11023,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:15.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216737
     },
     {
@@ -11326,7 +11326,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:09.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216739
     },
     {
@@ -11497,7 +11497,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:05.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1795969216741
     },
     {
