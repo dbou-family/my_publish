@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T19:12:25.633Z",
+  "updatedAt": "2026-12-01T06:47:16.825Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -11102,11 +11102,11 @@
       "id": "imp1795269116123_223",
       "name": "Temperature sonde",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Sonde_de_temp%C3%A9rature_de_la_Cyana_dans_des_chemin%C3%A9es_de_sulfure_%28Ifremer_00532-64404%29.jpg/960px-Sonde_de_temp%C3%A9rature_de_la_Cyana_dans_des_chemin%C3%A9es_de_sulfure_%28Ifremer_00532-64404%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqcfuIzroxNJWRRma5nVTedLdAJ3x0C144GD6CjBVsJA&s=10",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [],
       "steps": [
         "Rôti 65 degré très bien",
@@ -11116,16 +11116,8 @@
         "Poulet 73"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:48:13.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "null",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sonde_de_temp%C3%A9rature_de_la_Cyana_dans_des_chemin%C3%A9es_de_sulfure_(Ifremer_00532-64404).jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sonde_de_temp%C3%A9rature_de_la_Cyana_dans_des_chemin%C3%A9es_de_sulfure_(Ifremer_00532-64404).jpg",
-      "imageLicense": "CC BY 4.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Sonde de température de la Cyana dans des cheminées de sulfure (Ifremer 00532-64404)",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "createdAt": "2026-11-21T13:48:13.123Z"
     },
     {
       "id": "imp1795269116123_224",
