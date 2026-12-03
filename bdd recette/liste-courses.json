@@ -11,6 +11,54 @@
       "name": "wasabi",
       "qty": "",
       "category": "epicerie-asiatique"
+    },
+    {
+      "id": "item_1796332977789_safll",
+      "name": "ail pelées",
+      "qty": "200 g",
+      "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796332977790_lfmq2",
+      "name": "vinaigre de vin blanc",
+      "qty": "20 cl",
+      "category": "boissons"
+    },
+    {
+      "id": "item_1796332977790_4ikgg",
+      "name": "vin blanc sec",
+      "qty": "20 cl",
+      "category": "boissons"
+    },
+    {
+      "id": "item_1796332977790_s56kw",
+      "name": "sel ou sel fin",
+      "qty": "1 c. à c.",
+      "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796332977790_10kxe",
+      "name": "Huile d'olive",
+      "qty": "Non précisée",
+      "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1796332977790_spo3k",
+      "name": "Feuille de basilic",
+      "qty": "Non précisée",
+      "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796332977790_5he9o",
+      "name": "Persil haché",
+      "qty": "Non précisée",
+      "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796332977790_l8a44",
+      "name": "échalote",
+      "qty": "1",
+      "category": "epicerie-salee"
     }
   ],
   "initialTotal": 10
