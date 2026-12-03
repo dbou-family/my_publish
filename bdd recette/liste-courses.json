@@ -1,35 +1,4 @@
 {
-  "items": [
-    {
-      "id": "item_1796328244405_wytsz",
-      "name": "frites",
-      "qty": "",
-      "category": "divers"
-    },
-    {
-      "id": "item_1796328356463_lsag3",
-      "name": "pomme",
-      "qty": "",
-      "category": "fruits-legumes"
-    },
-    {
-      "id": "item_1796329000513_autjh",
-      "name": "lingette soupline",
-      "qty": "",
-      "category": "hygiene-entretien"
-    },
-    {
-      "id": "item_1796329712751_0eice",
-      "name": "poires",
-      "qty": "",
-      "category": "fruits-legumes"
-    },
-    {
-      "id": "item_1796329972303_uh3o2",
-      "name": "haché",
-      "qty": "",
-      "category": "epicerie-salee"
-    }
-  ],
-  "initialTotal": 5
+  "items": [],
+  "initialTotal": 0
 }
