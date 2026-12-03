@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T09:09:41.651Z",
+  "updatedAt": "2026-12-03T21:06:34.463Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -2960,13 +2960,13 @@
     },
     {
       "id": "imp1795269116123_60",
-      "name": "Croissant pate feiillete",
+      "name": "Croissant pate feuillete",
       "category": "Boulangerie",
       "time": 30,
-      "servings": 0,
-      "difficulty": "",
+      "servings": 4,
+      "difficulty": "Facile",
       "image": "",
-      "description": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "pâte feuilletée",
@@ -2984,10 +2984,10 @@
         "enfourner les croissants à 180° pendant 15 minutes"
       ],
       "favorite": false,
+      "weekend": false,
       "rating": 4,
       "createdAt": "2026-11-21T13:50:56.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1796375042248
+      "imageSearchState": "pending"
     },
     {
       "id": "imp1795269116123_61",
