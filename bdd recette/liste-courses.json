@@ -1,11 +1,4 @@
 {
-  "items": [
-    {
-      "id": "item_1796327569771_x04su",
-      "name": "wasabi",
-      "qty": "",
-      "category": "epicerie-asiatique"
-    }
-  ],
+  "items": [],
   "initialTotal": 1
 }
