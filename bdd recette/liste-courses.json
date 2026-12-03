@@ -13,12 +13,6 @@
       "category": "epicerie-asiatique"
     },
     {
-      "id": "item_1796332977789_safll",
-      "name": "ail pelées",
-      "qty": "200 g",
-      "category": "epicerie-salee"
-    },
-    {
       "id": "item_1796332977790_lfmq2",
       "name": "vinaigre de vin blanc",
       "qty": "20 cl",
@@ -65,12 +59,6 @@
       "name": "ail",
       "qty": "2 gousses",
       "category": "epicerie-salee"
-    },
-    {
-      "id": "item_1796333158860_9ro1p",
-      "name": "jaune d'oeuf",
-      "qty": "1",
-      "category": "cremerie"
     }
   ],
   "initialTotal": 14
