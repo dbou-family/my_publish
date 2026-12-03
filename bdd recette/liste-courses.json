@@ -23,18 +23,6 @@
       "name": "vin blanc sec",
       "qty": "20 cl",
       "category": "boissons"
-    },
-    {
-      "id": "item_1796333158860_tqpa4",
-      "name": "huile",
-      "qty": "7,5 cl",
-      "category": "epicerie-salee"
-    },
-    {
-      "id": "item_1796333158860_f64ns",
-      "name": "ail",
-      "qty": "2 gousses",
-      "category": "epicerie-salee"
     }
   ],
   "initialTotal": 14
