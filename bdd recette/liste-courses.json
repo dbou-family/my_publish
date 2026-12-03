@@ -1,4 +1,11 @@
 {
-  "items": [],
-  "initialTotal": 0
+  "items": [
+    {
+      "id": "item_1796328244405_wytsz",
+      "name": "frites",
+      "qty": "",
+      "category": "divers"
+    }
+  ],
+  "initialTotal": 1
 }
