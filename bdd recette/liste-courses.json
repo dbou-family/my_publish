@@ -17,7 +17,13 @@
       "name": "lingette soupline",
       "qty": "",
       "category": "hygiene-entretien"
+    },
+    {
+      "id": "item_1796329712751_0eice",
+      "name": "poires",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 3
+  "initialTotal": 4
 }
