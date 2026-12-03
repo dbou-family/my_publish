@@ -23,7 +23,13 @@
       "name": "poires",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1796329972303_uh3o2",
+      "name": "haché",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 4
+  "initialTotal": 5
 }
