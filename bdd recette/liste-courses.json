@@ -11,6 +11,12 @@
       "name": "pomme",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1796329000513_autjh",
+      "name": "lingette soupline",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
   "initialTotal": 3
