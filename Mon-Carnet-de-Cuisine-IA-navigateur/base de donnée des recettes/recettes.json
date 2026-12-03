@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T09:08:02.974Z",
+  "updatedAt": "2026-12-03T09:08:07.192Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -10597,7 +10597,7 @@
         "Plier et faire.cuire les bords pour souder"
       ],
       "favorite": true,
-      "weekend": false,
+      "weekend": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:23.123Z"
     },
