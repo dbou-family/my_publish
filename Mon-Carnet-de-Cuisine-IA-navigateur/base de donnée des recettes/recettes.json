@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T09:04:04.753Z",
+  "updatedAt": "2026-12-03T09:07:30.483Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -10555,54 +10555,51 @@
       "id": "imp1795269116123_213",
       "name": "Tacos",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tacos_-_al_pastor%2C_pollo_and_a_sunkist.jpg/960px-Tacos_-_al_pastor%2C_pollo_and_a_sunkist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
-          "Galette de blé",
-          "Non précisée"
+          "4 Galette de blé",
+          "à votre goût"
         ],
         [
           "Sauce au choix  burger ketchup harissa",
-          "Non précisée"
+          "à votre goût"
         ],
         [
-          "Fromage burger",
-          "Non précisée"
+          "8 Fromage burger",
+          "à votre goût"
         ],
         [
-          "Viande cordon bleu.poulet.viande",
-          "Non précisée"
+          "4 Viande cordon bleu.poulet.viande",
+          "à votre goût"
         ],
         [
-          "Frites",
-          "Non précisée"
+          "1kg Frites",
+          "à votre goût"
         ],
         [
-          "Sauce fromagere",
-          "Non précisée"
-        ],
-        [
-          "Plier et faire.cuire les bords pour souder",
-          "Non précisée"
+          "Sauce fromagere  voir autre recette",
+          "à votre goût"
         ]
       ],
-      "steps": [],
+      "steps": [
+        "Mettre dans l'ordre",
+        "Galette de blé",
+        "Sauce au choix",
+        "Fromage burger",
+        "Viande",
+        "Frites",
+        "Sauce fromagère",
+        "Plier et faire.cuire les bords pour souder"
+      ],
       "favorite": true,
+      "weekend": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:23.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Paul Bailey",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tacos_-_al_pastor,_pollo_and_a_sunkist.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Tacos_-_al_pastor,_pollo_and_a_sunkist.jpg",
-      "imageLicense": "CC BY-SA 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Tacos - al pastor, pollo and a sunkist",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:48:23.123Z"
     },
     {
       "id": "imp1795269116123_214",
