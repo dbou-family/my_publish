@@ -59,7 +59,31 @@
       "name": "échalote",
       "qty": "1",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796333158860_tqpa4",
+      "name": "huile",
+      "qty": "7,5 cl",
+      "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796333158860_f64ns",
+      "name": "ail",
+      "qty": "2 gousses",
+      "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796333158860_9ro1p",
+      "name": "jaune d'oeuf",
+      "qty": "1",
+      "category": "cremerie"
+    },
+    {
+      "id": "item_1796333158861_c9d2m",
+      "name": "une pointe de citron",
+      "qty": "Non précisée",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 10
+  "initialTotal": 14
 }
