@@ -1,4 +1,11 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "item_1796328179717_5jqqd",
+      "name": "pommes",
+      "qty": "",
+      "category": "divers"
+    }
+  ],
   "initialTotal": 1
 }
