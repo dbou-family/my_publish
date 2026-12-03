@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T09:08:43.332Z",
+  "updatedAt": "2026-12-03T09:09:41.651Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -9938,7 +9938,7 @@
       "time": 30,
       "servings": 4,
       "difficulty": "Facile",
-      "image": "",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDAOcAo2kWVyWQGHXnHgsJvvYrVeBZgZwGkHXeX3SjrA&s=10",
       "description": "Sauce pour tacos et tacos",
       "ingredients": [
         [
@@ -9964,9 +9964,7 @@
       "favorite": true,
       "weekend": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:34.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1796375321280
+      "createdAt": "2026-11-21T13:48:34.123Z"
     },
     {
       "id": "imp1795269116123_203",
