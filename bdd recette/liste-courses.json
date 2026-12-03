@@ -71,12 +71,6 @@
       "name": "jaune d'oeuf",
       "qty": "1",
       "category": "cremerie"
-    },
-    {
-      "id": "item_1796333158861_c9d2m",
-      "name": "une pointe de citron",
-      "qty": "Non précisée",
-      "category": "fruits-legumes"
     }
   ],
   "initialTotal": 14
