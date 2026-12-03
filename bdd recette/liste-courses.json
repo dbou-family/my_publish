@@ -5,7 +5,13 @@
       "name": "frites",
       "qty": "",
       "category": "divers"
+    },
+    {
+      "id": "item_1796328356463_lsag3",
+      "name": "pomme",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 1
+  "initialTotal": 2
 }
