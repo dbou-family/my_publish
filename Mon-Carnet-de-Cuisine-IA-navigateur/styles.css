@@ -81,3 +81,4 @@ body{background:#f5f5f0;color:#252c25;letter-spacing:.005em}
 @media(max-width:700px){.weekend-button{min-height:34px;padding:6px 9px}}
 
 .search-clear{border:0;background:none;color:#8d877d;font:20px/1 'DM Sans',sans-serif;padding:0 3px;cursor:pointer}.search-clear:hover{color:var(--terracotta)}.search-clear:focus-visible{outline:2px solid var(--olive);outline-offset:2px;border-radius:3px}
+.ingredient-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.ingredient-heading h3{margin:0}.ingredient-heading .small-action{white-space:nowrap}.ingredient-heading .small-action:disabled{opacity:.45;cursor:not-allowed}
