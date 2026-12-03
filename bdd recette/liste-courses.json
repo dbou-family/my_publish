@@ -1,4 +1,11 @@
 {
-  "items": [],
-  "initialTotal": 0
+  "items": [
+    {
+      "id": "item_1796328219615_uitcl",
+      "name": "wasabie",
+      "qty": "",
+      "category": "epicerie-asiatique"
+    }
+  ],
+  "initialTotal": 1
 }
