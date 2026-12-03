@@ -5,7 +5,13 @@
       "name": "lingette soupline",
       "qty": "",
       "category": "hygiene-entretien"
+    },
+    {
+      "id": "item_1796330092782_qizws",
+      "name": "wasabi",
+      "qty": "",
+      "category": "epicerie-asiatique"
     }
   ],
-  "initialTotal": 1
+  "initialTotal": 2
 }
