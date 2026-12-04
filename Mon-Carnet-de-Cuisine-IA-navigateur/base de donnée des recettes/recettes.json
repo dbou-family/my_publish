@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T19:36:13.566Z",
+  "updatedAt": "2026-12-04T19:36:58.456Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -9935,9 +9935,9 @@
       "id": "imp1795269116123_202",
       "name": "Sauce fromagere",
       "category": "Sauce",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
       "image": "",
       "description": "Sauce pour tacos et tacos",
       "ingredients": [
@@ -9962,10 +9962,10 @@
         "Mettre le tout dans une casserole et faire fondre pour obtenir la sauce"
       ],
       "favorite": true,
+      "weekend": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:34.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1796499316696
+      "imageSearchState": "pending"
     },
     {
       "id": "imp1795269116123_203",
