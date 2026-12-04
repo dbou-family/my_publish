@@ -11,6 +11,12 @@
       "name": "wasabi",
       "qty": "",
       "category": "epicerie-asiatique"
+    },
+    {
+      "id": "item_1796367075362_q8cfq",
+      "name": "café papa",
+      "qty": "",
+      "category": "boissons"
     }
   ],
   "initialTotal": 3
