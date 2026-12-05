@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T08:17:04.914Z",
+  "updatedAt": "2026-12-05T08:17:45.122Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -5602,13 +5602,13 @@
     },
     {
       "id": "imp1795269116123_113",
-      "name": "Lardon ou Bacon fumé à chaud fait maison",
+      "name": "Lardon fait maison",
       "category": "Charcuterie",
       "time": 270,
       "servings": 1,
       "difficulty": "Facile",
-      "image": "https://www.bloc-notes-culinaire.com/data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
-      "description": "pour une pointrine de 1.2kg laisser 4 jours maxi",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrwj3RZgcYuRnlC90hNfWT-XQxoBHDIToy1FxR2vI0RA&s=10",
+      "description": "Pour une pointrine de 1.2kg laisser 4 jours maxi",
       "ingredients": [
         [
           "poitrine de porc",
