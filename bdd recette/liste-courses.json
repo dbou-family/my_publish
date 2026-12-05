@@ -95,7 +95,13 @@
       "name": "dentifrice",
       "qty": "",
       "category": "hygiene-entretien"
+    },
+    {
+      "id": "item_1796462120761_95je7",
+      "name": "Brocolis",
+      "qty": "",
+      "category": "surgeles"
     }
   ],
-  "initialTotal": 16
+  "initialTotal": 17
 }
