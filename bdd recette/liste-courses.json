@@ -71,7 +71,13 @@
       "name": "pain de mie",
       "qty": "",
       "category": "boulangerie"
+    },
+    {
+      "id": "item_1796459495513_c82nb",
+      "name": "haricots blanc",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 12
+  "initialTotal": 13
 }
