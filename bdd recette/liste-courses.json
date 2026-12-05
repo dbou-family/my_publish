@@ -83,6 +83,12 @@
       "name": "steak haché",
       "qty": "",
       "category": "surgeles"
+    },
+    {
+      "id": "item_1796460030818_bukbu",
+      "name": "wasabi",
+      "qty": "",
+      "category": "epicerie-asiatique"
     }
   ],
   "initialTotal": 15
