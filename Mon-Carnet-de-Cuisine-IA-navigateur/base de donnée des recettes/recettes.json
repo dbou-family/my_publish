@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T07:57:15.632Z",
+  "updatedAt": "2026-12-05T07:58:19.511Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -10599,7 +10599,7 @@
         "Souder"
       ],
       "favorite": true,
-      "weekend": false,
+      "weekend": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:23.123Z"
     },
