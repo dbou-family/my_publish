@@ -107,9 +107,15 @@
       "name": "Salade",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1796475889641_n7es2",
+      "name": "Gruyere",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 18,
+  "initialTotal": 19,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
