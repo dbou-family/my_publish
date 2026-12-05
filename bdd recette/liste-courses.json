@@ -101,9 +101,15 @@
       "name": "Brocolis",
       "qty": "",
       "category": "surgeles"
+    },
+    {
+      "id": "item_1796475839029_o8o7x",
+      "name": "Salade",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 17,
+  "initialTotal": 18,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
