@@ -35,7 +35,13 @@
       "name": "calamar",
       "qty": "",
       "category": "surgeles"
+    },
+    {
+      "id": "item_1796459383619_x6skm",
+      "name": "haricots verts",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 6
+  "initialTotal": 7
 }
