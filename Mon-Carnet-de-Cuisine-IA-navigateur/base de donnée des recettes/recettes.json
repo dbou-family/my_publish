@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T19:37:14.810Z",
+  "updatedAt": "2026-12-05T07:55:29.232Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -10564,7 +10564,7 @@
       "ingredients": [
         [
           "Galette de blé",
-          "Non précisée"
+          "4"
         ],
         [
           "Sauce au choix  burger ketchup harissa",
@@ -10572,26 +10572,34 @@
         ],
         [
           "Fromage burger",
-          "Non précisée"
+          "8"
         ],
         [
           "Viande cordon bleu.poulet.viande",
-          "Non précisée"
+          "4"
         ],
         [
           "Frites",
-          "Non précisée"
+          "1kg"
         ],
         [
           "Sauce fromagere",
-          "Non précisée"
+          "pour 4"
         ],
         [
           "Plier et faire.cuire les bords pour souder",
           "Non précisée"
         ]
       ],
-      "steps": [],
+      "steps": [
+        "Galette",
+        "Fromage à fondre",
+        "Sauce",
+        "Cordons bleus",
+        "Frites",
+        "Sauce fromagère",
+        "Souder"
+      ],
       "favorite": true,
       "weekend": false,
       "rating": 5,
