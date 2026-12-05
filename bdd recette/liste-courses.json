@@ -83,7 +83,13 @@
       "name": "haricots vert",
       "qty": "",
       "category": "surgeles"
+    },
+    {
+      "id": "item_1796459744182_06qlf",
+      "name": "steak haché",
+      "qty": "",
+      "category": "surgeles"
     }
   ],
-  "initialTotal": 14
+  "initialTotal": 15
 }
