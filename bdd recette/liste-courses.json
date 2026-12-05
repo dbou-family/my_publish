@@ -113,9 +113,15 @@
       "name": "Gruyere",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1796479413549_lccw9",
+      "name": "Gants",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
-  "initialTotal": 19,
+  "initialTotal": 20,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
