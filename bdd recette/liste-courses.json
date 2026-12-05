@@ -11,6 +11,12 @@
       "name": "wasabi",
       "qty": "",
       "category": "epicerie-asiatique"
+    },
+    {
+      "id": "item_1796482812817_lg5ne",
+      "name": "Pop",
+      "qty": "",
+      "category": "boissons"
     }
   ],
   "initialTotal": 20,
