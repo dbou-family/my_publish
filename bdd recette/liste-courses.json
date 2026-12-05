@@ -103,5 +103,24 @@
       "category": "surgeles"
     }
   ],
-  "initialTotal": 17
+  "initialTotal": 17,
+  "categoryMappings": {
+    "brosse a dents": "hygiene-entretien",
+    "calamar": "surgeles",
+    "riz": "epicerie-salee",
+    "oeufs": "cremerie",
+    "beurre": "cremerie",
+    "pain de mie": "boulangerie",
+    "haricots blanc": "epicerie-salee",
+    "flageolet": "epicerie-salee",
+    "poisson pane": "surgeles",
+    "cafe papa": "epicerie-sucree",
+    "haricots vert": "surgeles",
+    "steak hache": "surgeles",
+    "wasabi": "epicerie-asiatique",
+    "lingette soupline": "hygiene-entretien",
+    "lait entier": "cremerie",
+    "dentifrice": "hygiene-entretien",
+    "brocolis": "surgeles"
+  }
 }
