@@ -47,7 +47,13 @@
       "name": "steak haché",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1796459434886_yr0d0",
+      "name": "riz",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 8
+  "initialTotal": 9
 }
