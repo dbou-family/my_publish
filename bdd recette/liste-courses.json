@@ -83,7 +83,13 @@
       "name": "flageolet",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796459580050_9kukz",
+      "name": "poisson pané",
+      "qty": "",
+      "category": "surgeles"
     }
   ],
-  "initialTotal": 14
+  "initialTotal": 15
 }
