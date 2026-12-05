@@ -83,7 +83,13 @@
       "name": "poisson pané",
       "qty": "",
       "category": "surgeles"
+    },
+    {
+      "id": "item_1796459671268_qx8mz",
+      "name": "café papa",
+      "qty": "",
+      "category": "epicerie-sucree"
     }
   ],
-  "initialTotal": 14
+  "initialTotal": 15
 }
