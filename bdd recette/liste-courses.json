@@ -41,7 +41,13 @@
       "name": "haricots verts",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1796459431949_kbfsn",
+      "name": "steak haché",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 7
+  "initialTotal": 8
 }
