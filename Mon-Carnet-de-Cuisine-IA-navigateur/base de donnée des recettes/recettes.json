@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T08:18:22.999Z",
+  "updatedAt": "2026-12-05T08:19:40.278Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -5615,28 +5615,8 @@
           "1 kg"
         ],
         [
-          "ou 1 kg de longe de porc",
-          "Non précisée"
-        ],
-        [
-          "Saumure américain",
-          "Non précisée"
-        ],
-        [
-          "sel fin",
-          "60 g"
-        ],
-        [
-          "sucre cassonade",
-          "100 g"
-        ],
-        [
-          "ou 100 g de sirop d'érable",
-          "Non précisée"
-        ],
-        [
           "Saumure francaise",
-          "Non précisée"
+          "à votre goût"
         ],
         [
           "sel fin",
@@ -5653,18 +5633,6 @@
         [
           "quatre-épices",
           "2 g"
-        ],
-        [
-          "QS de baies de genièvre",
-          "Non précisée"
-        ],
-        [
-          "PM de thym",
-          "Non précisée"
-        ],
-        [
-          "PM de laurier pulvérisé",
-          "Non précisée"
         ]
       ],
       "steps": [
