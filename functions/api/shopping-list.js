@@ -57,14 +57,14 @@ export async function onRequest({ request, env }) {
     const currentResponse = await github(fileUrl, token);
 
     if (request.method === 'GET') {
-      if (currentResponse.status === 404) return json({ sha: null, items: [], initialTotal: 0 });
+      if (currentResponse.status === 404) return json({ sha: null, items: [], initialTotal: 0, categoryMappings: {} });
       if (!currentResponse.ok) return json({ error: (await githubError(currentResponse, 'Lecture GitHub impossible')).message }, 502);
       const file = await currentResponse.json();
       if (!file.content) return json({ error: 'Le fichier distant est vide ou trop volumineux.' }, 502);
       const bytes = Uint8Array.from(atob(file.content.replace(/\s/g, '')), c => c.charCodeAt(0));
       const data = JSON.parse(new TextDecoder().decode(bytes));
       if (!data || !Array.isArray(data.items)) return json({ error: 'Le fichier distant ne contient pas une liste de courses valide.' }, 502);
-      return json({ sha: file.sha, items: data.items, initialTotal: Number(data.initialTotal) || data.items.length });
+      return json({ sha: file.sha, items: data.items, initialTotal: Number(data.initialTotal) || data.items.length, categoryMappings: data.categoryMappings && typeof data.categoryMappings === 'object' && !Array.isArray(data.categoryMappings) ? data.categoryMappings : {} });
     }
 
     const raw = await request.text();
@@ -72,14 +72,23 @@ export async function onRequest({ request, env }) {
     const input = JSON.parse(raw);
     if (!Array.isArray(input.items)) return json({ error: 'La liste de courses est invalide.' }, 400);
     let currentSha = null;
+    let currentData = {};
     if (currentResponse.ok) {
-      currentSha = (await currentResponse.json()).sha;
+      const currentFile = await currentResponse.json();
+      currentSha = currentFile.sha;
       if (input.sha && input.sha !== currentSha) return json({ error: 'La liste a changé depuis sa dernière lecture. Rechargez-la puis réessayez.' }, 409);
+      if (currentFile.content) {
+        const bytes = Uint8Array.from(atob(currentFile.content.replace(/\s/g, '')), c => c.charCodeAt(0));
+        currentData = JSON.parse(new TextDecoder().decode(bytes));
+      }
     } else if (input.sha) {
       return json({ error: 'La liste a changé depuis sa dernière lecture. Rechargez-la puis réessayez.' }, 409);
     }
 
-    const data = { items: input.items, initialTotal: Math.max(Number(input.initialTotal) || 0, input.items.length) };
+    const categoryMappings = input.categoryMappings && typeof input.categoryMappings === 'object' && !Array.isArray(input.categoryMappings)
+      ? { ...(currentData.categoryMappings || {}), ...input.categoryMappings }
+      : (currentData.categoryMappings || {});
+    const data = { items: input.items, initialTotal: Math.max(Number(input.initialTotal) || 0, input.items.length), categoryMappings };
     const bytes = new TextEncoder().encode(JSON.stringify(data, null, 2));
     let binary = '';
     for (let i = 0; i < bytes.length; i += 0x8000) binary += String.fromCharCode(...bytes.subarray(i, i + 0x8000));

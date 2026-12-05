@@ -602,6 +602,7 @@
       <div class="header-actions">
         <a class="btn-ghost" href="../index.html">← Retour au sommaire</a>
         <span id="shoppingSyncStatus" class="subtitle" role="status" aria-live="polite">Connexion à GitHub…</span>
+        <button type="button" class="btn-ghost" id="btnSaveCategories" title="Mémoriser et synchroniser le rayon de chaque produit">💾 Sauvegarder les rayons</button>
         <button type="button" class="btn-ghost" id="btnSync" title="Synchroniser maintenant">↻ Synchroniser</button>
         <button type="button" class="btn-ghost btn-danger-ghost" id="btnClear">🗑️ Vider</button>
       </div>
@@ -687,6 +688,7 @@
     };
 
     const STORAGE_KEY = 'mes_courses_moderne_v1';
+    const CATEGORY_MEMORY_KEY = 'mes_courses_categories_memorisees_v1';
     const SHOPPING_API = new URL('../api/shopping-list', window.location.href).toString();
 
     let state = {
@@ -709,6 +711,7 @@
       progressStats: document.getElementById('progressStats'),
       progressFill: document.getElementById('progressFill'),
       btnClear: document.getElementById('btnClear'),
+      btnSaveCategories: document.getElementById('btnSaveCategories'),
       toast: document.getElementById('toast'),
       toastText: document.getElementById('toastText'),
       shoppingSyncStatus: document.getElementById('shoppingSyncStatus'),
@@ -728,7 +731,7 @@
     }
 
     async function persistShoppingList() {
-      const payload = { items: state.items, initialTotal: Math.max(state.initialTotal, countMainItems()) };
+      const payload = { items: state.items, initialTotal: Math.max(state.initialTotal, countMainItems()), categoryMappings: getRememberedCategories() };
       if (shoppingFileSha) payload.sha = shoppingFileSha;
       const response = await fetch(SHOPPING_API, {
         method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload)
@@ -760,8 +763,13 @@
         shoppingFileSha = result.sha || null;
         let categoryChanged = false;
         if (shoppingFileSha) {
+          const localMappings = getRememberedCategories();
+          const remoteMappings = result.categoryMappings && typeof result.categoryMappings === 'object' ? result.categoryMappings : {};
+          const mergedMappings = { ...localMappings, ...remoteMappings };
+          categoryChanged = JSON.stringify(localMappings) !== JSON.stringify(mergedMappings);
+          localStorage.setItem(CATEGORY_MEMORY_KEY, JSON.stringify(mergedMappings));
           state.items = normalizeShoppingItems(result.items);
-          categoryChanged = state.items.some((item, index) => item.category !== result.items[index]?.category);
+          categoryChanged = categoryChanged || state.items.some((item, index) => item.category !== result.items[index]?.category);
           state.initialTotal = Number(result.initialTotal) || countMainItems();
           localStorage.setItem(STORAGE_KEY, JSON.stringify({ items: state.items, initialTotal: Math.max(state.initialTotal, countMainItems()), sha: shoppingFileSha }));
           render();
@@ -785,6 +793,8 @@
     }
 
     function detectCategory(text) {
+      const remembered = getRememberedCategories()[normalizeProductName(text)];
+      if (remembered && CATEGORIES.some(cat => cat.id === remembered)) return remembered;
       const normalized = text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
       // Les boissons sont testées en premier, sur mots entiers,
@@ -806,6 +816,35 @@
         }
       }
       return null;
+    }
+
+    function normalizeProductName(name) {
+      return String(name || '').trim().toLocaleLowerCase('fr').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ');
+    }
+
+    function getRememberedCategories() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(CATEGORY_MEMORY_KEY) || '{}');
+        return saved && typeof saved === 'object' && !Array.isArray(saved) ? saved : {};
+      } catch (error) {
+        return {};
+      }
+    }
+
+    function saveCurrentCategories() {
+      const remembered = getRememberedCategories();
+      let savedCount = 0;
+      for (const item of state.items) {
+        const product = normalizeProductName(item.name);
+        if (!product || !CATEGORIES.some(cat => cat.id === item.category)) continue;
+        remembered[product] = item.category;
+        savedCount++;
+      }
+      localStorage.setItem(CATEGORY_MEMORY_KEY, JSON.stringify(remembered));
+      showToast(savedCount
+        ? `${savedCount} attribution${savedCount > 1 ? 's' : ''} mémorisée${savedCount > 1 ? 's' : ''} · synchronisation en cours`
+        : 'Aucun produit à mémoriser', null);
+      if (savedCount) scheduleShoppingSync();
     }
 
     function normalizeShoppingItems(items) {
@@ -1097,6 +1136,7 @@
     });
 
     els.toastUndo.addEventListener('click', undoDelete);
+    els.btnSaveCategories.addEventListener('click', saveCurrentCategories);
 
     els.btnSync.addEventListener('click', () => {
       if (shoppingSyncEnabled) {
