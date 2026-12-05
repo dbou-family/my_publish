@@ -13,12 +13,6 @@
       "category": "epicerie-asiatique"
     },
     {
-      "id": "item_1796367075362_q8cfq",
-      "name": "café papa",
-      "qty": "",
-      "category": "boissons"
-    },
-    {
       "id": "item_1796459335323_fkk2t",
       "name": "brosse a dents",
       "qty": "",
@@ -91,5 +85,5 @@
       "category": "surgeles"
     }
   ],
-  "initialTotal": 15
+  "initialTotal": 14
 }
