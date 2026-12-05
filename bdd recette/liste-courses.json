@@ -95,7 +95,13 @@
       "name": "dentifrice",
       "qty": "",
       "category": "hygiene-entretien"
+    },
+    {
+      "id": "item_1796462095363_z0lva",
+      "name": "Brocolis",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 16
+  "initialTotal": 17
 }
