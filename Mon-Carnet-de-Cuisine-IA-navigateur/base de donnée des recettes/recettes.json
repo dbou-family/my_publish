@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T07:58:19.511Z",
+  "updatedAt": "2026-12-05T07:59:15.085Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -10062,11 +10062,11 @@
       "id": "imp1795269116123_205",
       "name": "saucisson  a cuire",
       "category": "Charcuterie",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6jze5Pv6gkfaprbWhwIjZBBTmo-C8HVAhC4vcu6sSxg&s",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "viande maigre",
@@ -10105,8 +10105,8 @@
           "Non précisée"
         ],
         [
-          "Olives :",
-          "Non précisée"
+          "Olives",
+          ": Non précisée"
         ],
         [
           "0g",
@@ -10145,8 +10145,8 @@
           "1,5 gousse"
         ],
         [
-          "Variante pistache:",
-          "Non précisée"
+          "Variante pistache",
+          ": Non précisée"
         ],
         [
           "pistache",
@@ -10165,9 +10165,8 @@
         "cuisson T4 80 degré pendant 40 minutes"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:48:31.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1796499316701
+      "weekend": false,
+      "createdAt": "2026-11-21T13:48:31.123Z"
     },
     {
       "id": "imp1795269116123_206",
