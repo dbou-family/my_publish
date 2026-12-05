@@ -77,7 +77,13 @@
       "name": "haricots blanc",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796459555497_4mhdp",
+      "name": "flageolet",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 13
+  "initialTotal": 14
 }
