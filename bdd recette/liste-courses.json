@@ -29,7 +29,13 @@
       "name": "dentifrice",
       "qty": "",
       "category": "hygiene-entretien"
+    },
+    {
+      "id": "item_1796459368386_exbeu",
+      "name": "calamar",
+      "qty": "",
+      "category": "surgeles"
     }
   ],
-  "initialTotal": 5
+  "initialTotal": 6
 }
