@@ -17,7 +17,13 @@
       "name": "café papa",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1796459335323_fkk2t",
+      "name": "brosse a dents",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
-  "initialTotal": 3
+  "initialTotal": 4
 }
