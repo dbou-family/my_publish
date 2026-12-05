@@ -31,12 +31,6 @@
       "category": "surgeles"
     },
     {
-      "id": "item_1796459383619_x6skm",
-      "name": "haricots verts",
-      "qty": "",
-      "category": "fruits-legumes"
-    },
-    {
       "id": "item_1796459431949_kbfsn",
       "name": "steak haché",
       "qty": "",
@@ -91,5 +85,5 @@
       "category": "epicerie-sucree"
     }
   ],
-  "initialTotal": 15
+  "initialTotal": 14
 }
