@@ -31,12 +31,6 @@
       "category": "surgeles"
     },
     {
-      "id": "item_1796459431949_kbfsn",
-      "name": "steak haché",
-      "qty": "",
-      "category": "boucherie-poisson"
-    },
-    {
       "id": "item_1796459434886_yr0d0",
       "name": "riz",
       "qty": "",
@@ -91,5 +85,5 @@
       "category": "surgeles"
     }
   ],
-  "initialTotal": 15
+  "initialTotal": 14
 }
