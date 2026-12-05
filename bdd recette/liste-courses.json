@@ -65,7 +65,13 @@
       "name": "beurre",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1796459472093_213fn",
+      "name": "pain de mie",
+      "qty": "",
+      "category": "boulangerie"
     }
   ],
-  "initialTotal": 11
+  "initialTotal": 12
 }
