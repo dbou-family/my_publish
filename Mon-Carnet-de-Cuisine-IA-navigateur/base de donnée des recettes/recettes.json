@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T07:56:50.687Z",
+  "updatedAt": "2026-12-05T07:57:15.632Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -11695,10 +11695,10 @@
       "id": "imp1795269116123_236",
       "name": "WRAP",
       "category": "Boulangerie",
-      "time": 0,
+      "time": 30,
       "servings": 6,
-      "difficulty": "",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Liz_Calnan%2C_Handwoven_wrap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbUicEcTQlyz5oO33z7AvIYr3HWQODNDYVlseS9qxxFg&s=10",
       "description": "WRAP ou pour tacos",
       "ingredients": [
         [
@@ -11726,17 +11726,9 @@
         "Mélanger tous les ingrédients Laisser reposer la pâte 30 minutes Faire des patons de 100 g Étaler en cercle de 25 cm Cuire 20 secondes sur une poêle chaude T10     30 secondes c est trop cuit Pour avoir des wraps souples il faut laisser refroidir sous un linge humide"
       ],
       "favorite": true,
+      "weekend": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:00.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Elizabeth Calnan",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Liz_Calnan,_Handwoven_wrap.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Liz_Calnan,_Handwoven_wrap.jpg",
-      "imageLicense": "FAL",
-      "imageLicenseUrl": "http://artlibre.org/licence/lal/en",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Liz Calnan, Handwoven wrap",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:48:00.123Z"
     },
     {
       "id": "r1795207019791",
