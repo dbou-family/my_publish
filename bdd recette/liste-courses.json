@@ -89,6 +89,12 @@
       "name": "Lait entier",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1796459354834_0g5bb",
+      "name": "dentifrice",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
   "initialTotal": 16
