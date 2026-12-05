@@ -59,7 +59,13 @@
       "name": "oeufs",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1796459467403_7ywsv",
+      "name": "beurre",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 10
+  "initialTotal": 11
 }
