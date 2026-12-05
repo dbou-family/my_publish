@@ -53,7 +53,13 @@
       "name": "riz",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796459438316_zttap",
+      "name": "oeufs",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 9
+  "initialTotal": 10
 }
