@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:24:08.055Z",
+  "updatedAt": "2026-12-08T07:24:25.363Z",
   "notes": [
     {
       "id": 1795764263908,
@@ -19,6 +19,12 @@
       "text": "Des flotteurs pour la piscine à ne pas oublier",
       "cat": "oublier",
       "date": "29/11/2026 09:55:50"
+    },
+    {
+      "id": 1796714664738,
+      "text": "pense à faire un alcool de cacahuète est un alcool d'amande",
+      "cat": "oublier",
+      "date": "08/12/2026 08:24:24"
     }
   ]
 }
