@@ -23,9 +23,15 @@
       "name": "Quenelle",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1796841737793_sxpxs",
+      "name": "Sauce tomate",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 4,
+  "initialTotal": 5,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
