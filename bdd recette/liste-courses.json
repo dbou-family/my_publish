@@ -17,9 +17,15 @@
       "name": "produit vaisselle",
       "qty": "",
       "category": "hygiene-entretien"
+    },
+    {
+      "id": "item_1796841668483_qsmat",
+      "name": "Quenelle",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 3,
+  "initialTotal": 4,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
