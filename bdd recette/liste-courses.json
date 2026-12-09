@@ -11,6 +11,12 @@
       "name": "wasabi",
       "qty": "",
       "category": "epicerie-asiatique"
+    },
+    {
+      "id": "item_1796841462701_mjw2m",
+      "name": "produit vaisselle",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
   "initialTotal": 3,
