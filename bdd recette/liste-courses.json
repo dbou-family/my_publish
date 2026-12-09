@@ -39,6 +39,7 @@
     "dentifrice": "hygiene-entretien",
     "brocolis": "surgeles",
     "salade": "fruits-legumes",
-    "gruyere": "cremerie"
+    "gruyere": "cremerie",
+    "produit vaisselle": "hygiene-entretien"
   }
 }
