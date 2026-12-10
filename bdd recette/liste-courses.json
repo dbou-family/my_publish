@@ -35,6 +35,12 @@
       "name": "poubelle",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796907970574_iq877",
+      "name": "avoine",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
   "initialTotal": 7,
