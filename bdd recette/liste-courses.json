@@ -29,9 +29,15 @@
       "name": "Sauce tomate",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796907970574_iq877",
+      "name": "avoine",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 5,
+  "initialTotal": 6,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
