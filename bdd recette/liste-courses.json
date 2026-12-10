@@ -66,6 +66,8 @@
     "gruyere": "cremerie",
     "produit vaisselle": "hygiene-entretien",
     "quenelle": "boucherie-poisson",
-    "sauce tomate": "epicerie-salee"
+    "sauce tomate": "epicerie-salee",
+    "flocons d'avoine": "epicerie-salee",
+    "sacs poubelle": "hygiene-entretien"
   }
 }
