@@ -35,9 +35,15 @@
       "name": "avoine",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796924088248_vr271",
+      "name": "poubelle",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 6,
+  "initialTotal": 7,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
