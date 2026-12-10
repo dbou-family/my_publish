@@ -35,6 +35,12 @@
       "name": "Flocons d'avoine",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1796927807590_ndkex",
+      "name": "Sacs poubelle",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
   "initialTotal": 7,
