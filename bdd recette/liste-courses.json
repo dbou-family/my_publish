@@ -140,6 +140,17 @@
     "quenelle": "boucherie-poisson",
     "sauce tomate": "epicerie-salee",
     "flocons d'avoine": "epicerie-salee",
-    "sacs poubelle": "hygiene-entretien"
+    "sacs poubelle": "hygiene-entretien",
+    "fromage frais": "cremerie",
+    "pate feuilletee rectangulaire ×2": "boucherie-poisson",
+    "fromage de chevre": "cremerie",
+    "pesto": "epicerie-salee",
+    "noix": "fruits-legumes",
+    "chorizo": "boucherie-poisson",
+    "fromage blanc x2": "cremerie",
+    "yaourts": "cremerie",
+    "carottes": "fruits-legumes",
+    "radis": "fruits-legumes",
+    "chips": "epicerie-salee"
   }
 }
