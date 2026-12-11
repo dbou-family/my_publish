@@ -71,9 +71,15 @@
       "name": "Noix",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1797016968198_2h4ww",
+      "name": "Chorizo",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 12,
+  "initialTotal": 13,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
