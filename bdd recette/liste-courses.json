@@ -113,9 +113,15 @@
       "name": "Knacki",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1797017195250_6w7an",
+      "name": "Flocons d'avoine",
+      "qty": "",
+      "category": "epicerie-sucree"
     }
   ],
-  "initialTotal": 19,
+  "initialTotal": 20,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
