@@ -59,9 +59,15 @@
       "name": "Fromage de chêvre",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1797016945059_k3nss",
+      "name": "Pesto",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 10,
+  "initialTotal": 11,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
