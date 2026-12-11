@@ -101,9 +101,15 @@
       "name": "Carottes",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1797017026269_9g67a",
+      "name": "Radis",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 17,
+  "initialTotal": 18,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
