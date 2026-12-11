@@ -53,9 +53,15 @@
       "name": "Pate feuilletée rectangulaire ×2",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1797016927557_y45vu",
+      "name": "Fromage de chêvre",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 9,
+  "initialTotal": 10,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
