@@ -89,9 +89,15 @@
       "name": "Fromage blanc x2",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1797017017454_i026k",
+      "name": "Yaourts",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 15,
+  "initialTotal": 16,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
