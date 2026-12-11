@@ -31,12 +31,6 @@
       "category": "epicerie-salee"
     },
     {
-      "id": "item_1796927777503_1brz5",
-      "name": "Flocons d'avoine",
-      "qty": "",
-      "category": "epicerie-salee"
-    },
-    {
       "id": "item_1796927807590_ndkex",
       "name": "Sacs poubelle",
       "qty": "",
@@ -121,7 +115,7 @@
       "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 20,
+  "initialTotal": 19,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
