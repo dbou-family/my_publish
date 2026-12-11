@@ -113,9 +113,15 @@
       "name": "Chips",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1797017171548_7hh2x",
+      "name": "Knacki",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 19,
+  "initialTotal": 20,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
