@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T18:15:52.421Z",
+  "updatedAt": "2026-12-11T18:18:50.324Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -1705,11 +1705,11 @@
       "id": "imp1795269116123_32",
       "name": "chipolatas",
       "category": "Charcuterie",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Chipolatas.jpg/960px-Chipolatas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "viande maigre",
@@ -1745,16 +1745,8 @@
         "Avec les épices a gaudiveau mettre 5% d eau de la mélace et 11g pour un gout de base et 22g pour une goutte de gaudiveau Test avec le bleu 5 % on ne sent rien ,il faut 10% Test sauce bleu avec de la crème ?"
       ],
       "favorite": true,
-      "createdAt": "2026-11-21T13:51:24.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Stewart Dawson",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Chipolatas.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Chipolatas.jpg",
-      "imageLicense": "CC BY 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Chipolatas",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "createdAt": "2026-11-21T13:51:24.123Z"
     },
     {
       "id": "imp1795269116123_33",
