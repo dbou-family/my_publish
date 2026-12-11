@@ -107,9 +107,15 @@
       "name": "Radis",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1797017047702_6jdva",
+      "name": "Chips",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 18,
+  "initialTotal": 19,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
