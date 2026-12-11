@@ -65,9 +65,15 @@
       "name": "Pesto",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1797016956350_mx9q4",
+      "name": "Noix",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 11,
+  "initialTotal": 12,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
