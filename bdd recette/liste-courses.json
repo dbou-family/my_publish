@@ -47,9 +47,15 @@
       "name": "Fromage frais",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1797016854319_b3zmv",
+      "name": "Pate feuilletée rectangulaire ×2",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 8,
+  "initialTotal": 9,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
