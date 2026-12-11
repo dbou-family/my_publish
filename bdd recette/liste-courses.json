@@ -95,9 +95,15 @@
       "name": "Yaourts",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1797017022779_hf337",
+      "name": "Carottes",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 16,
+  "initialTotal": 17,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
