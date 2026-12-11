@@ -41,6 +41,12 @@
       "name": "Sacs poubelle",
       "qty": "",
       "category": "hygiene-entretien"
+    },
+    {
+      "id": "item_1797016786151_ebwec",
+      "name": "Fromage frais",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
   "initialTotal": 8,
