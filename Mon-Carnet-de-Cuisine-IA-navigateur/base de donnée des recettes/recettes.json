@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T18:24:40.054Z",
+  "updatedAt": "2026-12-11T18:24:47.337Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -5642,7 +5642,7 @@
         "FAire une longueur et un peu plus",
         "Conditionnement en paquet de 200g"
       ],
-      "favorite": false,
+      "favorite": true,
       "weekend": false,
       "createdAt": "2026-11-21T13:50:03.123Z",
       "rating": 5
