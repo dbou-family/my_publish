@@ -119,9 +119,15 @@
       "name": "Flocons d'avoine",
       "qty": "",
       "category": "epicerie-sucree"
+    },
+    {
+      "id": "item_1797023844996_z5p4y",
+      "name": "Dentifrice",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
-  "initialTotal": 20,
+  "initialTotal": 21,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
