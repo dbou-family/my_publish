@@ -131,9 +131,15 @@
       "name": "Lait",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1797061268393_6g8vb",
+      "name": "Pain",
+      "qty": "",
+      "category": "boulangerie"
     }
   ],
-  "initialTotal": 22,
+  "initialTotal": 23,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
