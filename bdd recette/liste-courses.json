@@ -167,9 +167,15 @@
       "name": "Fromage râpé",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1797076415249_i8scg",
+      "name": "Vin",
+      "qty": "",
+      "category": "boissons"
     }
   ],
-  "initialTotal": 28,
+  "initialTotal": 29,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
