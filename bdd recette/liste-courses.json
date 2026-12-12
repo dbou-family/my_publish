@@ -143,9 +143,15 @@
       "name": "Gouters",
       "qty": "",
       "category": "epicerie-sucree"
+    },
+    {
+      "id": "item_1797061672426_jd7km",
+      "name": "Compote",
+      "qty": "",
+      "category": "epicerie-sucree"
     }
   ],
-  "initialTotal": 24,
+  "initialTotal": 25,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
