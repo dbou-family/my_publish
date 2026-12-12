@@ -77,18 +77,6 @@
       "name": "Vin",
       "qty": "",
       "category": "boissons"
-    },
-    {
-      "id": "item_1797078997991_6e68v",
-      "name": "Salade",
-      "qty": "",
-      "category": "fruits-legumes"
-    },
-    {
-      "id": "item_1797079014177_j61y7",
-      "name": "Clémentines",
-      "qty": "",
-      "category": "fruits-legumes"
     }
   ],
   "initialTotal": 31,
