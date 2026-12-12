@@ -188,6 +188,10 @@
     "carottes": "fruits-legumes",
     "radis": "fruits-legumes",
     "chips": "epicerie-salee",
-    "knacki": "boucherie-poisson"
+    "knacki": "boucherie-poisson",
+    "lait": "cremerie",
+    "pain": "boulangerie",
+    "gouters": "epicerie-sucree",
+    "compote": "epicerie-sucree"
   }
 }
