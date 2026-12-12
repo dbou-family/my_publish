@@ -173,9 +173,15 @@
       "name": "Vin",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1797078997991_6e68v",
+      "name": "Salade",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 29,
+  "initialTotal": 30,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
