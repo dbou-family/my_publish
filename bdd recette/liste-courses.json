@@ -155,9 +155,15 @@
       "name": "Fromage à raclette",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1797076384128_u3l6z",
+      "name": "Charcuterie",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 26,
+  "initialTotal": 27,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
