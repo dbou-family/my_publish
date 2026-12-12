@@ -137,9 +137,15 @@
       "name": "Pain",
       "qty": "",
       "category": "boulangerie"
+    },
+    {
+      "id": "item_1797061668038_1lbsy",
+      "name": "Gouters",
+      "qty": "",
+      "category": "epicerie-sucree"
     }
   ],
-  "initialTotal": 23,
+  "initialTotal": 24,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
