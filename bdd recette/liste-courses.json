@@ -161,9 +161,15 @@
       "name": "Charcuterie",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1797076400772_em1hz",
+      "name": "Fromage râpé",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 27,
+  "initialTotal": 28,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
