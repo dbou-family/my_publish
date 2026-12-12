@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T15:02:59.748Z",
+  "updatedAt": "2026-12-12T15:04:20.452Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -1549,8 +1549,8 @@
       "steps": [],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:27.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194040
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256911
     },
     {
       "id": "imp1795269116123_30",
@@ -1791,8 +1791,8 @@
       "favorite": true,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:23.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194056
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256913
     },
     {
       "id": "imp1795269116123_34",
@@ -1850,8 +1850,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:21.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194100
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256916
     },
     {
       "id": "imp1795269116123_36",
@@ -1951,8 +1951,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:19.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194097
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256921
     },
     {
       "id": "imp1795269116123_38",
@@ -2434,8 +2434,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:09.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194102
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256922
     },
     {
       "id": "imp1795269116123_48",
@@ -2978,8 +2978,8 @@
       "favorite": false,
       "rating": 4,
       "createdAt": "2026-11-21T13:50:56.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194133
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256923
     },
     {
       "id": "imp1795269116123_61",
@@ -3271,8 +3271,8 @@
       "favorite": false,
       "rating": 4,
       "createdAt": "2026-11-21T13:50:49.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194163
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256936
     },
     {
       "id": "imp1795269116123_68",
@@ -3318,8 +3318,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:50:48.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316631
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256936
     },
     {
       "id": "imp1795269116123_69",
@@ -3361,8 +3361,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:50:47.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316631
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256936
     },
     {
       "id": "imp1795269116123_70",
@@ -3396,8 +3396,8 @@
       "favorite": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:46.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316631
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256945
     },
     {
       "id": "imp1795269116123_71",
@@ -3485,8 +3485,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:44.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316642
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256946
     },
     {
       "id": "imp1795269116123_73",
@@ -3760,8 +3760,8 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:50:39.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316642
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256946
     },
     {
       "id": "imp1795269116123_78",
@@ -3995,8 +3995,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:50:34.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316643
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256971
     },
     {
       "id": "imp1795269116123_83",
@@ -4111,8 +4111,8 @@
       "steps": [],
       "favorite": false,
       "createdAt": "2026-11-21T13:50:32.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316652
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256972
     },
     {
       "id": "imp1795269116123_85",
@@ -4310,8 +4310,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:29.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316652
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256972
     },
     {
       "id": "imp1795269116123_88",
@@ -4484,8 +4484,8 @@
       "favorite": true,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:50:26.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316652
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256980
     },
     {
       "id": "imp1795269116123_91",
@@ -4538,8 +4538,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:25.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316656
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256981
     },
     {
       "id": "imp1795269116123_92",
@@ -6075,8 +6075,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:55.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316657
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256981
     },
     {
       "id": "imp1795269116123_122",
@@ -6459,8 +6459,8 @@
       "favorite": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:47.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316658
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256987
     },
     {
       "id": "imp1795269116123_130",
@@ -6478,8 +6478,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:46.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316658
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256984
     },
     {
       "id": "imp1795269116123_131",
@@ -6526,8 +6526,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:45.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316662
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256990
     },
     {
       "id": "imp1795269116123_132",
@@ -7336,8 +7336,8 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:49:33.123Z",
       "sourceUrl": "https://www.meilleurduchef.com/fr/recette/paris-brest.html",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316664
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256992
     },
     {
       "id": "imp1795269116123_144",
@@ -7549,8 +7549,8 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:49:29.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316664
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174256994
     },
     {
       "id": "imp1795269116123_148",
@@ -7650,8 +7650,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:27.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316670
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257003
     },
     {
       "id": "imp1795269116123_150",
@@ -7820,8 +7820,8 @@
       "favorite": true,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:49:23.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316671
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257005
     },
     {
       "id": "imp1795269116123_154",
@@ -8014,8 +8014,8 @@
       "favorite": true,
       "rating": 4,
       "createdAt": "2026-11-21T13:49:19.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316672
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257006
     },
     {
       "id": "imp1795269116123_158",
@@ -8313,8 +8313,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:49:12.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316677
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257014
     },
     {
       "id": "imp1795269116123_165",
@@ -8330,8 +8330,8 @@
       "favorite": false,
       "rating": 2.5,
       "createdAt": "2026-11-21T13:49:11.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316675
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257011
     },
     {
       "id": "imp1795269116123_166",
@@ -8437,8 +8437,8 @@
       "favorite": false,
       "rating": 3,
       "createdAt": "2026-11-21T13:49:09.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316679
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257015
     },
     {
       "id": "imp1795269116123_168",
@@ -8770,8 +8770,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:49:02.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316680
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257021
     },
     {
       "id": "imp1795269116123_175",
@@ -8977,8 +8977,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:48:58.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316681
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257023
     },
     {
       "id": "imp1795269116123_179",
@@ -9386,8 +9386,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:48:48.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316682
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257022
     },
     {
       "id": "imp1795269116123_189",
@@ -9437,8 +9437,8 @@
       "favorite": true,
       "rating": 4,
       "createdAt": "2026-11-21T13:48:47.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316685
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257028
     },
     {
       "id": "imp1795269116123_190",
@@ -9625,8 +9625,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:48:42.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316684
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257026
     },
     {
       "id": "imp1795269116123_195",
@@ -9850,8 +9850,8 @@
       "favorite": true,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:36.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316693
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257035
     },
     {
       "id": "imp1795269116123_201",
@@ -9969,8 +9969,8 @@
       "favorite": false,
       "rating": 4,
       "createdAt": "2026-11-21T13:48:33.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316698
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257036
     },
     {
       "id": "imp1795269116123_204",
@@ -10169,8 +10169,8 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:48:30.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316702
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257046
     },
     {
       "id": "imp1795269116123_207",
@@ -10392,8 +10392,8 @@
       "favorite": true,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:26.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316704
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257052
     },
     {
       "id": "imp1795269116123_211",
@@ -10592,8 +10592,8 @@
       "steps": [],
       "favorite": true,
       "createdAt": "2026-11-21T13:48:22.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316706
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257052
     },
     {
       "id": "imp1795269116123_215",
@@ -10930,8 +10930,8 @@
       "favorite": false,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:16.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316709
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257054
     },
     {
       "id": "imp1795269116123_221",
@@ -10989,8 +10989,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:15.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316710
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257058
     },
     {
       "id": "imp1795269116123_222",
@@ -11292,8 +11292,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:09.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316711
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257059
     },
     {
       "id": "imp1795269116123_228",
@@ -11463,8 +11463,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:05.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316712
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797174257059
     },
     {
       "id": "imp1795269116123_232",
