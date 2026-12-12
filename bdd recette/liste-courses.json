@@ -125,9 +125,15 @@
       "name": "Dentifrice",
       "qty": "",
       "category": "hygiene-entretien"
+    },
+    {
+      "id": "item_1797061227610_s7hq4",
+      "name": "Lait",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 21,
+  "initialTotal": 22,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
