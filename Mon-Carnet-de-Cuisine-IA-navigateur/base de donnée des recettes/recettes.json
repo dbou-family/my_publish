@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T18:24:47.337Z",
+  "updatedAt": "2026-12-12T14:40:10.286Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -55,8 +55,7 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:56.123Z",
-      "sourceUrl": "https://www.750g.com/ail-marine-au-vinaigre-r99841.htm",
-      "weekend": false
+      "sourceUrl": "https://www.750g.com/ail-marine-au-vinaigre-r99841.htm"
     },
     {
       "id": "imp1795269116123_1",
@@ -120,8 +119,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:54.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797014106842
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_3",
@@ -393,8 +392,8 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:51:48.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797014106846
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_9",
@@ -432,8 +431,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:47.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797014106877
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_10",
@@ -879,8 +878,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:39.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797014106913
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_18",
@@ -1284,8 +1283,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:33.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797014106919
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_24",
@@ -1390,8 +1389,8 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:51:31.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797014106946
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_26",
@@ -1415,8 +1414,8 @@
       "favorite": true,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:30.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797014106961
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_27",
@@ -1550,7 +1549,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:51:27.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194040
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_30",
@@ -1705,11 +1704,11 @@
       "id": "imp1795269116123_32",
       "name": "chipolatas",
       "category": "Charcuterie",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8b9GufxRlZeGcnFjH9yYLkJQDbD-n98hHAb-67GwvEA&s=10",
-      "description": "cout 5.4€/kilo  artisanal 12 à 13€\nmerguez 5% light\nRomarin 2cac romarin\nTandoori: 2 cac\nCurry: 7g épices à godiveau et 1/2 cac sel",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Chipolatas.jpg/960px-Chipolatas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "viande maigre",
@@ -1742,11 +1741,19 @@
       ],
       "steps": [
         "Trop de poivre blanc, mettre uniquement une cac",
-        "Avec les épices a godiveau mettre 5% d eau de la mélasse et 11g pour un gout de base et 22g pour une gout de godiveau Test avec le bleu 5 % on ne sent rien ,il faut 10% Test sauce bleu avec de la crème ?"
+        "Avec les épices a gaudiveau mettre 5% d eau de la mélace et 11g pour un gout de base et 22g pour une goutte de gaudiveau Test avec le bleu 5 % on ne sent rien ,il faut 10% Test sauce bleu avec de la crème ?"
       ],
       "favorite": true,
-      "weekend": false,
-      "createdAt": "2026-11-21T13:51:24.123Z"
+      "createdAt": "2026-11-21T13:51:24.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Stewart Dawson",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Chipolatas.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Chipolatas.jpg",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Chipolatas",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_33",
@@ -1792,7 +1799,7 @@
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:23.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194056
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_34",
@@ -1851,7 +1858,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:51:21.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194100
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_36",
@@ -1952,7 +1959,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:51:19.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194097
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_38",
@@ -2435,7 +2442,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:51:09.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194102
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_48",
@@ -2819,13 +2826,13 @@
     },
     {
       "id": "imp1795269116123_57",
-      "name": "Crepes",
+      "name": "Crêpes",
       "category": "Dessert",
       "time": 70,
       "servings": 6,
-      "difficulty": "Facile",
+      "difficulty": "",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Crepes_dsc07085.jpg/960px-Crepes_dsc07085.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "Une délicieuse recette à partager.",
+      "description": "",
       "ingredients": [
         [
           "farine",
@@ -2857,9 +2864,17 @@
         "Laisser reposer au frais 1 h"
       ],
       "favorite": true,
-      "weekend": true,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:59.123Z"
+      "createdAt": "2026-11-21T13:50:59.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "David Monniaux",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Crepes dsc07085",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_58",
@@ -2979,7 +2994,7 @@
       "rating": 4,
       "createdAt": "2026-11-21T13:50:56.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194133
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_61",
@@ -3272,7 +3287,7 @@
       "rating": 4,
       "createdAt": "2026-11-21T13:50:49.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796484194163
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_68",
@@ -3319,7 +3334,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:50:48.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316631
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_69",
@@ -3362,7 +3377,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:50:47.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316631
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_70",
@@ -3397,7 +3412,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:50:46.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316631
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_71",
@@ -3486,7 +3501,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:50:44.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316642
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_73",
@@ -3761,7 +3776,7 @@
       "favorite": true,
       "createdAt": "2026-11-21T13:50:39.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316642
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_78",
@@ -3996,7 +4011,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:50:34.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316643
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_83",
@@ -4112,7 +4127,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:50:32.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316652
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_85",
@@ -4311,7 +4326,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:50:29.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316652
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_88",
@@ -4485,7 +4500,7 @@
       "rating": 4.5,
       "createdAt": "2026-11-21T13:50:26.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316652
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_91",
@@ -4539,7 +4554,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:50:25.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316656
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_92",
@@ -5594,21 +5609,41 @@
     },
     {
       "id": "imp1795269116123_113",
-      "name": "Lardon fait maison",
+      "name": "Lardon ou Bacon fumé à chaud fait maison",
       "category": "Charcuterie",
       "time": 270,
       "servings": 1,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrwj3RZgcYuRnlC90hNfWT-XQxoBHDIToy1FxR2vI0RA&s=10",
-      "description": "Pour une pointrine de 1.2kg laisser 4 jours maxi",
+      "difficulty": "",
+      "image": "https://www.bloc-notes-culinaire.com/data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+      "description": "Bacon fumé à chaud fait maison préparé avec de la poitrine de porc saumurée quelques jours, puis rincée, séchée et fumée à chaud à 63°C à coeur.",
       "ingredients": [
         [
           "poitrine de porc",
           "1 kg"
         ],
         [
+          "ou 1 kg de longe de porc",
+          "Non précisée"
+        ],
+        [
+          "Saumure américain",
+          "Non précisée"
+        ],
+        [
+          "sel fin",
+          "60 g"
+        ],
+        [
+          "sucre cassonade",
+          "100 g"
+        ],
+        [
+          "ou 100 g de sirop d'érable",
+          "Non précisée"
+        ],
+        [
           "Saumure francaise",
-          "à votre goût"
+          "Non précisée"
         ],
         [
           "sel fin",
@@ -5625,27 +5660,31 @@
         [
           "quatre-épices",
           "2 g"
+        ],
+        [
+          "QS de baies de genièvre",
+          "Non précisée"
+        ],
+        [
+          "PM de thym",
+          "Non précisée"
+        ],
+        [
+          "PM de laurier pulvérisé",
+          "Non précisée"
         ]
       ],
       "steps": [
-        "Faire des parts de 1kg",
-        "Enlever la couenne",
-        "Préparer la saumure",
-        "Étaler sur la viande",
-        "Mettre sous vide pour 4 jours",
-        "Rincer",
-        "Essuyer",
-        "Mettre au frigo pour durcir 12 à 24h",
-        "la surface devienne sèche et légèrement collante (la pellicule). La fumée adhère beaucoup mieux sur une surface sèche et ne laisse pas d'amertume acide.",
-        "Fumer à froid",
-        "REX : un demi serpentin c'est trop selon madame",
-        "FAire une longueur et un peu plus",
-        "Conditionnement en paquet de 200g"
+        "Préparer la poitrine de porc Parer la couenne pour accélérer le saumurage et laisser pénétrer la fumée par la suite. Dégraisser les masses en excès. Mettre les os à blanc et tirer dessus pour les retirer. Retirer également les cartilages : presser sur la viande pour les localiser, entailler légèrement la chair avec un désosseur et gratter autour pour les retirer.",
+        "Effectuer le saumurage à sec Badigeonner la poitrine de porc avec la saumure sèche sur toutes les faces. Enfermer dans un sac en plastique type Ziploc grand format ou mettre sous-vide (technique de saumurage à sec sous-vide). Dater. Conserver à +3°C pendant 4 jours à 7 jours en retournant le sac quotidiennement pour que la saumure agisse de façon homogène. Personnellement je laisse 5 jours.",
+        "Rincer et sécher Une fois le saumurage terminé, sortir la poitrine et la rincer à l'eau claire. Tremper pendant 15 min dans un bac d'eau tiède pour dégorger l'excès de saumure. Égoutter et sécher au papier absorbant. Suspendre ou sécher sur grille pendant 1 h, j'utilise un ventilateur puissant pour accélérer le processus.",
+        "Fumer la viande On utilise une technique de fumage à chaud pour obtenir du bacon. Il est possible de pratiquer un fumage à froid pour garder la viande crue et obtenir ainsi du lard traditionnel. Mettre à tremper les copeaux de bois pour augmenter la quantité de fumée produite pendant l'opération. Préparer les braises du fumoir pour atteindre 65°C. Sur un BBQ type Weber, allumer quelques morceaux de charbons pour obtenir des braises sur un côté. Une fois le charbon bien chaud et cendré, répartir du charbon en ligne afin que les braises se diffusent lentement et brûle longtemps, à très basse température. Déposer les copeaux le long de la ligne de charbon pour garantir un fumage constant pendant l'ensemble de l'opération. Les entrées et sorties d'air sont à peine ouvertes pour limiter l'apport en oxygène et ralentir la combustion. Placer la poitrine saumurée dans le fumoir et fermer le couvercle. Surveiller régulièrement la température et la combustion. Rectifier si besoin : jouer avec les évents pour réguler la température, rajouter du charbon ou du bois de fumage. Le bacon est prêt quand il atteint une température à coeur entre 58 et 63°C. Si la consigne de température du fumoir à 60/70°C est respectée, le fumage va durer environ 4 à 5 h. Utiliser une sonde pour surveiller la température à coeur qui ne doit pas dépasser 63°C. Ces paramètres permettent d'obtenir une poitrine bien fumée, sans excès à mon goût. Si on préfère un fumage plus léger, augmenter la température de barbecue autour de 70/80°C et diminuer le temps de fumage entre 2 et 3 h.",
+        "Effectuer les post-traitements Une fois la poitrine fumée, la rincer à l'eau clair en frottant pour éliminer tout résidu et l'excès de fumée sur la surface. Le tremper pendant 15 min à l'eau tiède pour éliminer l'excédent de fumée en surface. Égoutter et suspendre ou mettre sur grille pour sécher à température ambiante pendant 2 h. Puis conserver sur grille au réfrigérateur pendant une nuit, à l'air libre.",
+        "Effectuer la découpe et le conditionnement Le bacon est prêt à être découpé et conditionner. Pour le taillage en tranches (bacon grillé), attention à découper les tranches perpendiculairement aux fibres pour éviter d'obtenir un produit caoutchouteux. Des tranches plus épaisses peuvent également être taillées en lardons. Conditionner les découpes en portions correspondant à votre consommation, mettre sous-vide. Conserver à +3°C dans le cas d'une utilisation dans les 2 ou 3 semaines. Sinon congeler."
       ],
-      "favorite": true,
-      "weekend": false,
+      "favorite": false,
       "createdAt": "2026-11-21T13:50:03.123Z",
-      "rating": 5
+      "sourceUrl": "https://www.bloc-notes-culinaire.com/2019/07/bacon-fait-maison.html?m=1"
     },
     {
       "id": "imp1795269116123_114",
@@ -6076,7 +6115,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:49:55.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316657
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_122",
@@ -6460,7 +6499,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:49:47.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316658
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_130",
@@ -6479,7 +6518,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:49:46.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316658
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_131",
@@ -6527,7 +6566,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:49:45.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316662
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_132",
@@ -7337,7 +7376,7 @@
       "createdAt": "2026-11-21T13:49:33.123Z",
       "sourceUrl": "https://www.meilleurduchef.com/fr/recette/paris-brest.html",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316664
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_144",
@@ -7550,7 +7589,7 @@
       "favorite": true,
       "createdAt": "2026-11-21T13:49:29.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316664
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_148",
@@ -7651,7 +7690,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:49:27.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316670
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_150",
@@ -7821,7 +7860,7 @@
       "rating": 3.5,
       "createdAt": "2026-11-21T13:49:23.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316671
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_154",
@@ -8015,7 +8054,7 @@
       "rating": 4,
       "createdAt": "2026-11-21T13:49:19.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316672
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_158",
@@ -8314,7 +8353,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:49:12.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316677
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_165",
@@ -8331,7 +8370,7 @@
       "rating": 2.5,
       "createdAt": "2026-11-21T13:49:11.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316675
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_166",
@@ -8438,7 +8477,7 @@
       "rating": 3,
       "createdAt": "2026-11-21T13:49:09.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316679
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_168",
@@ -8771,7 +8810,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:49:02.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316680
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_175",
@@ -8978,7 +9017,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:48:58.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316681
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_179",
@@ -9387,7 +9426,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:48:48.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316682
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_189",
@@ -9438,7 +9477,7 @@
       "rating": 4,
       "createdAt": "2026-11-21T13:48:47.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316685
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_190",
@@ -9626,7 +9665,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:48:42.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316684
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_195",
@@ -9851,7 +9890,7 @@
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:36.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316693
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_201",
@@ -9903,10 +9942,10 @@
       "id": "imp1795269116123_202",
       "name": "Sauce fromagere",
       "category": "Sauce",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDAOcAo2kWVyWQGHXnHgsJvvYrVeBZgZwGkHXeX3SjrA&s=10",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
       "description": "Sauce pour tacos et tacos",
       "ingredients": [
         [
@@ -9930,9 +9969,10 @@
         "Mettre le tout dans une casserole et faire fondre pour obtenir la sauce"
       ],
       "favorite": true,
-      "weekend": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:34.123Z"
+      "createdAt": "2026-11-21T13:48:34.123Z",
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_203",
@@ -9970,7 +10010,7 @@
       "rating": 4,
       "createdAt": "2026-11-21T13:48:33.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316698
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_204",
@@ -10030,11 +10070,11 @@
       "id": "imp1795269116123_205",
       "name": "saucisson  a cuire",
       "category": "Charcuterie",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6jze5Pv6gkfaprbWhwIjZBBTmo-C8HVAhC4vcu6sSxg&s",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "viande maigre",
@@ -10073,8 +10113,8 @@
           "Non précisée"
         ],
         [
-          "Olives",
-          ": Non précisée"
+          "Olives :",
+          "Non précisée"
         ],
         [
           "0g",
@@ -10113,8 +10153,8 @@
           "1,5 gousse"
         ],
         [
-          "Variante pistache",
-          ": Non précisée"
+          "Variante pistache:",
+          "Non précisée"
         ],
         [
           "pistache",
@@ -10133,8 +10173,9 @@
         "cuisson T4 80 degré pendant 40 minutes"
       ],
       "favorite": false,
-      "weekend": false,
-      "createdAt": "2026-11-21T13:48:31.123Z"
+      "createdAt": "2026-11-21T13:48:31.123Z",
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_206",
@@ -10170,7 +10211,7 @@
       "favorite": true,
       "createdAt": "2026-11-21T13:48:30.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316702
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_207",
@@ -10393,7 +10434,7 @@
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:26.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316704
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_211",
@@ -10521,15 +10562,15 @@
       "id": "imp1795269116123_213",
       "name": "Tacos",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpYVUN1YfcADuO6M9g3ReLqk0bDw71QRNKdYAQnUeLAQ&s=10",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tacos_-_al_pastor%2C_pollo_and_a_sunkist.jpg/960px-Tacos_-_al_pastor%2C_pollo_and_a_sunkist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Galette de blé",
-          "4"
+          "Non précisée"
         ],
         [
           "Sauce au choix  burger ketchup harissa",
@@ -10537,38 +10578,38 @@
         ],
         [
           "Fromage burger",
-          "8"
+          "Non précisée"
         ],
         [
           "Viande cordon bleu.poulet.viande",
-          "4"
+          "Non précisée"
         ],
         [
           "Frites",
-          "1kg"
+          "Non précisée"
         ],
         [
           "Sauce fromagere",
-          "pour 4"
+          "Non précisée"
         ],
         [
           "Plier et faire.cuire les bords pour souder",
           "Non précisée"
         ]
       ],
-      "steps": [
-        "Galette",
-        "Fromage à fondre",
-        "Sauce",
-        "Cordons bleus",
-        "Frites",
-        "Sauce fromagère",
-        "Souder"
-      ],
+      "steps": [],
       "favorite": true,
-      "weekend": true,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:23.123Z"
+      "createdAt": "2026-11-21T13:48:23.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Paul Bailey",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tacos_-_al_pastor,_pollo_and_a_sunkist.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Tacos_-_al_pastor,_pollo_and_a_sunkist.jpg",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Tacos - al pastor, pollo and a sunkist",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_214",
@@ -10593,7 +10634,7 @@
       "favorite": true,
       "createdAt": "2026-11-21T13:48:22.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316706
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_215",
@@ -10931,7 +10972,7 @@
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:16.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316709
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_221",
@@ -10990,7 +11031,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:48:15.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316710
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_222",
@@ -11293,7 +11334,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:48:09.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316711
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_228",
@@ -11464,7 +11505,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:48:05.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1796499316712
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_232",
@@ -11662,10 +11703,10 @@
       "id": "imp1795269116123_236",
       "name": "WRAP",
       "category": "Boulangerie",
-      "time": 30,
+      "time": 0,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbUicEcTQlyz5oO33z7AvIYr3HWQODNDYVlseS9qxxFg&s=10",
+      "difficulty": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Liz_Calnan%2C_Handwoven_wrap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "description": "WRAP ou pour tacos",
       "ingredients": [
         [
@@ -11693,9 +11734,17 @@
         "Mélanger tous les ingrédients Laisser reposer la pâte 30 minutes Faire des patons de 100 g Étaler en cercle de 25 cm Cuire 20 secondes sur une poêle chaude T10     30 secondes c est trop cuit Pour avoir des wraps souples il faut laisser refroidir sous un linge humide"
       ],
       "favorite": true,
-      "weekend": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:00.123Z"
+      "createdAt": "2026-11-21T13:48:00.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Elizabeth Calnan",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Liz_Calnan,_Handwoven_wrap.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Liz_Calnan,_Handwoven_wrap.jpg",
+      "imageLicense": "FAL",
+      "imageLicenseUrl": "http://artlibre.org/licence/lal/en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Liz Calnan, Handwoven wrap",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "r1795207019791",
@@ -11744,9 +11793,7 @@
         "Mettre de oignons pickles",
         "Finir par la sauce"
       ],
-      "favorite": true,
-      "weekend": true,
-      "rating": 5,
+      "favorite": false,
       "createdAt": "2026-11-20T20:36:59.791Z"
     },
     {
