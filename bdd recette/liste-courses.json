@@ -179,9 +179,15 @@
       "name": "Salade",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1797079014177_j61y7",
+      "name": "Clémentines",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 30,
+  "initialTotal": 31,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
