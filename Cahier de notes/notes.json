@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T11:22:21.535Z",
+  "updatedAt": "2026-12-13T20:02:35.672Z",
   "notes": [
     {
       "id": 1795764263908,
@@ -31,6 +31,12 @@
       "text": "dans mon appli cuisine crée automatiquement des shorts pour les étapes importants de la cuisine ça sera peut-être plus léger que les vidéos",
       "cat": "appli",
       "date": "13/12/2026 12:22:21"
+    },
+    {
+      "id": 1797192156147,
+      "text": "On applique cuisine  faire payer un euro par mois mais avec des recettes de cuisine validée  Dans mon appli cuisine",
+      "cat": "appli",
+      "date": "13/12/2026 21:02:36"
     }
   ]
 }
