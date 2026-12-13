@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T11:13:25.666Z",
+  "updatedAt": "2026-12-13T11:13:45.880Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -9003,38 +9003,6 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:57.123Z"
-    },
-    {
-      "id": "imp1795269116123_180",
-      "name": "Rillettes de Thon -A supprimer",
-      "category": "Entrée",
-      "time": 15,
-      "servings": 2,
-      "difficulty": "",
-      "image": "https://assets.afcdn.com/recipe/20130909/63797_w1024h576c1cx2078cy3062.jpg",
-      "description": "",
-      "ingredients": [
-        [
-          "thon",
-          "150 g"
-        ],
-        [
-          "Saint Morêt",
-          "150 g"
-        ],
-        [
-          "ciboulette",
-          "Non précisée"
-        ]
-      ],
-      "steps": [
-        "Dans un grand saladier (plus pratique), émietter le bloc de thon. Ajouter la boîte de Saint-Moret®.",
-        "Ajouter la ciboulette finement hachée, puis mélanger le tout jusqu'à obtention d'un mélange bien homogène.",
-        "C'est prêt !"
-      ],
-      "favorite": false,
-      "createdAt": "2026-11-21T13:48:56.123Z",
-      "sourceUrl": "https://www.marmiton.org/recettes/recette_rillettes-de-thon_18431.aspx"
     },
     {
       "id": "imp1795269116123_181",
