@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:24:25.363Z",
+  "updatedAt": "2026-12-13T11:22:21.535Z",
   "notes": [
     {
       "id": 1795764263908,
@@ -25,6 +25,12 @@
       "text": "pense à faire un alcool de cacahuète est un alcool d'amande",
       "cat": "oublier",
       "date": "08/12/2026 08:24:24"
+    },
+    {
+      "id": 1797160941017,
+      "text": "dans mon appli cuisine crée automatiquement des shorts pour les étapes importants de la cuisine ça sera peut-être plus léger que les vidéos",
+      "cat": "appli",
+      "date": "13/12/2026 12:22:21"
     }
   ]
 }
