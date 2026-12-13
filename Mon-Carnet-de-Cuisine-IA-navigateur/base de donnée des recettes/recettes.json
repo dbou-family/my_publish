@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T11:08:58.926Z",
+  "updatedAt": "2026-12-13T11:13:25.666Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -4299,69 +4299,6 @@
       "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "imageProvider": "Wikimedia Commons",
       "imageTitle": "Galette des Rois",
-      "imageSearchRetryAt": 0
-    },
-    {
-      "id": "imp1795269116123_87",
-      "name": "Galette des rois (à supprimer)",
-      "category": "Dessert",
-      "time": 45,
-      "servings": 12,
-      "difficulty": "",
-      "image": "",
-      "description": "",
-      "ingredients": [
-        [
-          "- 2 rouleaux de pâte feuilletée",
-          "Non précisée"
-        ],
-        [
-          "- 2 oeufs",
-          "Non précisée"
-        ],
-        [
-          "- 200g de poudre d'amandes",
-          "Non précisée"
-        ],
-        [
-          "- 150g de sucre",
-          "Non précisée"
-        ],
-        [
-          "- 100g de beurre mou",
-          "Non précisée"
-        ],
-        [
-          "- 2 gouttes d'extrait d'amande amère",
-          "Non précisée"
-        ],
-        [
-          "- 2 fèves",
-          "Non précisée"
-        ],
-        [
-          "pour la dorure:",
-          "Non précisée"
-        ],
-        [
-          "- 1 oeuf",
-          "Non précisée"
-        ],
-        [
-          "- 1 CAS de lait",
-          "Non précisée"
-        ]
-      ],
-      "steps": [
-        "- Préchauffer le four à 180 °C",
-        "- Travailler le beurre à l'aide d'une fourchette jusqu'à ce qu'il soit bien crémeux. - Ajouter la poudre d'amandes, le sucre et mélanger jusqu’à ce que le mélange soit homogène. Ajouter les 2 oeufs légèrement battus et l’extrait d'amandes amères. Bien mélanger à nouveau.",
-        "- Sur une plaque de cuisson recouverte de papier sulfurisé, poser un disque de pâte feuilletée. - Badigeonner son pourtour avec l'oeuf sur environ 2 cm de largeur. - Etaler la crème d'amandes en laissant le le pourtour badigeonné libre. - Déposer les fèves en les enfonçant légèrement. - Poser le second disque, lisser avec les mains afin de faire sortir l'air. - Le faire adhérer avec le premier en appuyant légèrement sur tout le pourtour. Éventuellement faire un petit rebord. - Faire une légère entaille au milieu et des petites entailles sur le pourtour afin que la galette ne gonfle pas trop. - Dessiner des petits losanges sur la surface, des épis ou autre dessin.",
-        "- Dorer toute la surface avec le mélange oeuf/lait - Enfourner à mi hauteur et faire cuire pendant environ 30min. La galette doit être bien dorée."
-      ],
-      "favorite": true,
-      "rating": 5,
-      "createdAt": "2026-11-21T13:50:29.123Z",
-      "imageSearchState": "pending",
       "imageSearchRetryAt": 0
     },
     {
