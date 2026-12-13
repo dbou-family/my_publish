@@ -5,6 +5,12 @@
       "name": "wasabi",
       "qty": "",
       "category": "epicerie-asiatique"
+    },
+    {
+      "id": "item_1797196139326_22gvk",
+      "name": "Pate feuilletée",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
   "initialTotal": 31,
