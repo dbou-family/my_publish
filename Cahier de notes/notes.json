@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T20:02:35.672Z",
+  "updatedAt": "2026-12-13T20:02:58.984Z",
   "notes": [
     {
       "id": 1795764263908,
@@ -37,6 +37,12 @@
       "text": "On applique cuisine  faire payer un euro par mois mais avec des recettes de cuisine validée  Dans mon appli cuisine",
       "cat": "appli",
       "date": "13/12/2026 21:02:36"
+    },
+    {
+      "id": 1797192179466,
+      "text": "Dans, dans l'on applique cuisine  faire un système de test de recette et elle est disponible uniquement si elle est validée par plusieurs personnes  Applie cuisine  É",
+      "cat": "appli",
+      "date": "13/12/2026 21:02:59"
     }
   ]
 }
