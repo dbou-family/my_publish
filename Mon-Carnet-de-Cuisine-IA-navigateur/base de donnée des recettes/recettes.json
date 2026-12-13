@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T17:56:44.707Z",
+  "updatedAt": "2026-12-13T21:09:06.490Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -14,11 +14,11 @@
       "description": "Une délicieuse recette à partager. de 30 pieces",
       "ingredients": [
         [
-          "2 pâtes feuilletées rectangulaire",
+          "2 pâtes feuilletées",
           "à votre goût"
         ],
         [
-          "300g Fromage frais",
+          "Fromage frais",
           "à votre goût"
         ],
         [
@@ -34,24 +34,20 @@
           "à votre goût"
         ],
         [
-          "jambon/gruyere",
+          "jambon gruyere",
           "à votre goût"
         ]
       ],
       "steps": [
-        "1. Déroulez la première pâte sur une plaque recouverte de papier cuisson.",
-        "Etaler une fine couche de fromage frais",
-        "Recouvrez avec la deuxième pâte.",
-        "2. Découpez des petits carrés directement sur la plaque",
-        "Badigeonnez le dessus avec un jaune d’œuf mélangé à un peu de lait.",
-        "Garnissez-les sur place.",
+        "1. Déroulez la première pâte sur une plaque recouverte de papier cuisson. Étalez une fine couche de fromage frais, puis recouvrez avec la deuxième pâte.",
+        "2. Découpez des petits carrés directement sur la plaque, puis badigeonnez le dessus avec un jaune d’œuf mélangé à un peu de lait.",
+        "3. Garnissez-les sur place. Variez les garnitures selon vos envies !",
         "4. Mes 4 garnitures:",
-        "- Saumon fumé — Fromage frais et saumon fumé apres cuisson",
+        "- Saumon fumé — Fromage frais, saumon fumé et une pincée de thym",
         "- Chèvre, noix et miel — Une rondelle de chèvre, un demi-cerneau de noix et un filet de miel par bouchée ( j’ajoute un filet de miel aussi à la fin de cuisson )",
-        "- Chorizo — Une fine rondelle par bouchée à la fin de la cuisson",
+        "- Chorizo — Une fine rondelle par bouchée. Vous pouvez aussi choisir une autre charcuterie ou des olives.",
         "- Pesto et mozzarella — Une petite cuillerée de pesto et un peu de mozzarella râpée",
-        "-Jambon gruyere",
-        "5- Enfournez dans un four préchauffé à 180 °C pendant 25 minutes, jusqu’à ce que les feuilletés soient bien dorés."
+        "5- Enfournez dans un four préchauffé à 180 °C pendant 20 à 30 minutes, jusqu’à ce que les feuilletés soient bien dorés."
       ],
       "favorite": false,
       "weekend": false,
@@ -175,8 +171,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:54.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106842
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797282512638
     },
     {
       "id": "imp1795269116123_3",
@@ -449,7 +445,7 @@
       "favorite": true,
       "createdAt": "2026-11-21T13:51:48.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106846
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_9",
@@ -488,7 +484,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:51:47.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106877
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_10",
@@ -935,7 +931,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:51:39.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106913
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_18",
@@ -1340,7 +1336,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:51:33.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106919
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_24",
@@ -1446,7 +1442,7 @@
       "favorite": true,
       "createdAt": "2026-11-21T13:51:31.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106946
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_26",
@@ -1471,7 +1467,7 @@
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:30.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106961
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_27",
