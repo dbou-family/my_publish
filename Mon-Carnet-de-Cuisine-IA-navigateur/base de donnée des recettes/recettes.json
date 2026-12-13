@@ -1,54 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T09:30:13.077Z",
+  "updatedAt": "2026-12-13T11:05:12.488Z",
   "recipes": [
-    {
-      "id": "r1797152804237",
-      "name": "Feuilletés apéritif",
-      "category": "Apéritif",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO1z1OH6KUhZF-_ohEhniEC-Xym-QcVSVhaxMNUi_fHg&s=10",
-      "videoName": "feuilletté apero",
-      "description": "Une délicieuse recette à partager.",
-      "ingredients": [
-        [
-          "2 pâtes feuilletées",
-          "à votre goût"
-        ],
-        [
-          "Fromage frais",
-          "à votre goût"
-        ],
-        [
-          "Saumon /fromage frais",
-          "à votre goût"
-        ],
-        [
-          "Chorizo",
-          "à votre goût"
-        ],
-        [
-          "Pesto /mozzarella",
-          "à votre goût"
-        ]
-      ],
-      "steps": [
-        "1. Déroulez la première pâte sur une plaque recouverte de papier cuisson. Étalez une fine couche de fromage frais, puis recouvrez avec la deuxième pâte.",
-        "2. Découpez des petits carrés directement sur la plaque, puis badigeonnez le dessus avec un jaune d’œuf mélangé à un peu de lait.",
-        "3. Garnissez-les sur place. Variez les garnitures selon vos envies !",
-        "4. Mes 4 garnitures:",
-        "- Saumon fumé — Fromage frais, saumon fumé et une pincée de thym",
-        "- Chèvre, noix et miel — Une rondelle de chèvre, un demi-cerneau de noix et un filet de miel par bouchée ( j’ajoute un filet de miel aussi à la fin de cuisson )",
-        "- Chorizo — Une fine rondelle par bouchée. Vous pouvez aussi choisir une autre charcuterie ou des olives.",
-        "- Pesto et mozzarella — Une petite cuillerée de pesto et un peu de mozzarella râpée",
-        "5- Enfournez dans un four préchauffé à 180 °C pendant 20 à 30 minutes, jusqu’à ce que les feuilletés soient bien dorés."
-      ],
-      "favorite": false,
-      "weekend": false,
-      "createdAt": "2026-12-13T09:06:44.237Z"
-    },
     {
       "id": "imp1795269116123_0",
       "name": "Ail mariné au vinaigre",
@@ -167,8 +120,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:54.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106842
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797172833480
     },
     {
       "id": "imp1795269116123_3",
@@ -440,8 +393,8 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:51:48.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106846
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797172833494
     },
     {
       "id": "imp1795269116123_9",
@@ -479,8 +432,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:47.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106877
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797172834326
     },
     {
       "id": "imp1795269116123_10",
@@ -926,8 +879,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:51:39.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106913
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797172833503
     },
     {
       "id": "imp1795269116123_18",
@@ -1331,8 +1284,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:33.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106919
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797172834388
     },
     {
       "id": "imp1795269116123_24",
@@ -1437,8 +1390,8 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:51:31.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106946
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797172833515
     },
     {
       "id": "imp1795269116123_26",
@@ -1462,8 +1415,8 @@
       "favorite": true,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:30.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1797014106961
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797172833522
     },
     {
       "id": "imp1795269116123_27",
