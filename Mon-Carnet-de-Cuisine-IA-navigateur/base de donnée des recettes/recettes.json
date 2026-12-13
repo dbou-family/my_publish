@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T11:06:59.987Z",
+  "updatedAt": "2026-12-13T11:08:58.926Z",
   "recipes": [
     {
       "id": "r1797152804237",
       "name": "Feuilletés apéritif",
       "category": "Apéritif",
-      "time": 30,
+      "time": 60,
       "servings": 4,
       "difficulty": "Facile",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO1z1OH6KUhZF-_ohEhniEC-Xym-QcVSVhaxMNUi_fHg&s=10",
       "videoName": "feuilletté apero",
-      "description": "Une délicieuse recette à partager.",
+      "description": "Une délicieuse recette à partager. de 30 pieces",
       "ingredients": [
         [
           "2 pâtes feuilletées",
