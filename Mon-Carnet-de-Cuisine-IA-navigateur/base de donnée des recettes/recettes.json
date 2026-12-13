@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T09:02:29.803Z",
+  "updatedAt": "2026-12-13T09:03:00.439Z",
   "recipes": [
     {
       "id": "imp1795269116123_0",
@@ -121,7 +121,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:51:54.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 0
+      "imageSearchRetryAt": 1797014106842
     },
     {
       "id": "imp1795269116123_3",
@@ -394,7 +394,7 @@
       "favorite": true,
       "createdAt": "2026-11-21T13:51:48.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 0
+      "imageSearchRetryAt": 1797014106846
     },
     {
       "id": "imp1795269116123_9",
@@ -433,7 +433,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:51:47.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 0
+      "imageSearchRetryAt": 1797014106877
     },
     {
       "id": "imp1795269116123_10",
@@ -880,7 +880,7 @@
       "favorite": false,
       "createdAt": "2026-11-21T13:51:39.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 0
+      "imageSearchRetryAt": 1797014106913
     },
     {
       "id": "imp1795269116123_18",
@@ -1285,7 +1285,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:51:33.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 0
+      "imageSearchRetryAt": 1797014106919
     },
     {
       "id": "imp1795269116123_24",
@@ -1391,7 +1391,7 @@
       "favorite": true,
       "createdAt": "2026-11-21T13:51:31.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 0
+      "imageSearchRetryAt": 1797014106946
     },
     {
       "id": "imp1795269116123_26",
@@ -1416,7 +1416,7 @@
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:30.123Z",
       "imageSearchState": "pending",
-      "imageSearchRetryAt": 0
+      "imageSearchRetryAt": 1797014106961
     },
     {
       "id": "imp1795269116123_27",
