@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:09:06.490Z",
+  "updatedAt": "2026-12-14T18:28:05.324Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -171,8 +171,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:54.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797282512638
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_3",
