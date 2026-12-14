@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T19:31:07.171Z",
+  "updatedAt": "2026-12-14T19:31:27.913Z",
   "recipes": [
     {
       "id": "r1797152804237",
       "name": "Feuilletés apéritif",
       "category": "Apéritif",
-      "time": 30,
+      "time": 60,
       "servings": 4,
       "difficulty": "Facile",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO1z1OH6KUhZF-_ohEhniEC-Xym-QcVSVhaxMNUi_fHg&s=10",
       "videoName": "feuilletté apero",
-      "description": "Une délicieuse recette à partager.",
+      "description": "Une délicieuse recette à partager. de 30 pieces",
       "ingredients": [
         [
           "2 pâtes feuilletées",
@@ -32,6 +32,10 @@
         [
           "Pesto /mozzarella",
           "à votre goût"
+        ],
+        [
+          "jambon gruyere",
+          "à votre goût"
         ]
       ],
       "steps": [
@@ -45,9 +49,10 @@
         "- Pesto et mozzarella — Une petite cuillerée de pesto et un peu de mozzarella râpée",
         "5- Enfournez dans un four préchauffé à 180 °C pendant 20 à 30 minutes, jusqu’à ce que les feuilletés soient bien dorés."
       ],
-      "favorite": false,
+      "favorite": true,
       "weekend": false,
-      "createdAt": "2026-12-13T09:06:44.237Z"
+      "createdAt": "2026-12-13T09:06:44.237Z",
+      "rating": 5
     },
     {
       "id": "imp1795269116123_0",
@@ -168,7 +173,7 @@
       "rating": 5,
       "createdAt": "2026-11-21T13:51:54.123Z",
       "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797363064813
+      "imageSearchRetryAt": 1797282512638
     },
     {
       "id": "imp1795269116123_3",
@@ -4295,69 +4300,6 @@
       "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "imageProvider": "Wikimedia Commons",
       "imageTitle": "Galette des Rois",
-      "imageSearchRetryAt": 0
-    },
-    {
-      "id": "imp1795269116123_87",
-      "name": "Galette des rois (à supprimer)",
-      "category": "Dessert",
-      "time": 45,
-      "servings": 12,
-      "difficulty": "",
-      "image": "",
-      "description": "",
-      "ingredients": [
-        [
-          "- 2 rouleaux de pâte feuilletée",
-          "Non précisée"
-        ],
-        [
-          "- 2 oeufs",
-          "Non précisée"
-        ],
-        [
-          "- 200g de poudre d'amandes",
-          "Non précisée"
-        ],
-        [
-          "- 150g de sucre",
-          "Non précisée"
-        ],
-        [
-          "- 100g de beurre mou",
-          "Non précisée"
-        ],
-        [
-          "- 2 gouttes d'extrait d'amande amère",
-          "Non précisée"
-        ],
-        [
-          "- 2 fèves",
-          "Non précisée"
-        ],
-        [
-          "pour la dorure:",
-          "Non précisée"
-        ],
-        [
-          "- 1 oeuf",
-          "Non précisée"
-        ],
-        [
-          "- 1 CAS de lait",
-          "Non précisée"
-        ]
-      ],
-      "steps": [
-        "- Préchauffer le four à 180 °C",
-        "- Travailler le beurre à l'aide d'une fourchette jusqu'à ce qu'il soit bien crémeux. - Ajouter la poudre d'amandes, le sucre et mélanger jusqu’à ce que le mélange soit homogène. Ajouter les 2 oeufs légèrement battus et l’extrait d'amandes amères. Bien mélanger à nouveau.",
-        "- Sur une plaque de cuisson recouverte de papier sulfurisé, poser un disque de pâte feuilletée. - Badigeonner son pourtour avec l'oeuf sur environ 2 cm de largeur. - Etaler la crème d'amandes en laissant le le pourtour badigeonné libre. - Déposer les fèves en les enfonçant légèrement. - Poser le second disque, lisser avec les mains afin de faire sortir l'air. - Le faire adhérer avec le premier en appuyant légèrement sur tout le pourtour. Éventuellement faire un petit rebord. - Faire une légère entaille au milieu et des petites entailles sur le pourtour afin que la galette ne gonfle pas trop. - Dessiner des petits losanges sur la surface, des épis ou autre dessin.",
-        "- Dorer toute la surface avec le mélange oeuf/lait - Enfourner à mi hauteur et faire cuire pendant environ 30min. La galette doit être bien dorée."
-      ],
-      "favorite": true,
-      "rating": 5,
-      "createdAt": "2026-11-21T13:50:29.123Z",
-      "imageSearchState": "pending",
       "imageSearchRetryAt": 0
     },
     {
@@ -9062,38 +9004,6 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:57.123Z"
-    },
-    {
-      "id": "imp1795269116123_180",
-      "name": "Rillettes de Thon -A supprimer",
-      "category": "Entrée",
-      "time": 15,
-      "servings": 2,
-      "difficulty": "",
-      "image": "https://assets.afcdn.com/recipe/20130909/63797_w1024h576c1cx2078cy3062.jpg",
-      "description": "",
-      "ingredients": [
-        [
-          "thon",
-          "150 g"
-        ],
-        [
-          "Saint Morêt",
-          "150 g"
-        ],
-        [
-          "ciboulette",
-          "Non précisée"
-        ]
-      ],
-      "steps": [
-        "Dans un grand saladier (plus pratique), émietter le bloc de thon. Ajouter la boîte de Saint-Moret®.",
-        "Ajouter la ciboulette finement hachée, puis mélanger le tout jusqu'à obtention d'un mélange bien homogène.",
-        "C'est prêt !"
-      ],
-      "favorite": false,
-      "createdAt": "2026-11-21T13:48:56.123Z",
-      "sourceUrl": "https://www.marmiton.org/recettes/recette_rillettes-de-thon_18431.aspx"
     },
     {
       "id": "imp1795269116123_181",
