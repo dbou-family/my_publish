@@ -23,6 +23,12 @@
       "name": "brisée",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1797330547392_rxik4",
+      "name": "feuilletée",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
   "initialTotal": 5,
