@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T06:43:28.474Z",
+  "updatedAt": "2026-12-15T06:44:45.241Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -11707,6 +11707,7 @@
       "servings": 8,
       "difficulty": "Facile",
       "image": "https://img.cuisineaz.com/660x495/2019/10/28/i150362-terrine-de-saumon.webp",
+      "videoName": "",
       "description": "Terriblement bon",
       "ingredients": [
         [
@@ -11730,7 +11731,7 @@
           "à votre goût"
         ],
         [
-          "1cas citron",
+          "1 cas citron",
           "à votre goût"
         ],
         [
@@ -11755,6 +11756,7 @@
         "Laisser refroidir et servir"
       ],
       "favorite": true,
+      "weekend": false,
       "createdAt": "2026-11-20T19:17:33.323Z"
     },
     {
