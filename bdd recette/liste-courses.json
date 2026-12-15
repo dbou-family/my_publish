@@ -23,6 +23,12 @@
       "name": "Pate brisée",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1797367200896_z8fnc",
+      "name": "Brocolis",
+      "qty": "",
+      "category": "surgeles"
     }
   ],
   "initialTotal": 5,
