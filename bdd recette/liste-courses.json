@@ -11,9 +11,15 @@
       "name": "Pate feuilletée",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1797330513526_b0qm8",
+      "name": "cornichon",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 31,
+  "initialTotal": 3,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
