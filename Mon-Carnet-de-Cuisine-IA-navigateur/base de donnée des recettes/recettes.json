@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T19:12:06.336Z",
+  "updatedAt": "2026-12-15T19:12:31.131Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -391,7 +391,7 @@
       "time": 30,
       "servings": 4,
       "difficulty": "Facile",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg/960px-Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfi0oPK9fReyz1DsEJJY-SP7RxJvxBSDpUpthy0i6IIQ&s=10",
       "videoName": "",
       "description": "Une délicieuse recette à partager.",
       "ingredients": [],
