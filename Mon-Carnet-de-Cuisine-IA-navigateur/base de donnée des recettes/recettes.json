@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T19:31:27.913Z",
+  "updatedAt": "2026-12-15T06:40:14.339Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -14,11 +14,11 @@
       "description": "Une délicieuse recette à partager. de 30 pieces",
       "ingredients": [
         [
-          "2 pâtes feuilletées",
+          "2 pâtes feuilletées rectangulaire",
           "à votre goût"
         ],
         [
-          "Fromage frais",
+          "300g Fromage frais",
           "à votre goût"
         ],
         [
@@ -34,25 +34,28 @@
           "à votre goût"
         ],
         [
-          "jambon gruyere",
+          "jambon/gruyere",
           "à votre goût"
         ]
       ],
       "steps": [
-        "1. Déroulez la première pâte sur une plaque recouverte de papier cuisson. Étalez une fine couche de fromage frais, puis recouvrez avec la deuxième pâte.",
-        "2. Découpez des petits carrés directement sur la plaque, puis badigeonnez le dessus avec un jaune d’œuf mélangé à un peu de lait.",
-        "3. Garnissez-les sur place. Variez les garnitures selon vos envies !",
+        "1. Déroulez la première pâte sur une plaque recouverte de papier cuisson.",
+        "Etaler une fine couche de fromage frais",
+        "Recouvrez avec la deuxième pâte.",
+        "2. Découpez des petits carrés directement sur la plaque",
+        "Badigeonnez le dessus avec un jaune d’œuf mélangé à un peu de lait.",
+        "Garnissez-les sur place.",
         "4. Mes 4 garnitures:",
-        "- Saumon fumé — Fromage frais, saumon fumé et une pincée de thym",
+        "- Saumon fumé — Fromage frais et saumon fumé apres cuisson",
         "- Chèvre, noix et miel — Une rondelle de chèvre, un demi-cerneau de noix et un filet de miel par bouchée ( j’ajoute un filet de miel aussi à la fin de cuisson )",
-        "- Chorizo — Une fine rondelle par bouchée. Vous pouvez aussi choisir une autre charcuterie ou des olives.",
+        "- Chorizo — Une fine rondelle par bouchée à la fin de la cuisson",
         "- Pesto et mozzarella — Une petite cuillerée de pesto et un peu de mozzarella râpée",
-        "5- Enfournez dans un four préchauffé à 180 °C pendant 20 à 30 minutes, jusqu’à ce que les feuilletés soient bien dorés."
+        "-Jambon gruyere",
+        "5- Enfournez dans un four préchauffé à 180 °C pendant 25 minutes, jusqu’à ce que les feuilletés soient bien dorés."
       ],
-      "favorite": true,
+      "favorite": false,
       "weekend": false,
-      "createdAt": "2026-12-13T09:06:44.237Z",
-      "rating": 5
+      "createdAt": "2026-12-13T09:06:44.237Z"
     },
     {
       "id": "imp1795269116123_0",
@@ -172,8 +175,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:54.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797282512638
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_3",
