@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T19:08:09.376Z",
+  "updatedAt": "2026-12-15T19:12:06.336Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -388,26 +388,29 @@
       "id": "imp1795269116123_7",
       "name": "Barbecue",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg/960px-Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [],
       "steps": [
-        "Brochette boeuf à fondue et tomate Cotelette 1,30 chaque face à 250 Brochette de porc 2,3 chaque face Sardine  (one note) Andouillette (onenote) Courgette Aubergine Brochette crevette Brochette galette viande saucisse curry et poivrons Brochette roulé  ,galette poivrons Brochette Burger"
+        "Brochette boeuf à fondue et tomate",
+        "Cotelette 1,30 chaque face à 250°c",
+        "Brochette de porc 2,3 chaque face",
+        "Sardine  (one note)",
+        "Andouillette (onenote)",
+        "Courgette",
+        "Aubergine",
+        "Brochette crevette",
+        "Brochette galette viande saucisse curry et poivrons",
+        "Brochette roulé  ,galette viande poivrons",
+        "Brochette Burger"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:51:49.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Benoît Prieur",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg",
-      "imageLicense": "CC0",
-      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Huit merguez et trois saucisses en début de cuisson au barbecue en mars 2020",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "createdAt": "2026-11-21T13:51:49.123Z"
     },
     {
       "id": "imp1795269116123_8",
