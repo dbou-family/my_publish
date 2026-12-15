@@ -17,9 +17,15 @@
       "name": "cornichon",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1797330547392_rxik4",
+      "name": "feuilletée",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 3,
+  "initialTotal": 4,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
