@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T19:07:57.858Z",
+  "updatedAt": "2026-12-15T19:08:09.376Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -60,8 +60,9 @@
       "category": "Prepastock",
       "time": 20,
       "servings": 4,
-      "difficulty": "",
+      "difficulty": "Facile",
       "image": "https://static.750g.com/images/600-600/c42117db086bcf5bdc1444a57575bc7a/ail-marine-au-vinaigre.jpg",
+      "videoName": "",
       "description": "Ail au vinaigre: une idée originale à présenter au moment de l'apéritif. Dégustez l'ail comme vous ne l'avez jamais goûté... Une petite ressemblance aux olives marinées, à essayer !",
       "ingredients": [
         [
@@ -106,9 +107,8 @@
         "Placez au frigo 2/3 jours et servez à l'apéro !"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:51:56.123Z",
-      "sourceUrl": "https://www.750g.com/ail-marine-au-vinaigre-r99841.htm",
-      "weekend": false
+      "weekend": false,
+      "createdAt": "2026-11-21T13:51:56.123Z"
     },
     {
       "id": "imp1795269116123_1",
