@@ -17,6 +17,12 @@
       "name": "cornichon",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1797367179802_60xgg",
+      "name": "Pate brisée",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
   "initialTotal": 5,
