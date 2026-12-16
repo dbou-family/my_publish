@@ -35,9 +35,15 @@
       "name": "Chou fleur",
       "qty": "",
       "category": "surgeles"
+    },
+    {
+      "id": "item_1797423472674_xl8k4",
+      "name": "Collier de serrag",
+      "qty": "",
+      "category": "surgeles"
     }
   ],
-  "initialTotal": 6,
+  "initialTotal": 7,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
