@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:33:57.274Z",
+  "updatedAt": "2026-12-17T18:35:44.462Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -151,10 +151,11 @@
       "id": "imp1795269116123_2",
       "name": "Apéritifs à tartiner",
       "category": "Apéritif",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTVbbNU-99ygC0FiLG4iuPr--Y3_1eeTi4ief0yWcaDA&s=10",
+      "videoName": "",
       "description": "Idées d'apéro",
       "ingredients": [],
       "steps": [
@@ -163,10 +164,9 @@
         "Série avec des blinis ou tartines, des bâtonnets de carottes, des radis, tomates cerises en été, des gressins, olives, dés de fêta, etc..."
       ],
       "favorite": true,
+      "weekend": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:54.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797618680133
+      "createdAt": "2026-11-21T13:51:54.123Z"
     },
     {
       "id": "imp1795269116123_3",
