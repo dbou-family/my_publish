@@ -41,9 +41,15 @@
       "name": "Collier de serrag",
       "qty": "",
       "category": "surgeles"
+    },
+    {
+      "id": "item_1797530139408_680f3",
+      "name": "oignon",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 7,
+  "initialTotal": 8,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
