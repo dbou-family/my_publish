@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:35:44.462Z",
+  "updatedAt": "2026-12-17T18:55:35.991Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -51,8 +51,8 @@
       ],
       "favorite": true,
       "weekend": false,
-      "rating": 5,
-      "createdAt": "2026-12-13T09:06:44.237Z"
+      "createdAt": "2026-12-13T09:06:44.237Z",
+      "rating": 5
     },
     {
       "id": "imp1795269116123_0",
@@ -60,9 +60,8 @@
       "category": "Prepastock",
       "time": 20,
       "servings": 4,
-      "difficulty": "Facile",
+      "difficulty": "",
       "image": "https://static.750g.com/images/600-600/c42117db086bcf5bdc1444a57575bc7a/ail-marine-au-vinaigre.jpg",
-      "videoName": "",
       "description": "Ail au vinaigre: une idée originale à présenter au moment de l'apéritif. Dégustez l'ail comme vous ne l'avez jamais goûté... Une petite ressemblance aux olives marinées, à essayer !",
       "ingredients": [
         [
@@ -107,19 +106,19 @@
         "Placez au frigo 2/3 jours et servez à l'apéro !"
       ],
       "favorite": false,
-      "weekend": false,
-      "createdAt": "2026-11-21T13:51:56.123Z"
+      "createdAt": "2026-11-21T13:51:56.123Z",
+      "sourceUrl": "https://www.750g.com/ail-marine-au-vinaigre-r99841.htm",
+      "weekend": false
     },
     {
       "id": "imp1795269116123_1",
       "name": "aioli",
       "category": "Sauce",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcelFkNSE_dP0Gb_bmYch3jAz7y5ou0qTQ-KIZ6lEjCg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Aioli_mit_Oliven.jpg/960px-Aioli_mit_Oliven.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "huile",
@@ -144,18 +143,25 @@
         "sel, poivre"
       ],
       "favorite": false,
-      "weekend": false,
-      "createdAt": "2026-11-21T13:51:55.123Z"
+      "createdAt": "2026-11-21T13:51:55.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Robert Kindermann aka RobertK . User RobertK on de.wikipedia",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Aioli_mit_Oliven.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Aioli_mit_Oliven.jpg",
+      "imageLicense": "CC BY-SA 2.0 de",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Aioli mit Oliven",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_2",
       "name": "Apéritifs à tartiner",
       "category": "Apéritif",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTVbbNU-99ygC0FiLG4iuPr--Y3_1eeTi4ief0yWcaDA&s=10",
-      "videoName": "",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
       "description": "Idées d'apéro",
       "ingredients": [],
       "steps": [
@@ -164,9 +170,10 @@
         "Série avec des blinis ou tartines, des bâtonnets de carottes, des radis, tomates cerises en été, des gressins, olives, dés de fêta, etc..."
       ],
       "favorite": true,
-      "weekend": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:54.123Z"
+      "createdAt": "2026-11-21T13:51:54.123Z",
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 1797403233676
     },
     {
       "id": "imp1795269116123_3",
@@ -381,29 +388,26 @@
       "id": "imp1795269116123_7",
       "name": "Barbecue",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfi0oPK9fReyz1DsEJJY-SP7RxJvxBSDpUpthy0i6IIQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg/960px-Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [],
       "steps": [
-        "Brochette boeuf à fondue et tomate",
-        "Cotelette 1,30 chaque face à 250°c",
-        "Brochette de porc 2,3 chaque face",
-        "Sardine  (one note)",
-        "Andouillette (onenote)",
-        "Courgette",
-        "Aubergine",
-        "Brochette crevette",
-        "Brochette galette viande saucisse curry et poivrons",
-        "Brochette roulé  ,galette viande poivrons",
-        "Brochette Burger"
+        "Brochette boeuf à fondue et tomate Cotelette 1,30 chaque face à 250 Brochette de porc 2,3 chaque face Sardine  (one note) Andouillette (onenote) Courgette Aubergine Brochette crevette Brochette galette viande saucisse curry et poivrons Brochette roulé  ,galette poivrons Brochette Burger"
       ],
       "favorite": false,
-      "weekend": false,
-      "createdAt": "2026-11-21T13:51:49.123Z"
+      "createdAt": "2026-11-21T13:51:49.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Benoît Prieur",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg",
+      "imageLicense": "CC0",
+      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Huit merguez et trois saucisses en début de cuisson au barbecue en mars 2020",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_8",
