@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T17:48:28.210Z",
+  "updatedAt": "2026-12-17T17:48:55.101Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -14,11 +14,11 @@
       "description": "Une délicieuse recette à partager. de 30 pieces",
       "ingredients": [
         [
-          "2 pâtes feuilletées rectangulaire",
+          "2 pâtes feuilletées",
           "à votre goût"
         ],
         [
-          "300g Fromage frais",
+          "Fromage frais",
           "à votre goût"
         ],
         [
@@ -34,27 +34,24 @@
           "à votre goût"
         ],
         [
-          "jambon/gruyere",
+          "jambon gruyere",
           "à votre goût"
         ]
       ],
       "steps": [
-        "1. Déroulez la première pâte sur une plaque recouverte de papier cuisson.",
-        "Etaler une fine couche de fromage frais",
-        "Recouvrez avec la deuxième pâte.",
-        "2. Découpez des petits carrés directement sur la plaque",
-        "Badigeonnez le dessus avec un jaune d’œuf mélangé à un peu de lait.",
-        "Garnissez-les sur place.",
+        "1. Déroulez la première pâte sur une plaque recouverte de papier cuisson. Étalez une fine couche de fromage frais, puis recouvrez avec la deuxième pâte.",
+        "2. Découpez des petits carrés directement sur la plaque, puis badigeonnez le dessus avec un jaune d’œuf mélangé à un peu de lait.",
+        "3. Garnissez-les sur place. Variez les garnitures selon vos envies !",
         "4. Mes 4 garnitures:",
-        "- Saumon fumé — Fromage frais et saumon fumé apres cuisson",
+        "- Saumon fumé — Fromage frais, saumon fumé et une pincée de thym",
         "- Chèvre, noix et miel — Une rondelle de chèvre, un demi-cerneau de noix et un filet de miel par bouchée ( j’ajoute un filet de miel aussi à la fin de cuisson )",
-        "- Chorizo — Une fine rondelle par bouchée à la fin de la cuisson",
+        "- Chorizo — Une fine rondelle par bouchée. Vous pouvez aussi choisir une autre charcuterie ou des olives.",
         "- Pesto et mozzarella — Une petite cuillerée de pesto et un peu de mozzarella râpée",
-        "-Jambon gruyere",
-        "5- Enfournez dans un four préchauffé à 180 °C pendant 25 minutes, jusqu’à ce que les feuilletés soient bien dorés."
+        "5- Enfournez dans un four préchauffé à 180 °C pendant 20 à 30 minutes, jusqu’à ce que les feuilletés soient bien dorés."
       ],
-      "favorite": false,
+      "favorite": true,
       "weekend": false,
+      "rating": 5,
       "createdAt": "2026-12-13T09:06:44.237Z"
     },
     {
@@ -63,8 +60,9 @@
       "category": "Prepastock",
       "time": 20,
       "servings": 4,
-      "difficulty": "",
+      "difficulty": "Facile",
       "image": "https://static.750g.com/images/600-600/c42117db086bcf5bdc1444a57575bc7a/ail-marine-au-vinaigre.jpg",
+      "videoName": "",
       "description": "Ail au vinaigre: une idée originale à présenter au moment de l'apéritif. Dégustez l'ail comme vous ne l'avez jamais goûté... Une petite ressemblance aux olives marinées, à essayer !",
       "ingredients": [
         [
@@ -109,9 +107,8 @@
         "Placez au frigo 2/3 jours et servez à l'apéro !"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:51:56.123Z",
-      "sourceUrl": "https://www.750g.com/ail-marine-au-vinaigre-r99841.htm",
-      "weekend": false
+      "weekend": false,
+      "createdAt": "2026-11-21T13:51:56.123Z"
     },
     {
       "id": "imp1795269116123_1",
@@ -175,8 +172,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:54.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 0
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1797531514313
     },
     {
       "id": "imp1795269116123_3",
@@ -391,26 +388,29 @@
       "id": "imp1795269116123_7",
       "name": "Barbecue",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg/960px-Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfi0oPK9fReyz1DsEJJY-SP7RxJvxBSDpUpthy0i6IIQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [],
       "steps": [
-        "Brochette boeuf à fondue et tomate Cotelette 1,30 chaque face à 250 Brochette de porc 2,3 chaque face Sardine  (one note) Andouillette (onenote) Courgette Aubergine Brochette crevette Brochette galette viande saucisse curry et poivrons Brochette roulé  ,galette poivrons Brochette Burger"
+        "Brochette boeuf à fondue et tomate",
+        "Cotelette 1,30 chaque face à 250°c",
+        "Brochette de porc 2,3 chaque face",
+        "Sardine  (one note)",
+        "Andouillette (onenote)",
+        "Courgette",
+        "Aubergine",
+        "Brochette crevette",
+        "Brochette galette viande saucisse curry et poivrons",
+        "Brochette roulé  ,galette viande poivrons",
+        "Brochette Burger"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:51:49.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Benoît Prieur",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Huit_merguez_et_trois_saucisses_en_d%C3%A9but_de_cuisson_au_barbecue_en_mars_2020.jpg",
-      "imageLicense": "CC0",
-      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Huit merguez et trois saucisses en début de cuisson au barbecue en mars 2020",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "createdAt": "2026-11-21T13:51:49.123Z"
     },
     {
       "id": "imp1795269116123_8",
@@ -11028,11 +11028,12 @@
       "id": "imp1795269116123_223",
       "name": "Temperature sonde",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Sonde_de_temp%C3%A9rature_de_la_Cyana_dans_des_chemin%C3%A9es_de_sulfure_%28Ifremer_00532-64404%29.jpg/960px-Sonde_de_temp%C3%A9rature_de_la_Cyana_dans_des_chemin%C3%A9es_de_sulfure_%28Ifremer_00532-64404%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFU4fdgD9W97JNwZuWKYkhozBHUpcRFzQrTai-JdiI6A&s",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [],
       "steps": [
         "Rôti 65 degré très bien",
@@ -11042,16 +11043,8 @@
         "Poulet 73"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:48:13.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "null",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sonde_de_temp%C3%A9rature_de_la_Cyana_dans_des_chemin%C3%A9es_de_sulfure_(Ifremer_00532-64404).jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sonde_de_temp%C3%A9rature_de_la_Cyana_dans_des_chemin%C3%A9es_de_sulfure_(Ifremer_00532-64404).jpg",
-      "imageLicense": "CC BY 4.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Sonde de température de la Cyana dans des cheminées de sulfure (Ifremer 00532-64404)",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "createdAt": "2026-11-21T13:48:13.123Z"
     },
     {
       "id": "imp1795269116123_224",
@@ -11717,6 +11710,7 @@
       "servings": 8,
       "difficulty": "Facile",
       "image": "https://img.cuisineaz.com/660x495/2019/10/28/i150362-terrine-de-saumon.webp",
+      "videoName": "",
       "description": "Terriblement bon",
       "ingredients": [
         [
@@ -11740,7 +11734,7 @@
           "à votre goût"
         ],
         [
-          "1cas citron",
+          "1 cas citron",
           "à votre goût"
         ],
         [
@@ -11765,6 +11759,7 @@
         "Laisser refroidir et servir"
       ],
       "favorite": true,
+      "weekend": false,
       "createdAt": "2026-11-20T19:17:33.323Z"
     },
     {
