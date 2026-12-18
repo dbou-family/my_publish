@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:42:15.432Z",
+  "updatedAt": "2026-12-18T19:42:42.990Z",
   "recipes": [
     {
       "id": "r1797622931979",
@@ -9,7 +9,7 @@
       "time": 30,
       "servings": 4,
       "difficulty": "Facile",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Tartiflette.jpg/960px-Tartiflette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpZ--_4rjXDFfDgKRt0PtmPAbsHbVIm_0L56qOIMoIHg&s=10",
       "videoName": "",
       "description": "Une délicieuse recette à partager.",
       "ingredients": [
@@ -33,16 +33,7 @@
       "steps": [],
       "favorite": false,
       "weekend": false,
-      "createdAt": "2026-12-18T19:42:11.979Z",
-      "imageSearchState": "found",
-      "imageCredit": "Chrisjt",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tartiflette.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Tartiflette.jpg",
-      "imageLicense": "CC BY-SA 2.0 de",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Tartiflette",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-12-18T19:42:11.979Z"
     },
     {
       "id": "r1797152804237",
