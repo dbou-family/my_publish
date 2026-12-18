@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:55:55.377Z",
+  "updatedAt": "2026-12-18T10:46:17.439Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -1203,7 +1203,8 @@
       "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "imageProvider": "Wikimedia Commons",
       "imageTitle": "Smashburger BBQ bacon cheddar burger with deep-fried onions",
-      "imageSearchRetryAt": 0
+      "imageSearchRetryAt": 0,
+      "weekend": true
     },
     {
       "id": "imp1795269116123_22",
