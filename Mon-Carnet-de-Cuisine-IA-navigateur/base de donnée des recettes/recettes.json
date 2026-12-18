@@ -1,7 +1,49 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:40:58.934Z",
+  "updatedAt": "2026-12-18T19:42:15.432Z",
   "recipes": [
+    {
+      "id": "r1797622931979",
+      "name": "Tartiflette",
+      "category": "Plat",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Tartiflette.jpg/960px-Tartiflette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
+      "ingredients": [
+        [
+          "Pomme de terre",
+          "à votre goût"
+        ],
+        [
+          "1 reblochon",
+          "à votre goût"
+        ],
+        [
+          "200 g de lardons",
+          "à votre goût"
+        ],
+        [
+          "creme fraiche",
+          "à votre goût"
+        ]
+      ],
+      "steps": [],
+      "favorite": false,
+      "weekend": false,
+      "createdAt": "2026-12-18T19:42:11.979Z",
+      "imageSearchState": "found",
+      "imageCredit": "Chrisjt",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tartiflette.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Tartiflette.jpg",
+      "imageLicense": "CC BY-SA 2.0 de",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Tartiflette",
+      "imageSearchRetryAt": 0
+    },
     {
       "id": "r1797152804237",
       "name": "Feuilletés apéritif",
