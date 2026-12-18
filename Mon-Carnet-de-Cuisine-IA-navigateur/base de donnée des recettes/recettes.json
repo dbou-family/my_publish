@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:39:43.341Z",
+  "updatedAt": "2026-12-18T19:40:18.847Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -1202,11 +1202,12 @@
       "id": "imp1795269116123_22",
       "name": "Burger steak house",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Eastbound_FL_44_%40_Wildwood_Burger_King.JPG/960px-Eastbound_FL_44_%40_Wildwood_Burger_King.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-O7FjyifDjZiRR9KAjRFgjzxGHhJp0IukdDf9PrKEzg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Pain burger",
@@ -1261,18 +1262,9 @@
         "Mayo"
       ],
       "favorite": true,
+      "weekend": true,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:34.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "DanTD",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Eastbound_FL_44_@_Wildwood_Burger_King.JPG",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Eastbound_FL_44_@_Wildwood_Burger_King.JPG",
-      "imageLicense": "CC BY-SA 3.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Eastbound FL 44 @ Wildwood Burger King",
-      "imageSearchRetryAt": 0,
-      "weekend": true
+      "createdAt": "2026-11-21T13:51:34.123Z"
     },
     {
       "id": "imp1795269116123_23",
