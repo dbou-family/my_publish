@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:40:18.847Z",
+  "updatedAt": "2026-12-18T19:40:40.493Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -3649,9 +3649,10 @@
       "category": "Plat",
       "time": 110,
       "servings": 1,
-      "difficulty": "",
-      "image": "https://www.gustave.com/images/recettes/grandes/tarte-flambee-flammenkueche-_239.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWda2s0j4s6-fny_jypFMPiB2uDIeC6cqxEHxRaOigEg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Faire une pâte à pizza (voir recette)",
@@ -3675,10 +3676,9 @@
         "Cuire 15min à 250°c à mi hauteur"
       ],
       "favorite": true,
+      "weekend": true,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:41.123Z",
-      "sourceUrl": "https://www.gustave.com/recettes/239/",
-      "weekend": true
+      "createdAt": "2026-11-21T13:50:41.123Z"
     },
     {
       "id": "imp1795269116123_76",
