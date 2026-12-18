@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:42:58.183Z",
+  "updatedAt": "2026-12-18T19:43:47.682Z",
   "recipes": [
+    {
+      "id": "r1797623025613",
+      "name": "Raclette",
+      "category": "Entrée",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwtXIlk8FQp5DzG9BuPHOOK69ZUFVG8ZNXZtFkmrLpNw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
+      "ingredients": [],
+      "steps": [],
+      "favorite": false,
+      "weekend": false,
+      "createdAt": "2026-12-18T19:43:45.613Z"
+    },
     {
       "id": "r1797622931979",
       "name": "Tartiflette",
