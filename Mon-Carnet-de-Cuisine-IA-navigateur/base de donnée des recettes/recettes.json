@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T10:47:25.306Z",
+  "updatedAt": "2026-12-18T19:39:43.341Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -1148,11 +1148,12 @@
       "id": "imp1795269116123_21",
       "name": "Burger BBQ cheese bacon",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg/960px-Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLvavMwikEJ6uEgfo0-ECXV0ReIuRxczesM2Ot8yhCjw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Pain burger",
@@ -1193,18 +1194,9 @@
         "sauce fumée (2 mayo,1 ke tchup, liquide fumée)"
       ],
       "favorite": true,
+      "weekend": true,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:35.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Cortney Martin from Houston, Texas, USA",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg",
-      "imageLicense": "CC BY 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Smashburger BBQ bacon cheddar burger with deep-fried onions",
-      "imageSearchRetryAt": 0,
-      "weekend": true
+      "createdAt": "2026-11-21T13:51:35.123Z"
     },
     {
       "id": "imp1795269116123_22",
