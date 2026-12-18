@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T10:46:17.439Z",
+  "updatedAt": "2026-12-18T10:46:22.061Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -1279,7 +1279,8 @@
       "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "imageProvider": "Wikimedia Commons",
       "imageTitle": "Eastbound FL 44 @ Wildwood Burger King",
-      "imageSearchRetryAt": 0
+      "imageSearchRetryAt": 0,
+      "weekend": true
     },
     {
       "id": "imp1795269116123_23",
