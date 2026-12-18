@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T10:46:22.061Z",
+  "updatedAt": "2026-12-18T10:46:44.756Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -3693,7 +3693,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:41.123Z",
-      "sourceUrl": "https://www.gustave.com/recettes/239/"
+      "sourceUrl": "https://www.gustave.com/recettes/239/",
+      "weekend": true
     },
     {
       "id": "imp1795269116123_76",
