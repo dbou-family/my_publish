@@ -1,7 +1,113 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:48:37.471Z",
+  "updatedAt": "2026-12-19T18:52:35.722Z",
   "recipes": [
+    {
+      "id": "r1797706354492",
+      "name": "Balotine de volaille aux champignons",
+      "category": "Plat",
+      "time": 60,
+      "servings": 5,
+      "difficulty": "Intermédiaire",
+      "image": "",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
+      "ingredients": [
+        [
+          "5 filets de poulet",
+          "à votre goût"
+        ],
+        [
+          "40g comté râpé",
+          "à votre goût"
+        ],
+        [
+          "50g Beurre environ",
+          "à votre goût"
+        ],
+        [
+          "Sel poivre",
+          "à votre goût"
+        ],
+        [
+          "Pour la duxelle",
+          "à votre goût"
+        ],
+        [
+          "500g de champignons (de paris blancs ou brun ou shitaké)",
+          "à votre goût"
+        ],
+        [
+          "2 échalotes",
+          "à votre goût"
+        ],
+        [
+          "2 gousses d'ail",
+          "à votre goût"
+        ],
+        [
+          "1/3 botte de persil",
+          "à votre goût"
+        ],
+        [
+          "Beurre 50g",
+          "à votre goût"
+        ],
+        [
+          "Sel poivre",
+          "à votre goût"
+        ]
+      ],
+      "steps": [
+        "Ingrédients 5 personnes",
+        "5 filets de poulet",
+        "40g comté râpé",
+        "50g Beurre environ",
+        "Sel poivre",
+        "Pour la duxelle :",
+        "500g de champignons (de paris blancs ou brun ou shitaké)",
+        "2 échalotes",
+        "2 gousses d'ail",
+        "1/3 botte de persil",
+        "Beurre 50g",
+        "Sel poivre",
+        "1-Faire la duxelle :",
+        "Hacher finement les champignons, les échalotes et l'ail.",
+        "A part hacher le persil.",
+        "Faire suer l'ensemble (hors persil) au beurre 40g sans coloration à feu moyen jusqu'à que le mélange soit cuit et ne rende plus d'eau.",
+        "Sur la dernière minute rajouter le persil, sel poivre et un noisette de beurre et finir le mélange sur feu vif.",
+        "Débarrasser et faire refroidir.",
+        "2-Préparation des filets :",
+        "Prendre les filets et les ouvrir en deux pour les dédoubler sans les trancher en entier. Après si besoin aplanir le filet entre 2 feuilles de papier sulfurisés en tapant avec une casserole, attention de ne pas faire trop fin.",
+        "3-Confectionner les ballotines :",
+        "Étendre un filet de poulet sur un papier film (Prévoir assez grand)",
+        "Saler poivrer",
+        "Mettre la duxelle sur la longueur au centre du filet avec un peu de conté râpé.",
+        "Rabattre les extrémités",
+        "Rouler le filet",
+        "Bien compacter et refermer le film",
+        "Le rouler pour reserrer.",
+        "Percer le film pour extraire l'air",
+        "Faire des nœuds aux extrémités pour que cela ne s'ouvre pas",
+        "Prendre un nouveau film refilmer la ballotine même principe sauf ne pas le percer. Et bien nouer.",
+        "Faire la même chose pour tous les filets",
+        "4-Cuisson",
+        "Faire chauffer une casserole large et haute (10cm) mettre les ballotines dans l'eau et posser une assiette dessus pour que les ballotines restent immergées.",
+        "Garder une eau frémissante. Environ 8",
+        "Couper le feu et laisser les ballotines encore 10 min dans l'eau",
+        "Les retirer et les faire refroidir",
+        "5- coloration et remise en température avant le repas",
+        "Une fois froide retirer le film",
+        "Dans une poêle faire revenir les ballotines dans un beurre noisette en arrosant bien du beurre.",
+        "Marquer tous les côtés pour une légère coloration",
+        "Mettre au four pour finir la réchauffe 10 min environ à 80 90°C.",
+        "Pour le service trancher les ballotines en biseau bien scier et ne pas trop appuyer pour maintenir la ballotine en forme."
+      ],
+      "favorite": false,
+      "weekend": false,
+      "createdAt": "2026-12-19T18:52:34.493Z",
+      "imageSearchState": "pending"
+    },
     {
       "id": "r1797623025613",
       "name": "Raclette",
