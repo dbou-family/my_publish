@@ -59,9 +59,15 @@
       "name": "banane",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1797673638206_54qzp",
+      "name": "électrique",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 10,
+  "initialTotal": 11,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
