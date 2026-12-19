@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:52:40.258Z",
+  "updatedAt": "2026-12-19T18:59:49.955Z",
   "recipes": [
     {
       "id": "r1797706354492",
@@ -1299,7 +1299,8 @@
       "favorite": true,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:36.123Z",
-      "sourceUrl": "https://cuisine.journaldesfemmes.fr/recette/314735-buche-de-noel-chocolat-et-creme-aux-marrons"
+      "sourceUrl": "https://cuisine.journaldesfemmes.fr/recette/314735-buche-de-noel-chocolat-et-creme-aux-marrons",
+      "noel": true
     },
     {
       "id": "imp1795269116123_21",
