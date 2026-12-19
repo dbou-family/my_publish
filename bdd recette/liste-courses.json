@@ -77,9 +77,15 @@
       "name": "Patates",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1797692482679_d6w6s",
+      "name": "Clémentines",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 13,
+  "initialTotal": 14,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
