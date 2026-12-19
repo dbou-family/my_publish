@@ -47,9 +47,15 @@
       "name": "oignon",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1797668152818_o01f1",
+      "name": "Céréales",
+      "qty": "",
+      "category": "epicerie-sucree"
     }
   ],
-  "initialTotal": 8,
+  "initialTotal": 9,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
