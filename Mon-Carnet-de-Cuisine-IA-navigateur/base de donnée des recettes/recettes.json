@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T19:08:52.872Z",
+  "updatedAt": "2026-12-19T19:09:00.005Z",
   "recipes": [
     {
       "id": "r1797706354492",
@@ -11263,7 +11263,8 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-21T13:48:11.123Z",
-      "sourceUrl": "https://www.grelinettecassolettes.com/2015/12/terrine-de-saumon-epicee-au-piment-d-espelette.html"
+      "sourceUrl": "https://www.grelinettecassolettes.com/2015/12/terrine-de-saumon-epicee-au-piment-d-espelette.html",
+      "noel": true
     },
     {
       "id": "imp1795269116123_226",
