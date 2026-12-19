@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T19:01:05.959Z",
+  "updatedAt": "2026-12-19T19:01:42.014Z",
   "recipes": [
     {
       "id": "r1797706354492",
@@ -8405,11 +8405,12 @@
       "id": "imp1795269116123_164",
       "name": "Porc laque",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Porc%2C_M.C._9854.jpg/960px-Porc%2C_M.C._9854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkF6qnxBXS19r8OQ3IMcHIy2zRawsv0PYaInItHg-gZA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "porc",
@@ -8436,16 +8437,9 @@
         "C pret"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:49:12.123Z",
-      "imageSearchState": "found",
-      "imageSearchRetryAt": 0,
-      "imageCredit": "Anonyme, sculpteur",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Porc,_M.C._9854.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Porc,_M.C._9854.jpg",
-      "imageLicense": "CC0",
-      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Porc, M.C. 9854"
+      "weekend": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:49:12.123Z"
     },
     {
       "id": "imp1795269116123_165",
