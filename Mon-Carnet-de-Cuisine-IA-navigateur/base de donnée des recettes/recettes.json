@@ -1,57 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:44:24.977Z",
+  "updatedAt": "2026-12-19T18:48:06.215Z",
   "recipes": [
-    {
-      "id": "r1797623025613",
-      "name": "Raclette",
-      "category": "Entrée",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwtXIlk8FQp5DzG9BuPHOOK69ZUFVG8ZNXZtFkmrLpNw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
-      "ingredients": [],
-      "steps": [],
-      "favorite": false,
-      "weekend": true,
-      "createdAt": "2026-12-18T19:43:45.613Z"
-    },
-    {
-      "id": "r1797622931979",
-      "name": "Tartiflette",
-      "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpZ--_4rjXDFfDgKRt0PtmPAbsHbVIm_0L56qOIMoIHg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
-      "ingredients": [
-        [
-          "Pomme de terre",
-          "à votre goût"
-        ],
-        [
-          "1 reblochon",
-          "à votre goût"
-        ],
-        [
-          "200 g de lardons",
-          "à votre goût"
-        ],
-        [
-          "creme fraiche",
-          "à votre goût"
-        ]
-      ],
-      "steps": [],
-      "favorite": true,
-      "weekend": true,
-      "createdAt": "2026-12-18T19:42:11.979Z",
-      "rating": 4.5
-    },
     {
       "id": "r1797152804237",
       "name": "Feuilletés apéritif",
@@ -164,12 +114,11 @@
       "id": "imp1795269116123_1",
       "name": "aioli",
       "category": "Sauce",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcelFkNSE_dP0Gb_bmYch3jAz7y5ou0qTQ-KIZ6lEjCg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Aioli_mit_Oliven.jpg/960px-Aioli_mit_Oliven.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "huile",
@@ -194,18 +143,25 @@
         "sel, poivre"
       ],
       "favorite": false,
-      "weekend": false,
-      "createdAt": "2026-11-21T13:51:55.123Z"
+      "createdAt": "2026-11-21T13:51:55.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Robert Kindermann aka RobertK . User RobertK on de.wikipedia",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Aioli_mit_Oliven.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Aioli_mit_Oliven.jpg",
+      "imageLicense": "CC BY-SA 2.0 de",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Aioli mit Oliven",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_2",
       "name": "Apéritifs à tartiner",
       "category": "Apéritif",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTVbbNU-99ygC0FiLG4iuPr--Y3_1eeTi4ief0yWcaDA&s=10",
-      "videoName": "",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
       "description": "Idées d'apéro",
       "ingredients": [],
       "steps": [
@@ -214,9 +170,10 @@
         "Série avec des blinis ou tartines, des bâtonnets de carottes, des radis, tomates cerises en été, des gressins, olives, dés de fêta, etc..."
       ],
       "favorite": true,
-      "weekend": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:54.123Z"
+      "createdAt": "2026-11-21T13:51:54.123Z",
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 1797618680133
     },
     {
       "id": "imp1795269116123_3",
@@ -1198,12 +1155,11 @@
       "id": "imp1795269116123_21",
       "name": "Burger BBQ cheese bacon",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLvavMwikEJ6uEgfo0-ECXV0ReIuRxczesM2Ot8yhCjw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg/960px-Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Pain burger",
@@ -1244,20 +1200,27 @@
         "sauce fumée (2 mayo,1 ke tchup, liquide fumée)"
       ],
       "favorite": true,
-      "weekend": true,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:35.123Z"
+      "createdAt": "2026-11-21T13:51:35.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Cortney Martin from Houston, Texas, USA",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Smashburger BBQ bacon cheddar burger with deep-fried onions",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_22",
       "name": "Burger steak house",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-O7FjyifDjZiRR9KAjRFgjzxGHhJp0IukdDf9PrKEzg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Eastbound_FL_44_%40_Wildwood_Burger_King.JPG/960px-Eastbound_FL_44_%40_Wildwood_Burger_King.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Pain burger",
@@ -1312,9 +1275,17 @@
         "Mayo"
       ],
       "favorite": true,
-      "weekend": true,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:34.123Z"
+      "createdAt": "2026-11-21T13:51:34.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "DanTD",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Eastbound_FL_44_@_Wildwood_Burger_King.JPG",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Eastbound_FL_44_@_Wildwood_Burger_King.JPG",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Eastbound FL 44 @ Wildwood Burger King",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_23",
@@ -3699,10 +3670,9 @@
       "category": "Plat",
       "time": 110,
       "servings": 1,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWda2s0j4s6-fny_jypFMPiB2uDIeC6cqxEHxRaOigEg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://www.gustave.com/images/recettes/grandes/tarte-flambee-flammenkueche-_239.jpg",
+      "description": "",
       "ingredients": [
         [
           "Faire une pâte à pizza (voir recette)",
@@ -3726,9 +3696,9 @@
         "Cuire 15min à 250°c à mi hauteur"
       ],
       "favorite": true,
-      "weekend": true,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:41.123Z"
+      "createdAt": "2026-11-21T13:50:41.123Z",
+      "sourceUrl": "https://www.gustave.com/recettes/239/"
     },
     {
       "id": "imp1795269116123_76",
@@ -7534,12 +7504,11 @@
       "id": "imp1795269116123_147",
       "name": "Pate à pizza",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRafdSKcq3WIuqm1xFzdQc8idlvfKues5bXOXQ-NanGg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "farine",
@@ -7571,8 +7540,9 @@
         "Four 200 20 minutes mi hauteur Ou 3 minutes au four à pizza à 250 Sans fumee Ou 6 minutes À 200 Cuisson 90 au lazer"
       ],
       "favorite": true,
-      "weekend": true,
-      "createdAt": "2026-11-21T13:49:29.123Z"
+      "createdAt": "2026-11-21T13:49:29.123Z",
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_148",
