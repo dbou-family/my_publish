@@ -65,9 +65,15 @@
       "name": "électrique",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1797679910338_ana7c",
+      "name": "briquet",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 11,
+  "initialTotal": 12,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
