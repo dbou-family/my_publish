@@ -83,9 +83,15 @@
       "name": "Clémentines",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1797789977904_vldq8",
+      "name": "verveine",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 14,
+  "initialTotal": 15,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
