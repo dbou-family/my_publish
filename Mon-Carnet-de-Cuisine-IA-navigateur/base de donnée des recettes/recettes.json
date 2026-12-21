@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:27:47.688Z",
+  "updatedAt": "2026-12-21T08:47:18.536Z",
   "recipes": [
     {
       "id": "r1797706354492",
@@ -10254,9 +10254,12 @@
         ]
       ],
       "steps": [
+        "Préparation qui necessite de commencer le soir",
+        "Lendemain sechage",
+        "Surlendemain fumage et prise de la fumé",
         "Préparer le melange sel sucre",
         "Parer le saumon en enlèvent les arrêtés,la peau",
-        "Faire un saumon gravelax en mettant le saumon dans le melange sucre pendant 12 h au frigo",
+        "Faire un saumon gravelax en mettant le saumon dans le melange sucre sel pendant 12 h au frigo",
         "Au matin soritr du frigo,rincer,et laisser sécher 18 heures au frigo",
         "Fumer 5h",
         "Mettre sous film.et laisser reposer une.nuit au frigo"
