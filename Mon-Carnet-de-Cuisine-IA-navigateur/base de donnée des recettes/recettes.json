@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:27:36.576Z",
+  "updatedAt": "2026-12-21T08:27:47.688Z",
   "recipes": [
     {
       "id": "r1797706354492",
@@ -10233,11 +10233,12 @@
       "id": "imp1795269116123_206",
       "name": "Saumon fumee",
       "category": "Entrée",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSKj2B7WCYou5u1zmPPVepNKnar3n_MKWVEMyK5qq8SbIANZE8rX7MdbrymLD6fDf40oPN__2wczUMWr5jYgXyju9DtTKDa-n75E4WRbwk&usqp=CAc",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "saumon",
@@ -10261,10 +10262,9 @@
         "Mettre sous film.et laisser reposer une.nuit au frigo"
       ],
       "favorite": true,
-      "createdAt": "2026-11-21T13:48:30.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1797928052313,
-      "noel": true
+      "weekend": false,
+      "noel": true,
+      "createdAt": "2026-11-21T13:48:30.123Z"
     },
     {
       "id": "imp1795269116123_207",
