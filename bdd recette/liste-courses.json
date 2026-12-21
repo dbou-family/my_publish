@@ -89,9 +89,15 @@
       "name": "saumon",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1797874979713_uidlz",
+      "name": "citron",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 15,
+  "initialTotal": 16,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
