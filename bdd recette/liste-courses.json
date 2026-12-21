@@ -83,6 +83,12 @@
       "name": "verveine",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1797874943639_zz55y",
+      "name": "saumon",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
   "initialTotal": 15,
