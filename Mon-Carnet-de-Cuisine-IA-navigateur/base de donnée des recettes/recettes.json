@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T18:53:43.201Z",
+  "updatedAt": "2026-12-22T20:02:37.895Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -409,11 +409,12 @@
       "id": "imp1795269116123_8",
       "name": "Beignet la base",
       "category": "Entrée",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR55sENfgZeTPNqwThhk0nwVIb5I2OIysinAwbwElKgkw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "farine",
@@ -440,9 +441,10 @@
         "Mélanger le tout et faire et faire  de bon beignet"
       ],
       "favorite": true,
-      "createdAt": "2026-11-21T13:51:48.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798049955264
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:51:48.123Z"
     },
     {
       "id": "imp1795269116123_9",
