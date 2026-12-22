@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T20:03:15.253Z",
+  "updatedAt": "2026-12-22T20:03:59.581Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -491,11 +491,12 @@
       "id": "imp1795269116123_10",
       "name": "Bisque de crevette",
       "category": "Entrée",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Shrimp_Bisque.jpg/960px-Shrimp_Bisque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb9FeFGqoixqoaD8uuSVnhqL9P26oFZMQm74lLOCq_Cg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "carcasse de crevettes soit 500g de crevettes",
@@ -530,17 +531,11 @@
         "_Faire revenir les têtes de crevettes dans d'i beurre et de l huile _En // émincer oignons,carotte et et presse ail et verser dans la préparation _Quand l appareil accroche, déglacer au vin blanc et rajouter de coulis de tomate à hauteur _Laisser mijoter _Passer au mixer _Completer en rajoutant de l eau et remettre à mijoter _Passer au chinois _Rajouter de la crème liquide _Servir"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:46.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "French Recipes",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Shrimp_Bisque.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Shrimp_Bisque.jpg",
-      "imageLicense": "CC BY-SA 3.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Shrimp Bisque",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:51:46.123Z"
     },
     {
       "id": "imp1795269116123_11",
