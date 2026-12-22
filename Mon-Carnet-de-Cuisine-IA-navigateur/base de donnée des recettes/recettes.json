@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T20:02:37.895Z",
+  "updatedAt": "2026-12-22T20:02:44.740Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -440,7 +440,7 @@
       "steps": [
         "Mélanger le tout et faire et faire  de bon beignet"
       ],
-      "favorite": true,
+      "favorite": false,
       "weekend": false,
       "training": false,
       "noel": false,
