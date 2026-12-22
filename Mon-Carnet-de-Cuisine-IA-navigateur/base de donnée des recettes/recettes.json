@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T18:33:50.193Z",
+  "updatedAt": "2026-12-22T18:43:47.295Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -815,7 +815,8 @@
       "createdAt": "2026-11-21T13:51:41.123Z",
       "sourceUrl": "http://cuisinedegaelle.canalblog.com/archives/2011/12/11/22940539.html",
       "noel": false,
-      "weekend": false
+      "weekend": false,
+      "training": true
     },
     {
       "id": "imp1795269116123_16",
