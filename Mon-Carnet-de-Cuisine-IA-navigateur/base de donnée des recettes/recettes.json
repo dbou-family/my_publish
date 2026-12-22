@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T17:45:51.324Z",
+  "updatedAt": "2026-12-22T17:52:21.458Z",
   "recipes": [
     {
       "id": "r1797152804237",
@@ -8636,13 +8636,14 @@
       "category": "Plat",
       "time": 60,
       "servings": 4,
-      "difficulty": "",
+      "difficulty": "Facile",
       "image": "https://cdn.lacuisinedannie.com/images/178.jpg",
-      "description": "C'est une recette de quenelles lyonnaises natures ou typiquement au brochet :-)",
+      "videoName": "",
+      "description": "C'est une recette de quenelles lyonnaises natures ou typiquement au brochet :-)\nLa cuisson au four fait gonfler les quenelles mais pas la cuisson à la poele",
       "ingredients": [
         [
           "Pour 9 quenelles natures",
-          "Non précisée"
+          "à votre goût"
         ],
         [
           "eau",
@@ -8665,8 +8666,8 @@
           "3"
         ],
         [
-          "Facultatif :",
-          "Non précisée"
+          "Facultatif",
+          ": Non précisée"
         ],
         [
           "à 300 g environ de poisson à chair blanche (brochet et / ou merlan...) ou de volaille et 1 blanc d’œuf",
@@ -8685,9 +8686,10 @@
         "Le pochage: Porter une grande casserole d'eau à ébullition pour y faire pocher les quenelles jusqu'à ce qu'elles remontent à la surface, les égoutter: Les quenelles sont prêtes à être utilisées Autre solution pocher.dans du lait Cuisson au four dans une sauce courante pendant 30 minutes"
       ],
       "favorite": true,
+      "weekend": false,
+      "noel": false,
       "rating": 3.5,
-      "createdAt": "2026-11-21T13:49:03.123Z",
-      "sourceUrl": "https://lacuisinedannie.20minutes.fr/recette-faire-ses-quenelles-178.html#commentaires"
+      "createdAt": "2026-11-21T13:49:03.123Z"
     },
     {
       "id": "imp1795269116123_174",
