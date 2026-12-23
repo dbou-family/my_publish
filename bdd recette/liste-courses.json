@@ -173,6 +173,12 @@
       "name": "Volaille",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1798043064985_6ttah",
+      "name": "Champignions",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
   "initialTotal": 31,
