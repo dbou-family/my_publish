@@ -113,9 +113,15 @@
       "name": "Crème de marrons",
       "qty": "",
       "category": "epicerie-sucree"
+    },
+    {
+      "id": "item_1798007399139_vytqo",
+      "name": "Mascarpone",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 19,
+  "initialTotal": 20,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
