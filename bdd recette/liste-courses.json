@@ -179,9 +179,15 @@
       "name": "Vin",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1798029919300_5gtug",
+      "name": "rape parmesan",
+      "qty": "",
+      "category": "bricolage"
     }
   ],
-  "initialTotal": 30,
+  "initialTotal": 31,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
