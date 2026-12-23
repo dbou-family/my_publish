@@ -149,9 +149,15 @@
       "name": "Pop",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1798008541600_80rum",
+      "name": "Fromages vendredi",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 25,
+  "initialTotal": 26,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
