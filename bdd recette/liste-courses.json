@@ -137,9 +137,15 @@
       "name": "Oeufs de lump",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1798007682559_ini8t",
+      "name": "Toasts",
+      "qty": "",
+      "category": "boulangerie"
     }
   ],
-  "initialTotal": 23,
+  "initialTotal": 24,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
