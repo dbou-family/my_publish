@@ -125,9 +125,15 @@
       "name": "Farine",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1798007597819_mcrag",
+      "name": "Oeufs",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 21,
+  "initialTotal": 22,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
