@@ -16,11 +16,11 @@ Ouvrez `index.html` pour parcourir le carnet. Les fonctions classiques sont disp
 
 ## Lecture vocale Piper (activation dans le site)
 
-Dans une fiche recette, le bouton « Activer la voix Piper » télécharge le moteur WebAssembly et la voix française fr_FR-siwis-medium au premier usage. L’opération se fait depuis le navigateur, sans Python, compte ni abonnement. La voix (environ 60 Mo) est conservée dans le cache du navigateur. Les recettes sont ensuite synthétisées sur l’appareil et ne sont pas envoyées à un service de voix en ligne. Une connexion Internet est nécessaire au premier téléchargement.
+Dans une fiche recette, le bouton « Activer la voix Piper » télécharge le moteur WebAssembly et la voix française fr_FR-upmc-medium (voix Jessica) au premier usage. L’opération se fait depuis le navigateur, sans Python, compte ni abonnement. La voix (environ 77 Mo) est conservée dans le cache du navigateur. Les recettes sont ensuite synthétisées sur l’appareil et ne sont pas envoyées à un service de voix en ligne. Une connexion Internet est nécessaire au premier téléchargement.
 
 La lecture peut aussi démarrer directement avec « Lire la recette » ; le carnet prépare alors Piper à la demande. Le débit est réglable, avec pause et arrêt. Si Piper ne peut pas être chargé, la voix intégrée au navigateur prend le relais. Il faut ouvrir le carnet depuis son site HTTPS ; l’ouverture directe du fichier HTML peut bloquer le moteur WebAssembly.
 
-Le navigateur télécharge le runtime depuis [piper-tts.github.io](https://github.com/piper-tts/piper-tts.github.io) et le modèle vocal depuis Hugging Face au premier clic. Les données de la voix siwis sont sous CC-BY 4.0 (voir sa [fiche de licence](https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/siwis/medium)).
+Le navigateur télécharge le runtime depuis [piper-tts.github.io](https://github.com/piper-tts/piper-tts.github.io) et le modèle vocal depuis Hugging Face au premier clic. Le modèle UPMC propose deux voix ; le carnet sélectionne Jessica (speaker 0). Les données vocales sont sous CC-BY-SA 4.0 (voir la [fiche du modèle UPMC](https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/upmc/medium)).
 
 ## IA sans clé API ni installation
 
