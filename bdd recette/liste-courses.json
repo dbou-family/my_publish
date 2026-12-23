@@ -101,9 +101,15 @@
       "name": "Foie gras",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1798007316580_8t1ew",
+      "name": "Marrons glacés",
+      "qty": "",
+      "category": "epicerie-sucree"
     }
   ],
-  "initialTotal": 17,
+  "initialTotal": 18,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
