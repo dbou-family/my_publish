@@ -107,9 +107,15 @@
       "name": "Marrons glacés",
       "qty": "",
       "category": "epicerie-sucree"
+    },
+    {
+      "id": "item_1798007326516_pjayn",
+      "name": "Crème de marrons",
+      "qty": "",
+      "category": "epicerie-sucree"
     }
   ],
-  "initialTotal": 18,
+  "initialTotal": 19,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
