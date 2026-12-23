@@ -131,9 +131,15 @@
       "name": "Oeufs",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798007670005_hgo7j",
+      "name": "Oeufs de lump",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 22,
+  "initialTotal": 23,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
