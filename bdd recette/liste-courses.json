@@ -161,9 +161,15 @@
       "name": "Huitres",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1798008595248_08rxx",
+      "name": "Beurre",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 27,
+  "initialTotal": 28,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
