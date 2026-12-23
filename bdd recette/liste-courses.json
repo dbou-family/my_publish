@@ -167,9 +167,15 @@
       "name": "metre en bois",
       "qty": "",
       "category": "bricolage"
+    },
+    {
+      "id": "item_1798009935480_a9x26",
+      "name": "collier de serrage",
+      "qty": "",
+      "category": "bricolage"
     }
   ],
-  "initialTotal": 28,
+  "initialTotal": 29,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
