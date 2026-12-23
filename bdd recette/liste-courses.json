@@ -95,9 +95,15 @@
       "name": "citron",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1798007302992_36roe",
+      "name": "Foie gras",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 16,
+  "initialTotal": 17,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
