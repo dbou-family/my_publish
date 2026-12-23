@@ -143,15 +143,9 @@
       "name": "Toasts",
       "qty": "",
       "category": "boulangerie"
-    },
-    {
-      "id": "item_1798008518402_fsc6g",
-      "name": "Pop",
-      "qty": "",
-      "category": "boulangerie"
     }
   ],
-  "initialTotal": 25,
+  "initialTotal": 24,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
