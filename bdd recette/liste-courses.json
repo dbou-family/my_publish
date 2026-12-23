@@ -167,6 +167,12 @@
       "name": "rape parmesan",
       "qty": "",
       "category": "bricolage"
+    },
+    {
+      "id": "item_1798043051204_bm8py",
+      "name": "Volaille",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
   "initialTotal": 31,
