@@ -173,9 +173,15 @@
       "name": "collier de serrage",
       "qty": "",
       "category": "bricolage"
+    },
+    {
+      "id": "item_1798027461578_rtuzw",
+      "name": "Vin",
+      "qty": "",
+      "category": "boissons"
     }
   ],
-  "initialTotal": 29,
+  "initialTotal": 30,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
