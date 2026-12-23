@@ -155,9 +155,15 @@
       "name": "Fromages vendredi",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798008579055_lgphk",
+      "name": "Huitres",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 26,
+  "initialTotal": 27,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
