@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T18:28:28.184Z",
+  "updatedAt": "2026-12-24T18:30:46.087Z",
   "recipes": [
     {
       "id": "r1798136903271",
@@ -923,11 +923,12 @@
       "id": "imp1795269116123_17",
       "name": "Boulette de viande",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 3,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS418g8ixJ6-gP7Yw6EM5OmOMYXalqPIw1_q4QlmPqoMQ&s=10",
+      "videoName": "",
+      "description": "Boulettes de viandes pour des pates aux boulettes par exemple",
       "ingredients": [
         [
           "steak  ou 3x125g de porc",
@@ -964,9 +965,10 @@
         "Faire cuire a feu tres vif pour bien saisir les boulettes"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:51:39.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798201156924
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:51:39.123Z"
     },
     {
       "id": "imp1795269116123_18",
