@@ -53,6 +53,12 @@
       "name": "Crème fraiche",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798117296473_gx0vy",
+      "name": "Lingettes soupline",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
   "initialTotal": 31,
