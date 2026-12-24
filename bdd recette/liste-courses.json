@@ -41,6 +41,12 @@
       "name": "rape parmesan",
       "qty": "",
       "category": "bricolage"
+    },
+    {
+      "id": "item_1798117273478_ixnm7",
+      "name": "Penne",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
   "initialTotal": 31,
