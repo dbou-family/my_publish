@@ -14,14 +14,6 @@ Ouvrez `index.html` pour parcourir le carnet. Les fonctions classiques sont disp
 - Extraction de texte visible sur une photo ou de texte de recette fourni.
 - Recherche d’image Openverse quand une recette est enregistrée sans photo, avec crédit et licence quand disponibles.
 
-## Lecture vocale Piper (activation dans le site)
-
-Dans une fiche recette, le bouton « Activer la voix Piper » télécharge le moteur WebAssembly et la voix française fr_FR-upmc-medium (voix Jessica) au premier usage. L’opération se fait depuis le navigateur, sans Python, compte ni abonnement. La voix (environ 77 Mo) est conservée dans le cache du navigateur. Les recettes sont ensuite synthétisées sur l’appareil et ne sont pas envoyées à un service de voix en ligne. Une connexion Internet est nécessaire au premier téléchargement.
-
-La lecture peut aussi démarrer directement avec « Lire la recette » ; le carnet prépare alors Piper à la demande. Le débit est réglable, avec pause et arrêt. Si Piper ne peut pas être chargé, la voix intégrée au navigateur prend le relais. Il faut ouvrir le carnet depuis son site HTTPS ; l’ouverture directe du fichier HTML peut bloquer le moteur WebAssembly.
-
-Le navigateur télécharge le runtime depuis [piper-tts.github.io](https://github.com/piper-tts/piper-tts.github.io) et le modèle vocal depuis Hugging Face au premier clic. Le modèle UPMC propose deux voix ; le carnet sélectionne Jessica (speaker 0). Les données vocales sont sous CC-BY-SA 4.0 (voir la [fiche du modèle UPMC](https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/upmc/medium)).
-
 ## IA sans clé API ni installation
 
 Au premier clic sur le bouton grisé « Préparer l’IA », l’application explique le téléchargement depuis jsDelivr et Hugging Face et demande l’accord de l’utilisateur. Sans accord, rien n’est téléchargé et le bouton reste grisé. Après acceptation, une barre indique la progression du chargement de Transformers.js et du modèle vision SmolVLM-256M, dans un worker du navigateur. À la fin, une confirmation s’affiche et le bouton « Générer avec l’IA » devient disponible. Le navigateur conserve le moteur et le modèle en cache.
