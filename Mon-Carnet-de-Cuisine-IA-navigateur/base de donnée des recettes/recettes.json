@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:38:44.455Z",
+  "updatedAt": "2026-12-25T08:40:42.375Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -14,15 +14,15 @@
       "description": "Coquilles saint jacques gratinées",
       "ingredients": [
         [
-          "4 coquilles saint jacques",
+          "coquilles saint jacques 4",
           "à votre goût"
         ],
         [
-          "12 saint jacques",
+          "saints jacques 12",
           "à votre goût"
         ],
         [
-          "parmesan",
+          "parmesans",
           "à votre goût"
         ],
         [
@@ -30,17 +30,17 @@
           "à votre goût"
         ],
         [
-          "10 cl de crème liquide",
+          "crème liquide 10 cl",
           "à votre goût"
         ]
       ],
       "steps": [
-        "Marquer les noix de saint jacques dans une peole beurrée",
+        "Marquer les noix de saint jacques dans une poele beurrée",
         "Disposer 3 noix par coquilles",
-        "Deglacer le poele avec la creme liquide",
+        "Déglacer le poêle avec la crème liquide",
         "une pincée de sel",
-        "Mettre la creme dans les coquilles",
-        "soupoudrer de panure et de parmesan",
+        "Mettre la crème dans les coquilles",
+        "saupoudrer de panure et de parmesan",
         "Mettre au four en mode grill 70% et bien surveiller",
         "Servir chaud"
       ],
@@ -48,17 +48,8 @@
       "weekend": false,
       "training": false,
       "noel": true,
-      "createdAt": "2026-12-25T08:38:15.182Z",
-      "imageSearchState": "found",
-      "imageCredit": "INRA DIST",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Coquille_saint-jacques_des_C%C3%B4tes-d%27Armor_ouverte.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Coquille_saint-jacques_des_C%C3%B4tes-d%27Armor_ouverte.jpg",
-      "imageLicense": "CC BY 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Coquille saint-jacques des Côtes-d'Armor ouverte",
-      "imageSearchRetryAt": 0,
-      "rating": 5
+      "rating": 5,
+      "createdAt": "2026-12-25T08:38:15.182Z"
     },
     {
       "id": "r1798186772011",
