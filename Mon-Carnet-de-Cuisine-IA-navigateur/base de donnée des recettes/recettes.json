@@ -1,7 +1,42 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T20:11:58.546Z",
+  "updatedAt": "2026-12-25T08:19:37.397Z",
   "recipes": [
+    {
+      "id": "r1798186772011",
+      "name": "Ballotine de Volaille au foie gras",
+      "category": "Plat",
+      "time": 60,
+      "servings": 4,
+      "difficulty": "Intermédiaire",
+      "image": "",
+      "videoName": "",
+      "description": "Ballotine de foie gras . prévoir une sauce d'accompagnement et du riz ou champignons\n\nNotes: \nPochage de 10min trop long, ca fait fondre le gras du foie gras: réduction prise en compte dans la recette actuelle",
+      "ingredients": [
+        [
+          "2 filets de volaille",
+          "à votre goût"
+        ],
+        [
+          "2 médaillons de foie gras",
+          "à votre goût"
+        ]
+      ],
+      "steps": [
+        "Mettre les filets de volaille en plaque pour faire de ballotines",
+        "Mettre au centre le foie gras",
+        "Rouler  en ballotine par double serrage en papier sulfurisé",
+        "Faire cuire en pochage pendant 5 minutes",
+        "Enfin finir de marquer dans une peoele avec du beurre 3 minutes"
+      ],
+      "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-12-25T08:19:32.011Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798273172587
+    },
     {
       "id": "r1798136903271",
       "name": "Chips de peau de saumon",
