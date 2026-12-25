@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:40:42.375Z",
+  "updatedAt": "2026-12-25T08:41:11.423Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9,7 +9,7 @@
       "time": 30,
       "servings": 4,
       "difficulty": "Facile",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Coquille_saint-jacques_des_C%C3%B4tes-d%27Armor_ouverte.jpg/960px-Coquille_saint-jacques_des_C%C3%B4tes-d%27Armor_ouverte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5cBvyn7IFBu6hYXXSBf5kxqX7gEcXY6rzTD0YmRk-Wg&s=10",
       "videoName": "",
       "description": "Coquilles saint jacques gratinées",
       "ingredients": [
