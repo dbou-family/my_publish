@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:41:15.326Z",
+  "updatedAt": "2026-12-25T08:43:41.242Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -58,7 +58,7 @@
       "time": 60,
       "servings": 4,
       "difficulty": "Intermédiaire",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd8BYY_6P4RTGjaw8agM5EwlSqMBCpnJoufbUZgazzkg&s=10",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMuY30U8XIm9vPIKMZtKXzIwQFtsk-sWDu0q1NzqfE4Q&s=10",
       "videoName": "",
       "description": "Ballotine de foie gras. prévoir une sauce d'accompagnement et du riz ou champignons\n\nNotes : \nPochage de 10 min trop long, ça fait fondre le gras du foie gras : réduction prise en compte dans la recette actuelle",
       "ingredients": [
@@ -82,8 +82,8 @@
       "weekend": false,
       "training": true,
       "noel": true,
-      "createdAt": "2026-12-25T08:19:32.011Z",
-      "rating": 2.5
+      "rating": 2.5,
+      "createdAt": "2026-12-25T08:19:32.011Z"
     },
     {
       "id": "r1798136903271",
