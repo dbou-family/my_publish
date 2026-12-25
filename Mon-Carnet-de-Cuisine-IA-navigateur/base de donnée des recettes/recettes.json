@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:22:22.981Z",
+  "updatedAt": "2026-12-25T08:24:10.871Z",
   "recipes": [
     {
       "id": "r1798186772011",
@@ -9,9 +9,9 @@
       "time": 60,
       "servings": 4,
       "difficulty": "Intermédiaire",
-      "image": "",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd8BYY_6P4RTGjaw8agM5EwlSqMBCpnJoufbUZgazzkg&s=10",
       "videoName": "",
-      "description": "Ballotine de foie gras . prévoir une sauce d'accompagnement et du riz ou champignons\n\nNotes: \nPochage de 10min trop long, ca fait fondre le gras du foie gras: réduction prise en compte dans la recette actuelle",
+      "description": "Ballotine de foie gras. prévoir une sauce d'accompagnement et du riz ou champignons\n\nNotes : \nPochage de 10 min trop long, ça fait fondre le gras du foie gras : réduction prise en compte dans la recette actuelle",
       "ingredients": [
         [
           "2 filets de volaille",
@@ -25,17 +25,15 @@
       "steps": [
         "Mettre les filets de volaille en plaque pour faire de ballotines",
         "Mettre au centre le foie gras",
-        "Rouler  en ballotine par double serrage en papier sulfurisé",
+        "Rouler en ballotine par double serrage en papier sulfurisé",
         "Faire cuire en pochage pendant 5 minutes",
-        "Enfin finir de marquer dans une peoele avec du beurre 3 minutes"
+        "Enfin finir de marquer dans une poêlé avec du beurre 3 minutes"
       ],
       "favorite": false,
       "weekend": false,
       "training": false,
       "noel": false,
-      "createdAt": "2026-12-25T08:19:32.011Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798273172587
+      "createdAt": "2026-12-25T08:19:32.011Z"
     },
     {
       "id": "r1798136903271",
