@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:38:39.992Z",
+  "updatedAt": "2026-12-25T08:38:44.455Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -44,10 +44,10 @@
         "Mettre au four en mode grill 70% et bien surveiller",
         "Servir chaud"
       ],
-      "favorite": false,
+      "favorite": true,
       "weekend": false,
       "training": false,
-      "noel": false,
+      "noel": true,
       "createdAt": "2026-12-25T08:38:15.182Z",
       "imageSearchState": "found",
       "imageCredit": "INRA DIST",
