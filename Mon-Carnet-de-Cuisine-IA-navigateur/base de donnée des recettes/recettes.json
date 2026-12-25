@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:48:10.818Z",
+  "updatedAt": "2026-12-25T08:49:29.559Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -182,7 +182,7 @@
       "time": 20,
       "servings": 4,
       "difficulty": "Facile",
-      "image": "https://static.750g.com/images/600-600/c42117db086bcf5bdc1444a57575bc7a/ail-marine-au-vinaigre.jpg",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU3v8tTGrNPvHMIOnjxpagt1liVOKxYLTRuwr5YKXoVA&s",
       "videoName": "",
       "description": "Ail au vinaigre: une idée originale à présenter au moment de l'apéritif. Dégustez l'ail comme vous ne l'avez jamais goûté... Une petite ressemblance aux olives marinées, à essayer !",
       "ingredients": [
@@ -229,6 +229,8 @@
       ],
       "favorite": false,
       "weekend": false,
+      "training": false,
+      "noel": false,
       "createdAt": "2026-11-21T13:51:56.123Z"
     },
     {
