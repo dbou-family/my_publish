@@ -7,7 +7,7 @@ function setupRecipeCorrection() {
   const section = document.createElement('div');
   section.className = 'field full recipe-correction';
   section.innerHTML = `
-    <button type="button" class="recipe-correction-button" id="checkRecipeText">
+    <button type="button" class="small-action recipe-correction-button" id="checkRecipeText">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M3 16 8 4l5 12M5 12h6M13 18l3 3 6-7"/>
       </svg>
