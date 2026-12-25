@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:38:17.349Z",
+  "updatedAt": "2026-12-25T08:38:21.231Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9,7 +9,7 @@
       "time": 30,
       "servings": 4,
       "difficulty": "Facile",
-      "image": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Coquille_saint-jacques_des_C%C3%B4tes-d%27Armor_ouverte.jpg/960px-Coquille_saint-jacques_des_C%C3%B4tes-d%27Armor_ouverte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "videoName": "",
       "description": "Coquilles saint jacques gratinées",
       "ingredients": [
@@ -49,7 +49,15 @@
       "training": false,
       "noel": false,
       "createdAt": "2026-12-25T08:38:15.182Z",
-      "imageSearchState": "pending"
+      "imageSearchState": "found",
+      "imageCredit": "INRA DIST",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Coquille_saint-jacques_des_C%C3%B4tes-d%27Armor_ouverte.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Coquille_saint-jacques_des_C%C3%B4tes-d%27Armor_ouverte.jpg",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Coquille saint-jacques des Côtes-d'Armor ouverte",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "r1798186772011",
