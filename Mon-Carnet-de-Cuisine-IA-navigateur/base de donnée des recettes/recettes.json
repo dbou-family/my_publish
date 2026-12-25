@@ -1,7 +1,56 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:27:54.806Z",
+  "updatedAt": "2026-12-25T08:38:17.349Z",
   "recipes": [
+    {
+      "id": "r1798187895182",
+      "name": "Coquille saint jacques",
+      "category": "Entrée",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "",
+      "videoName": "",
+      "description": "Coquilles saint jacques gratinées",
+      "ingredients": [
+        [
+          "4 coquilles saint jacques",
+          "à votre goût"
+        ],
+        [
+          "12 saint jacques",
+          "à votre goût"
+        ],
+        [
+          "parmesan",
+          "à votre goût"
+        ],
+        [
+          "Panure",
+          "à votre goût"
+        ],
+        [
+          "10 cl de crème liquide",
+          "à votre goût"
+        ]
+      ],
+      "steps": [
+        "Marquer les noix de saint jacques dans une peole beurrée",
+        "Disposer 3 noix par coquilles",
+        "Deglacer le poele avec la creme liquide",
+        "une pincée de sel",
+        "Mettre la creme dans les coquilles",
+        "soupoudrer de panure et de parmesan",
+        "Mettre au four en mode grill 70% et bien surveiller",
+        "Servir chaud"
+      ],
+      "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-12-25T08:38:15.182Z",
+      "imageSearchState": "pending"
+    },
     {
       "id": "r1798186772011",
       "name": "Ballotine de Volaille au foie gras",
