@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:38:33.400Z",
+  "updatedAt": "2026-12-25T08:38:39.992Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -57,7 +57,8 @@
       "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "imageProvider": "Wikimedia Commons",
       "imageTitle": "Coquille saint-jacques des Côtes-d'Armor ouverte",
-      "imageSearchRetryAt": 0
+      "imageSearchRetryAt": 0,
+      "rating": 5
     },
     {
       "id": "r1798186772011",
