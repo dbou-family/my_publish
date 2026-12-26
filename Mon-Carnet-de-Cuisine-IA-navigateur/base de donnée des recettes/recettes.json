@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T11:57:21.013Z",
+  "updatedAt": "2026-12-26T13:49:28.974Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -2133,11 +2133,12 @@
       "id": "imp1795269116123_38",
       "name": "Confit d'oignons maison",
       "category": "Sauce",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://img-3.journaldesfemmes.fr/ENZS830WIml8UCDkPmXVx_O_9ao=/1500x/4f163ff19f704403aeb6eda100692784/ccmcms-jdf/39694833.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaMlJ1D7Hab6TB6dhphFwEOrnmtC_GB4MmLP6VNIACvg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "oignons",
@@ -2161,6 +2162,9 @@
         "Ajouter le vin, sel, poivre et sucre. Mélanger régulièrement jusqu'à la réduction complète du vin. (Ne pas mettre le vin avant la cuisson des oignons car le vin à pour effet d'empêcher la cuisson des légumes!)"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:18.123Z"
     },
