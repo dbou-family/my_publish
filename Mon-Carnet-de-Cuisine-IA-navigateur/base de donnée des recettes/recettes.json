@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T11:56:57.674Z",
+  "updatedAt": "2026-12-26T11:57:03.278Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -1459,8 +1459,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:33.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1798201156929
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798372615754
     },
     {
       "id": "imp1795269116123_24",
@@ -1565,8 +1565,8 @@
       ],
       "favorite": true,
       "createdAt": "2026-11-21T13:51:31.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1798201156930
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798372616057
     },
     {
       "id": "imp1795269116123_26",
@@ -1590,8 +1590,8 @@
       "favorite": true,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:30.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1798201156939
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798372616168
     },
     {
       "id": "imp1795269116123_27",
