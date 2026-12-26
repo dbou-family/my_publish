@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T11:57:03.278Z",
+  "updatedAt": "2026-12-26T11:57:21.013Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9369,7 +9369,8 @@
       "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "imageProvider": "Wikimedia Commons",
       "imageTitle": "Bol de riz au lait",
-      "imageSearchRetryAt": 0
+      "imageSearchRetryAt": 0,
+      "training": true
     },
     {
       "id": "imp1795269116123_186",
