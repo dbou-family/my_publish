@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:55:06.171Z",
+  "updatedAt": "2026-12-27T08:55:22.272Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -8078,11 +8078,12 @@
       "id": "imp1795269116123_157",
       "name": "Poisson à la catalane",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 6,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToJpLjKC1atQZxeyRcV39htCo_R1w-o6DIrJoHQo7YEw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "poisson",
@@ -8133,10 +8134,11 @@
         "Faire cuire le poisson avec un peu de chapelure et servir"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:49:19.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760815
+      "createdAt": "2026-11-21T13:49:19.123Z"
     },
     {
       "id": "imp1795269116123_158",
