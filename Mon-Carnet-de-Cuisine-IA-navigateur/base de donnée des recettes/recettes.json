@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:59:58.718Z",
+  "updatedAt": "2026-12-27T09:00:17.727Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9068,10 +9068,11 @@
       "name": "Rhum arrangé clementine",
       "category": "Plat",
       "time": 3,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-nJvq8Q2kVmaT4VYGbtQl3hCtJVDz1LkbdcgoSdim0w&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "rhum  blanc",
@@ -9108,10 +9109,10 @@
         "Mettre tout dans la bouteille"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:48:58.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760832,
-      "training": true
+      "weekend": false,
+      "training": true,
+      "noel": false,
+      "createdAt": "2026-11-21T13:48:58.123Z"
     },
     {
       "id": "imp1795269116123_179",
