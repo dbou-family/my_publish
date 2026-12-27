@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:13:20.204Z",
+  "updatedAt": "2026-12-27T08:13:23.701Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -1063,7 +1063,7 @@
       "training": false,
       "noel": false,
       "createdAt": "2026-11-21T13:51:39.123Z",
-      "rating": 3.5
+      "rating": 5
     },
     {
       "id": "imp1795269116123_18",
