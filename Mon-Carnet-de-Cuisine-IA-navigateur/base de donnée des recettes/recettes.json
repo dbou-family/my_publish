@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:44:32.164Z",
+  "updatedAt": "2026-12-27T08:44:46.720Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6143,9 +6143,10 @@
       "category": "Dessert",
       "time": 60,
       "servings": 24,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWfk3FeOqKM9sSG81cgL8o3KTN5QaYGJTG-lO8vYBrLA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "blancs d oeuf",
@@ -6186,10 +6187,11 @@
         "Enfourner pour 1h30 pour une cuisson  parfaite"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:55.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760770
+      "createdAt": "2026-11-21T13:49:55.123Z"
     },
     {
       "id": "imp1795269116123_122",
