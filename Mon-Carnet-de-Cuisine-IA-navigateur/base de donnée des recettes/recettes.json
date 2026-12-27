@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:19:50.060Z",
+  "updatedAt": "2026-12-27T08:20:09.358Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3584,9 +3584,10 @@
       "category": "Plat",
       "time": 40,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://res.cloudinary.com/hv9ssmzrz/image/fetch/c_fill,f_auto,h_360,q_auto,w_740/https://s3-eu-west-1.amazonaws.com/images-ca-1-0-1-eu/recipe_photos/original/94225/fondue-de-poirreaux-004.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzkpjX33jJAnDqi-69od4_vM_ltXG_-wAV40wczicFBg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "filets de poissons",
@@ -3616,9 +3617,11 @@
         "Ajouter les poissons décongelés et faire mijoter 5 min"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:50:45.123Z",
-      "sourceUrl": "https://chefsimon.com/gourmets/amour-de-cuisine--2/recettes/dos-de-cabillaud-et-sa-fondue-de-poireaux"
+      "createdAt": "2026-11-21T13:50:45.123Z"
     },
     {
       "id": "imp1795269116123_72",
