@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:55:57.749Z",
+  "updatedAt": "2026-12-27T08:56:58.198Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -8360,9 +8360,10 @@
       "category": "Plat",
       "time": 55,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://www.aux-fourneaux.fr/wp-content/uploads/2014/09/Pommes-de-terre-a-la-lyonnaise-e1409570925504-620x300.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWnnh2VWrJ9QlXN6sYchReHX16GgW0jUO_kCpblmIe_A&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "pommes de terre",
@@ -8396,6 +8397,9 @@
         "Verser la préparation dans un plat de service, réserver au chaud. Verser une cas de vinaigre dans la sauteuse et à l'aide d'une spatule récupérer les sucs de cuisson. Verser ce jus sur les pommes de terre et saupoudrer de persil haché avant de servir"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:13.123Z"
     },
