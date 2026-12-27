@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:13:45.269Z",
+  "updatedAt": "2026-12-27T08:13:49.439Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -1400,7 +1400,7 @@
         "Mayo"
       ],
       "favorite": true,
-      "weekend": false,
+      "weekend": true,
       "training": false,
       "noel": false,
       "rating": 5,
