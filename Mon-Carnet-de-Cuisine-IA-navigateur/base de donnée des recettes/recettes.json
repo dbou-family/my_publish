@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:18:10.337Z",
+  "updatedAt": "2026-12-27T08:18:39.320Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3417,11 +3417,12 @@
       "id": "imp1795269116123_67",
       "name": "Faisselle maison",
       "category": "Dessert",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmbZIrf_K8iwJRQ5L0zoMtvQz_uQ41h6a2qF3B3mPRtQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "lait",
@@ -3439,10 +3440,11 @@
         "Continuer 1 heure pour finir le caillage"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:50:49.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760723
+      "createdAt": "2026-11-21T13:50:49.123Z"
     },
     {
       "id": "imp1795269116123_68",
