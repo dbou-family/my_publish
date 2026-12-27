@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:35:27.608Z",
+  "updatedAt": "2026-12-27T07:36:06.601Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -1533,11 +1533,12 @@
       "id": "imp1795269116123_25",
       "name": "Caramel liquide",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8fuE4rIFzYlJ-6NAlAGnSK08gRFEioXeFlMzWIcfnLQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "sucre",
@@ -1559,9 +1560,10 @@
         "Faire réduire jusqu a obtenir la consistance voulu, on peut aussi allonger avec de la crème liquide"
       ],
       "favorite": true,
-      "createdAt": "2026-11-21T13:51:31.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798372616057
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:51:31.123Z"
     },
     {
       "id": "imp1795269116123_26",
