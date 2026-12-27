@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:46:47.526Z",
+  "updatedAt": "2026-12-27T08:47:02.242Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6696,9 +6696,10 @@
       "category": "Plat",
       "time": 20,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://www.cuisineactuelle.fr/imgre/fit/~1~cac~2018~09~25~e2ba0473-2426-4572-a432-74c7d497e064.jpeg/410x230/quality/80/crop-from/center/oeuf-cocotte-au-jambon.jpeg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUh3QoQAi_DkWKTzJyNikboeiH1AnyynXleL0Fq-gXNg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "jambon blanc",
@@ -6730,9 +6731,11 @@
         "Enfourner les ramequins au bain marie et laissez cuire 6 à 8 min. Servir chaud avec des mouillettes de baguette grillées."
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:43.123Z",
-      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/oeuf-cocotte-au-jambon-238695"
+      "createdAt": "2026-11-21T13:49:43.123Z"
     },
     {
       "id": "imp1795269116123_134",
