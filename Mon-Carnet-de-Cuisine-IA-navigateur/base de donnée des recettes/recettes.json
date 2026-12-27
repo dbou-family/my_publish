@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:50:49.813Z",
+  "updatedAt": "2026-12-27T08:51:02.811Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6827,11 +6827,12 @@
       "id": "imp1795269116123_135",
       "name": "Pain",
       "category": "Boulangerie",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pain_au_chocolat_Luc_Viatour.jpg/960px-Pain_au_chocolat_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnWTpEpNRU_hK_KbSMb45TG6dB903I4-3LLUzNe-dv2g&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "farine",
@@ -6855,17 +6856,11 @@
         "Pain de 170g"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:49:41.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Luc Viatour",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Pain_au_chocolat_Luc_Viatour.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pain_au_chocolat_Luc_Viatour.jpg",
-      "imageLicense": "CC BY-SA 3.0",
-      "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Pain au chocolat Luc Viatour",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:49:41.123Z"
     },
     {
       "id": "imp1795269116123_136",
