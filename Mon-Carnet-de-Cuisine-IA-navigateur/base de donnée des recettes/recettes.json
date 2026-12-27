@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:25:12.723Z",
+  "updatedAt": "2026-12-27T09:25:35.380Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -63,12 +63,12 @@
       "description": "Ballotine de foie gras. prévoir une sauce d'accompagnement et du riz ou champignons\n\nNotes : \nPochage de 10 min trop long, ça fait fondre le gras du foie gras : réduction prise en compte dans la recette actuelle",
       "ingredients": [
         [
-          "2 filets de volaille",
-          "à votre goût"
+          "filets de volaille",
+          "2"
         ],
         [
-          "2 médaillons de foie gras",
-          "à votre goût"
+          "médaillons de foie gras",
+          "2"
         ]
       ],
       "steps": [
