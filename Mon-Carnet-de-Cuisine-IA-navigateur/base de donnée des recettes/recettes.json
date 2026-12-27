@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:02:26.483Z",
+  "updatedAt": "2026-12-27T09:02:38.675Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9666,11 +9666,12 @@
       "id": "imp1795269116123_193",
       "name": "Sabodet",
       "category": "Charcuterie",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lyon_5e_-_Rue_Tramassac_-_Daniel_%26_Denise_-_Sabodet.jpg/960px-Lyon_5e_-_Rue_Tramassac_-_Daniel_%26_Denise_-_Sabodet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXrTPqN1TlHdyLD2_rFisLx2f33kl2Y0itscb7GoDhhA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [],
       "steps": [
         "lecochonetleboeuf - charcuterie et boucherie Recherche",
@@ -9695,17 +9696,10 @@
         "Nétiquette (charte de bonnes conduites)  Tous les Logos et Marques sont déposés, les commentaires sont sous la responsabilité de ceux qui les ont publiés. Tous droits réservés © - Enregistrement, reproduction et copie interdits Contact C.G.U. Objectifs Qui sommes nous?"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:48:43.123Z",
-      "sourceUrl": "https://www.lecochonetleboeuf.fr/softbb_le-sabodet(-saucisson-de-tete-de-porc)_826_msg.html",
-      "imageSearchState": "found",
-      "imageCredit": "Romainbehar",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Lyon_5e_-_Rue_Tramassac_-_Daniel_%26_Denise_-_Sabodet.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lyon_5e_-_Rue_Tramassac_-_Daniel_%26_Denise_-_Sabodet.jpg",
-      "imageLicense": "CC0",
-      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Lyon 5e - Rue Tramassac - Daniel & Denise - Sabodet",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:48:43.123Z"
     },
     {
       "id": "imp1795269116123_194",
