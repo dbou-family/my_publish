@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:44:08.378Z",
+  "updatedAt": "2026-12-27T08:44:32.164Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6096,9 +6096,10 @@
       "category": "Sauce",
       "time": 15,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://assets.afcdn.com/recipe/20170308/63934_w1024h576c1cx1589cy1077.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnGBWg3i0Oek49uNYxWJN8wPa70OevDKTHl3gtWG4H-A&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "jaunes d'oeuf",
@@ -6130,9 +6131,11 @@
         "Ajoutez enfin le jus du citron et osn zeste finement haché. Ne pas oubliier le sel en tant que exausteur de gout"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:56.123Z",
-      "sourceUrl": "https://www.marmiton.org/recettes/recette_mayonnaise-au-citron_28550.aspx"
+      "createdAt": "2026-11-21T13:49:56.123Z"
     },
     {
       "id": "imp1795269116123_121",
