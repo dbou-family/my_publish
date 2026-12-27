@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:57:48.217Z",
+  "updatedAt": "2026-12-27T08:58:04.993Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -8576,11 +8576,12 @@
       "id": "imp1795269116123_168",
       "name": "Praline",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sparkling_praline_chocolate_%2811824705276%29.jpg/960px-Sparkling_praline_chocolate_%2811824705276%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQukeVNVjfTt3Vxv9UcrjWkjGTvwbVjUkinrn-GMmRquw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Voir pc",
@@ -8589,17 +8590,11 @@
       ],
       "steps": [],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:08.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Ruth Hartnup from Vancouver, Canada",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sparkling_praline_chocolate_(11824705276).jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sparkling_praline_chocolate_(11824705276).jpg",
-      "imageLicense": "CC BY 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Sparkling praline chocolate (11824705276)",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:49:08.123Z"
     },
     {
       "id": "imp1795269116123_169",
