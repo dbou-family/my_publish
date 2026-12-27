@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:17:51.544Z",
+  "updatedAt": "2026-12-27T08:18:10.337Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3262,11 +3262,12 @@
       "id": "imp1795269116123_63",
       "name": "Éclair au chocolat",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%C3%89clair_au_chocolat%2C_chantilly_et_sucre_glace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWf8ibLMBmzHFKRXraFWl99kRKloMGcl2H0SfZBIOkZA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Voir recette creme pâtissière et pate a choux",
@@ -3275,16 +3276,10 @@
       ],
       "steps": [],
       "favorite": true,
-      "createdAt": "2026-11-21T13:50:53.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Nikchick",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:%C3%89clair_au_chocolat,_chantilly_et_sucre_glace.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89clair_au_chocolat,_chantilly_et_sucre_glace.jpg",
-      "imageLicense": "CC BY-SA 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Éclair au chocolat, chantilly et sucre glace",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:50:53.123Z"
     },
     {
       "id": "imp1795269116123_64",
