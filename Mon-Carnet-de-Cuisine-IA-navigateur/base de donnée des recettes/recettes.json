@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:01:53.108Z",
+  "updatedAt": "2026-12-27T09:02:08.640Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9494,11 +9494,12 @@
       "id": "imp1795269116123_189",
       "name": "Rognons de porc à la moutarde",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPYXQDK8dwXeKYIwJjkFNvI_VGWuDCZ_87PFF1jb0cMw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "rognons de porc denervé",
@@ -9536,10 +9537,11 @@
         "un fois les rognons déglacé, verse la sauce moutarde dans la poêle C'est pret"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:48:47.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760838
+      "createdAt": "2026-11-21T13:48:47.123Z"
     },
     {
       "id": "imp1795269116123_190",
