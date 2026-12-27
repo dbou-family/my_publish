@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:33:03.003Z",
+  "updatedAt": "2026-12-27T08:33:24.687Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -5456,11 +5456,12 @@
       "id": "imp1795269116123_107",
       "name": "Jus de tomate",
       "category": "Entrée",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Atassi_accompagn%C3%A9_du_jus_de_tomate_et_du_poisson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUWxU3pB_YSmif98FlfZGZJfri-ZYAAYn7UxwbqW-Pww&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "tomates env 140g",
@@ -5486,16 +5487,10 @@
         "Sel"
       ],
       "favorite": true,
-      "createdAt": "2026-11-21T13:50:09.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Leocyriaque",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Atassi_accompagn%C3%A9_du_jus_de_tomate_et_du_poisson.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Atassi_accompagn%C3%A9_du_jus_de_tomate_et_du_poisson.jpg",
-      "imageLicense": "CC0",
-      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Atassi accompagné du jus de tomate et du poisson",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:50:09.123Z"
     },
     {
       "id": "imp1795269116123_108",
