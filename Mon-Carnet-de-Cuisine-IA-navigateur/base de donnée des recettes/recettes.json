@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:02:52.000Z",
+  "updatedAt": "2026-12-27T09:03:34.871Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9951,11 +9951,12 @@
       "id": "imp1795269116123_201",
       "name": "Sauce forestiere",
       "category": "Sauce",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Filet_de_b%C5%93uf_sauce_foresti%C3%A8re%2C_crique_maison_et_l%C3%A9gumes.JPG/960px-Filet_de_b%C5%93uf_sauce_foresti%C3%A8re%2C_crique_maison_et_l%C3%A9gumes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu3qVMm9CpbDtAfkOfXjej9moNk1xeilzT9YStXEkSRA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "champignon",
@@ -9981,17 +9982,11 @@
         "Ajuster le sel"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:48:35.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Benoît Prieur",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Filet_de_b%C5%93uf_sauce_foresti%C3%A8re,_crique_maison_et_l%C3%A9gumes.JPG",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Filet_de_b%C5%93uf_sauce_foresti%C3%A8re,_crique_maison_et_l%C3%A9gumes.JPG",
-      "imageLicense": "CC0",
-      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Filet de bœuf sauce forestière, crique maison et légumes",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:48:35.123Z"
     },
     {
       "id": "imp1795269116123_202",
