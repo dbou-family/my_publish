@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:58:23.201Z",
+  "updatedAt": "2026-12-27T08:58:39.500Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -8695,10 +8695,11 @@
       "id": "imp1795269116123_171",
       "name": "Quenelles lyonnaises soufflées",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://mitonner.fr/wp-content/uploads/2010/10/IMG_5783-450x337.jpg",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyJYwtgeXK_NJLZ2mIx-QNAy9WKG4NQ-GG0KTMRuGy0g&s=10",
+      "videoName": "",
       "description": "10 quenelles",
       "ingredients": [],
       "steps": [
@@ -8716,8 +8717,10 @@
         "Imprimer la recette"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:49:05.123Z",
-      "sourceUrl": "https://mitonner.fr/2010/10/15/quenelles-lyonnaises-soufflees/"
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:49:05.123Z"
     },
     {
       "id": "imp1795269116123_172",
