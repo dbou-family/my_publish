@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:51:15.405Z",
+  "updatedAt": "2026-12-27T08:51:37.127Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -7003,10 +7003,11 @@
       "name": "Pain de thon",
       "category": "Entrée",
       "time": 55,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Plat_de_hrissa_et_de_thon_avec_de_ka_kissra%2C_Tunisie_2019.jpg/960px-Plat_de_hrissa_et_de_thon_avec_de_ka_kissra%2C_Tunisie_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMa5Zt9wi2FI99LykkYTIIJhoBOMrmYI3RMFeRXZOGIA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "thon au naturel (soit 2x130g)",
@@ -7050,17 +7051,11 @@
         "Servir tiède ou froid avec un coulis de tomates et salade verte"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:38.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Habib M'henni",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Plat_de_hrissa_et_de_thon_avec_de_ka_kissra,_Tunisie_2019.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Plat_de_hrissa_et_de_thon_avec_de_ka_kissra,_Tunisie_2019.jpg",
-      "imageLicense": "CC BY-SA 4.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Plat de hrissa et de thon avec de ka kissra, Tunisie 2019",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:49:38.123Z"
     },
     {
       "id": "imp1795269116123_139",
