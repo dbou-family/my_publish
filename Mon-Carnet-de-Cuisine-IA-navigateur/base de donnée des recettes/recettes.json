@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:47:47.139Z",
+  "updatedAt": "2026-12-27T08:50:49.813Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6600,11 +6600,12 @@
       "id": "imp1795269116123_131",
       "name": "Nouilles crevettes au curry",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-a9ilWNYexPG7r_SL7cMCMaCLhCMWoK9VYkX3rFChqQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "crevettes",
@@ -6616,7 +6617,7 @@
         ],
         [
           "curry",
-          "3 cac"
+          "3 CAC"
         ],
         [
           "farine",
@@ -6627,22 +6628,23 @@
           "10 cl"
         ],
         [
-          "nuoc mam",
+          "nuoc-mâm",
           "2 cas"
         ],
         [
-          "portions de nouille aux oeufS",
+          "portions de nouille aux œufs",
           "3"
         ]
       ],
       "steps": [
-        "Décortiquer  les crevettes et couper en petit  des Émincer l oignons Faire revenir dans le wok crevettes et oignons dans un fond d huile Lancer la.cuisson des nouilles en parallele Ajouter le melange curry farine et 5cl d eau Laisser épaissir Ajouter les nouilles Ajouter lait de coco et nuoc mam Servir"
+        "Décortiquer les crevettes et couper en petit des Émincés les oignons Faire revenir dans le wok crevettes et oignons dans un fond d'huile Lancer là. Cuisson des nouilles en parallèle Ajouter le mélange curry farine et 5 cl d'eau Laisser, épaissir, Ajouter les nouilles Ajouter lait de coco et nuoc-mâm Servir"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:45.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760784
+      "createdAt": "2026-11-21T13:49:45.123Z"
     },
     {
       "id": "imp1795269116123_132",
