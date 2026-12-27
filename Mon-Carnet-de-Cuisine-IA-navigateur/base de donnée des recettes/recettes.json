@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:30:15.799Z",
+  "updatedAt": "2026-12-27T08:30:35.687Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -4606,11 +4606,12 @@
       "id": "imp1795269116123_91",
       "name": "Gateau chocolat anniv alison",
       "category": "Dessert",
-      "time": 0,
+      "time": 30,
       "servings": 8,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXyqwSMt7B8dT2A2IixGjAwqE83QQ4yN4Oh5xFtK-QIQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "chocolat",
@@ -4651,10 +4652,11 @@
         "Four 180 40 minutes"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:25.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760768
+      "createdAt": "2026-11-21T13:50:25.123Z"
     },
     {
       "id": "imp1795269116123_92",
