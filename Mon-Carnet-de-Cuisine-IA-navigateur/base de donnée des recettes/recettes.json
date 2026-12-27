@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:00:17.727Z",
+  "updatedAt": "2026-12-27T09:00:29.406Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9118,11 +9118,12 @@
       "id": "imp1795269116123_179",
       "name": "Rillettes de sardine",
       "category": "Apéritif",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://www.albertmenes.fr/modules/ybc_blog/views/img/bg-grey.png",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmyivq8ceZ9Hpt9cuCBHhZpInv8vogHFZVWOJWiHuHkQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "sardines",
@@ -9147,6 +9148,9 @@
         "Enfin, réservez votre préparation au frais pendant 1 heure"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:57.123Z"
     },
