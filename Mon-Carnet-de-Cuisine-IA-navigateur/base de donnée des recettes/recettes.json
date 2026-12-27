@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:44:46.720Z",
+  "updatedAt": "2026-12-27T08:45:36.633Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6307,11 +6307,12 @@
       "id": "imp1795269116123_125",
       "name": "Moules roquefort",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 2,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Vieux_moules_%28faisselles%29_terre_cuite_fabriqu%C3%A9s_%C3%A0_Saint_Jean_du_bruel.Aveyron.France_pour_fromages_brebis-P%C3%A9rail_de_ferme_et_Roquefort.JPG/960px-Vieux_moules_%28faisselles%29_terre_cuite_fabriqu%C3%A9s_%C3%A0_Saint_Jean_du_bruel.Aveyron.France_pour_fromages_brebis-P%C3%A9rail_de_ferme_et_Roquefort.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrsLD8YJ0ddcdsQSbq-QAi7HrSH5LH4nG4b-yg_-3qxQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "moules",
@@ -6354,17 +6355,11 @@
         "Des ouverture des moules servir"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:51.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "LAGRIC",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vieux_moules_(faisselles)_terre_cuite_fabriqu%C3%A9s_%C3%A0_Saint_Jean_du_bruel.Aveyron.France_pour_fromages_brebis-P%C3%A9rail_de_ferme_et_Roquefort.JPG",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Vieux_moules_(faisselles)_terre_cuite_fabriqu%C3%A9s_%C3%A0_Saint_Jean_du_bruel.Aveyron.France_pour_fromages_brebis-P%C3%A9rail_de_ferme_et_Roquefort.JPG",
-      "imageLicense": "Public domain",
-      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Vieux_moules_(faisselles)_terre_cuite_fabriqu%C3%A9s_%C3%A0_Saint_Jean_du_bruel.Aveyron.France_pour_fromages_brebis-P%C3%A9rail_de_ferme_et_Roquefort.JPG",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Vieux moules (faisselles) terre cuite fabriqués à Saint Jean du bruel.Aveyron.France pour fromages brebis-Pérail de ferme et Roquefort",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:49:51.123Z"
     },
     {
       "id": "imp1795269116123_126",
