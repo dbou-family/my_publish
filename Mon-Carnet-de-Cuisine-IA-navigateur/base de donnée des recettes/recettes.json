@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:00:52.240Z",
+  "updatedAt": "2026-12-27T09:01:20.880Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9273,9 +9273,10 @@
       "category": "Plat",
       "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://img-3.journaldesfemmes.fr/RdX6ZhN8XPbAobElt2egZQi11hk=/1500x/e3bbf2e440ea4914a56bc5427a8081f6/ccmcms-jdf/39904280.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6-qlyuhnUC4cYazVbRlDckNYkBVp4kz4FcLe4os4amQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "riz spécial risotto",
@@ -9337,8 +9338,10 @@
         "Servez très chaud avec le reste du parmesan."
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:48:52.123Z",
-      "sourceUrl": "https://cuisine.journaldesfemmes.fr/recette/313897-risotto-aux-champignons"
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:48:52.123Z"
     },
     {
       "id": "imp1795269116123_185",
