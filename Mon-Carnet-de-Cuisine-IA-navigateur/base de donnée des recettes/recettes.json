@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:06:27.319Z",
+  "updatedAt": "2026-12-27T09:06:49.982Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -10996,11 +10996,12 @@
       "id": "imp1795269116123_220",
       "name": "Tartelette au pommes",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWXgJqh5pHkBPzgbspvaRD2REjBUs8e0S5g5HK2f6AvA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "pages feuilleté",
@@ -11023,10 +11024,11 @@
         "Préparer la compote Préparer les pommes garniture en lamelles Couper la pate feuilleté en carre puis en 6 parts égales Relever les bords Disposer la.compote Disposer les pommes Jaune d oeuf diluer sur la pate Beurre fondu sur les pommes Sucré roux par dessus"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 3.5,
-      "createdAt": "2026-11-21T13:48:16.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760867
+      "createdAt": "2026-11-21T13:48:16.123Z"
     },
     {
       "id": "imp1795269116123_221",
