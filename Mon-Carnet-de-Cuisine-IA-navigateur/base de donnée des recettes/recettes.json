@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:23:12.037Z",
+  "updatedAt": "2026-12-27T08:24:18.717Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -4039,11 +4039,12 @@
       "id": "imp1795269116123_80",
       "name": "Fricassée de volaille au blé et curry",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://www.lesfoodies.com/_recipeimage/107732/ble-ebly-au-poulet-et-poivron-rouge.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTplGhYWRTJGflMiafznid_kymxA7PfqBpftR7UVNG88w&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "escalopes de volaille",
@@ -4088,6 +4089,9 @@
         "Lorsque le blé est cuit, l'ajouter au mélange poivron/ volaille. Ajouter la crème, sel, poivre tout en mélangeant. Saupoudrer de curry jusqu'à obtention d'une couleur orangée."
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:50:36.123Z"
     },
