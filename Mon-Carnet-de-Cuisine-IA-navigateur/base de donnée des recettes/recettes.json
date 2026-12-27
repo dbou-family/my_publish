@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:24:29.238Z",
+  "updatedAt": "2026-12-27T09:24:48.300Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -14,12 +14,12 @@
       "description": "Coquilles saint jacques gratinées",
       "ingredients": [
         [
-          "coquilles saint jacques 4",
-          "à votre goût"
+          "coquilles saint jacques",
+          "4"
         ],
         [
-          "saints jacques 12",
-          "à votre goût"
+          "saints jacques",
+          "12"
         ],
         [
           "parmesans",
