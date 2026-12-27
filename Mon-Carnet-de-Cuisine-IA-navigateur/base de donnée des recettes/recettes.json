@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:25:05.481Z",
+  "updatedAt": "2026-12-27T08:25:20.717Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -4186,11 +4186,12 @@
       "id": "imp1795269116123_83",
       "name": "Fromage maison",
       "category": "Fromage",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Espelette_maison_du_fromage.jpg/960px-Espelette_maison_du_fromage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZqd-8ow7KW793TL4ecfuL5XRA_m_rdeK2zu0lkUtEgA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Fromage frais",
@@ -4258,16 +4259,10 @@
         "Fromage frais Monter le lait à 85 degre et 37 pour le fromage fermenté Hors feu ajouter le vinaigre cuillère après cuillère en tournant Laisser reposer 1 heure Passer à la passoir Laisser reposer 1 heure Presser la pomme pour faire sortir le dernier jus Ajouter la crème liquide , revoir la dose en versant pas à pas"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:50:33.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Pierre Bona",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Espelette_maison_du_fromage.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Espelette_maison_du_fromage.jpg",
-      "imageLicense": "CC BY-SA 3.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Espelette maison du fromage",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:50:33.123Z"
     },
     {
       "id": "imp1795269116123_84",
