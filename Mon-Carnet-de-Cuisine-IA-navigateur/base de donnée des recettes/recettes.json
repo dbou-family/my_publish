@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:29:31.903Z",
+  "updatedAt": "2026-12-27T08:29:48.218Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -4523,8 +4523,8 @@
       "time": 30,
       "servings": 8,
       "difficulty": "Facile",
-      "image": "",
-      "videoName": "https:encrypted-tbn0.gstatic.comimages?q=tbn:ANd9GcQzieK4twVc2nlxHWFAbboyce4TVRWCw3RvsnHdSCUS1g&s=10",
+      "image": "https:encrypted-tbn0.gstatic.comimages?q=tbn:ANd9GcQzieK4twVc2nlxHWFAbboyce4TVRWCw3RvsnHdSCUS1g&s=10",
+      "videoName": "",
       "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
@@ -4600,9 +4600,7 @@
       "training": false,
       "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:50:26.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798446569865
+      "createdAt": "2026-11-21T13:50:26.123Z"
     },
     {
       "id": "imp1795269116123_91",
