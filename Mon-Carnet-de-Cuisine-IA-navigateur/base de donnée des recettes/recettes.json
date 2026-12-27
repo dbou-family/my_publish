@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:33:56.940Z",
+  "updatedAt": "2026-12-27T08:34:25.388Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -5628,9 +5628,10 @@
       "category": "Plat",
       "time": 1,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://i0.wp.com/temps-de-cuisson.fr/wp-content/uploads/2024/07/cuisson-langue-de-porc.webp?fit=800%2C533&#038;ssl=1",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT3uX56R7DDb_DbMDAY4bx9zAjDdUqLr0RSTdjNjn1cA&s",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "langue de porc",
@@ -5642,6 +5643,9 @@
         "Faire une sauce moutarde cornichon maison pour accompagner la langue"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4,
       "createdAt": "2026-11-21T13:50:06.123Z"
     },
