@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:07:50.985Z",
+  "updatedAt": "2026-12-27T09:08:05.435Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -11525,11 +11525,12 @@
       "id": "imp1795269116123_231",
       "name": "Velouté de courgettes à la vache qui rit",
       "category": "Entrée",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt0j0KoLYDN6fFrWGJtD4sEwvdyywowGf9inAm_UwStA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "courgettes",
@@ -11555,10 +11556,11 @@
         "Servir bien frais"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:05.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760881
+      "createdAt": "2026-11-21T13:48:05.123Z"
     },
     {
       "id": "imp1795269116123_232",
