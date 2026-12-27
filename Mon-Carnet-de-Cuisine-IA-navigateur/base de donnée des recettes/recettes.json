@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:55:22.272Z",
+  "updatedAt": "2026-12-27T08:55:38.960Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -8244,11 +8244,12 @@
       "id": "imp1795269116123_160",
       "name": "Polenta gratinée",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://www.lesfoodies.com/_recipeimage/208703/gratin-de-polenta-aux-fromages.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGXiJq9BgmXmXu3bVUGxKRgWijCCOwVeEIDClFGogMHQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "polenta",
@@ -8276,6 +8277,9 @@
         "La présenter coupée en carrés avec un plat en sauce ou une sauce tomate"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "createdAt": "2026-11-21T13:49:16.123Z"
     },
     {
