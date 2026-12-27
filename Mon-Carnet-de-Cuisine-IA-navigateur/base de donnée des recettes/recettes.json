@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:30:56.568Z",
+  "updatedAt": "2026-12-27T08:31:28.733Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -4848,9 +4848,10 @@
       "category": "Dessert",
       "time": 105,
       "servings": 6,
-      "difficulty": "",
-      "image": "https://www.cuisineactuelle.fr/imgre/fit/~1~cac~2018~09~25~92ecae43-b689-4493-a24a-5f662fc5e3fe.jpeg/410x230/quality/80/crop-from/center/glace-au-chocolat-en-sorbetiere.jpeg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK0fhmD_0DOGNuijd55N5RhaYIV9NGdEqernN9-i0Xcw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Chocolat noir à pâtisser",
@@ -4880,9 +4881,11 @@
         "Transvasez la crème dans une sorbetière et faites prendre la glace pendant environ 30 min."
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:21.123Z",
-      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/glace-au-chocolat-en-sorbetiere-309333"
+      "createdAt": "2026-11-21T13:50:21.123Z"
     },
     {
       "id": "imp1795269116123_96",
