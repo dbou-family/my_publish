@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:16:17.470Z",
+  "updatedAt": "2026-12-27T08:16:30.407Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -2869,11 +2869,12 @@
       "id": "imp1795269116123_54",
       "name": "Creme patissiere",
       "category": "Dessert",
-      "time": 0,
+      "time": 30,
       "servings": 6,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Cr%C3%A8me_p%C3%A2tissi%C3%A8re_%288718516095%29.jpg/960px-Cr%C3%A8me_p%C3%A2tissi%C3%A8re_%288718516095%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvUaxLrYQ8iDmZpPguqlCTGuR7J-Lbr7v1a5rL08hDzQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "lait",
@@ -2896,17 +2897,11 @@
         "Faire emulsionner les oeufs et le sucre Ensuite incorporer la farine Mettre la lait à bouillir Verser en 2 partie dans l appareil Remettre sur le feu pour épaissir"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:02.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Divya Kudua from Chennai, India",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_p%C3%A2tissi%C3%A8re_(8718516095).jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_p%C3%A2tissi%C3%A8re_(8718516095).jpg",
-      "imageLicense": "CC BY 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Crème pâtissière (8718516095)",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:51:02.123Z"
     },
     {
       "id": "imp1795269116123_55",
