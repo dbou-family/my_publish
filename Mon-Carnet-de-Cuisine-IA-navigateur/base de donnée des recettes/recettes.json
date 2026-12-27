@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:08:28.000Z",
+  "updatedAt": "2026-12-27T09:09:49.803Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -11857,35 +11857,35 @@
       "description": "Terriblement bon",
       "ingredients": [
         [
-          "3 oeufs",
+          "oeufs 3",
           "à votre goût"
         ],
         [
-          "1 échalotte",
+          "échalotte 1",
           "à votre goût"
         ],
         [
-          "20g de beurre",
+          "beurre 20g",
           "à votre goût"
         ],
         [
-          "400g de saumon cru",
+          "saumon cru 400g",
           "à votre goût"
         ],
         [
-          "20cl de crème fraiche liquide",
+          "crème fraiche liquide 20cl",
           "à votre goût"
         ],
         [
-          "1 cas citron",
+          "citron 1 cac",
           "à votre goût"
         ],
         [
-          "2cac de persil",
+          "persil 2cac",
           "à votre goût"
         ],
         [
-          "2cac de sel",
+          "sel  2 cac",
           "à votre goût"
         ]
       ],
@@ -11903,8 +11903,10 @@
       ],
       "favorite": true,
       "weekend": false,
-      "createdAt": "2026-11-20T19:17:33.323Z",
-      "rating": 4
+      "training": false,
+      "noel": false,
+      "rating": 4,
+      "createdAt": "2026-11-20T19:17:33.323Z"
     },
     {
       "id": "r1794856800476",
