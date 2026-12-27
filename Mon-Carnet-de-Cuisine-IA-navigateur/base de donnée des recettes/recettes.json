@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:43:10.564Z",
+  "updatedAt": "2026-12-27T08:43:22.947Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -5967,11 +5967,12 @@
       "id": "imp1795269116123_117",
       "name": "Madeleine",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%C3%89glise_de_la_Madeleine_2907x2028.jpg/960px-%C3%89glise_de_la_Madeleine_2907x2028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmkTZriRXtwHpzwfFopDpzyf_xt86zgQq8g0-KVi61rw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "beurre",
@@ -6007,17 +6008,11 @@
         "Mettre les empreintes.au congélateur Remplir les empreintes à moitié Cuire au four à 200 pendant 11 minutes"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 3.5,
-      "createdAt": "2026-11-21T13:49:59.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "wagner51",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:%C3%89glise_de_la_Madeleine_2907x2028.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89glise_de_la_Madeleine_2907x2028.jpg",
-      "imageLicense": "CC BY-SA 2.0 fr",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Église de la Madeleine 2907x2028",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:49:59.123Z"
     },
     {
       "id": "imp1795269116123_118",
