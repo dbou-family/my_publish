@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:45:36.633Z",
+  "updatedAt": "2026-12-27T08:45:56.527Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6400,11 +6400,12 @@
       "id": "imp1795269116123_127",
       "name": "Mousse coco",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Verrine_de_caill%C3%A9%2C_de_mangue%2C_mousse_coco_et_perles_de_pamplemousse.jpg/960px-Verrine_de_caill%C3%A9%2C_de_mangue%2C_mousse_coco_et_perles_de_pamplemousse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_abCrUdriadwoWroQRrK5UMz_9kpIWuhXo1Up3KgI8Q&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "lait de coco",
@@ -6435,16 +6436,10 @@
         "Incorporer le lait de  coco un fois frais"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:49:49.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "traaf",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Verrine_de_caill%C3%A9,_de_mangue,_mousse_coco_et_perles_de_pamplemousse.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Verrine_de_caill%C3%A9,_de_mangue,_mousse_coco_et_perles_de_pamplemousse.jpg",
-      "imageLicense": "CC BY-SA 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Verrine de caillé, de mangue, mousse coco et perles de pamplemousse",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:49:49.123Z"
     },
     {
       "id": "imp1795269116123_128",
