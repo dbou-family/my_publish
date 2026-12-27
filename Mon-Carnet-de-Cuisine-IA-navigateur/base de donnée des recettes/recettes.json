@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:22:09.699Z",
+  "updatedAt": "2026-12-27T08:22:36.668Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3980,11 +3980,12 @@
       "id": "imp1795269116123_79",
       "name": "Fricassée de volaille à la tomate olive",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://odelices.ouest-france.fr/images/recettes/poulet_saute_au_chorizo.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzvA-lTYkVkko1WyDK10eKfAcnW-F7tfBn5uDWitRp7g&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "escalopes de volaille",
@@ -4028,6 +4029,9 @@
         "Ajouter la volaille, les olives et laisser mijoter 10 min en remuant de temps en temps."
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4,
       "createdAt": "2026-11-21T13:50:37.123Z"
     },
