@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:21:01.225Z",
+  "updatedAt": "2026-12-27T08:21:29.355Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3794,21 +3794,18 @@
     },
     {
       "id": "imp1795269116123_75",
-      "name": "Flamenkuche",
+      "name": "Flammekueche",
       "category": "Plat",
       "time": 110,
       "servings": 1,
-      "difficulty": "",
-      "image": "https://www.gustave.com/images/recettes/grandes/tarte-flambee-flammenkueche-_239.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKH6DYqUXcJ1StMWHe4w392tms1FOXES3kMmjjzyjIng&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Faire une pâte à pizza (voir recette)",
-          "Non précisée"
-        ],
-        [
-          "lardons",
-          "200 g"
+          "Non précisés lardons: 200 g"
         ],
         [
           "oignons",
@@ -3820,13 +3817,15 @@
         ]
       ],
       "steps": [
-        "Préparer la pâte à pizza (cf recette de pâte à pizza) Étaler une couche de crème fraîche et recouvrir du mélange oignons/lardons",
-        "Cuire 15min à 250°c à mi hauteur"
+        "Préparer la pâte à pizza (cf. recette de pâte à pizza) Étaler une couche de crème fraîche et recouvrir du mélange oignons/lardons",
+        "Cuire 15 min à 250°c à mi-hauteur"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:41.123Z",
-      "sourceUrl": "https://www.gustave.com/recettes/239/"
+      "createdAt": "2026-11-21T13:50:41.123Z"
     },
     {
       "id": "imp1795269116123_76",
