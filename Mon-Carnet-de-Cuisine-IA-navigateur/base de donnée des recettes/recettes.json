@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:47:15.387Z",
+  "updatedAt": "2026-12-27T08:47:47.139Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -505,7 +505,7 @@
     {
       "id": "imp1795269116123_7",
       "name": "Barbecue",
-      "category": "Plat",
+      "category": "Barbecue",
       "time": 30,
       "servings": 4,
       "difficulty": "Facile",
@@ -528,8 +528,10 @@
       ],
       "favorite": false,
       "weekend": false,
-      "createdAt": "2026-11-21T13:51:49.123Z",
-      "rating": 3.5
+      "training": false,
+      "noel": false,
+      "rating": 3.5,
+      "createdAt": "2026-11-21T13:51:49.123Z"
     },
     {
       "id": "imp1795269116123_8",
