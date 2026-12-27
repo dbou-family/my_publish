@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:05:32.221Z",
+  "updatedAt": "2026-12-27T09:05:48.895Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -10270,11 +10270,12 @@
       "id": "imp1795269116123_207",
       "name": "Sauté de Porc aux olives et romarin et polenta",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 2,
-      "difficulty": "",
-      "image": "https://p8.storage.canalblog.com/86/06/395199/22861200.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyzsDu3-3fcNBuKv_Rd6WCSm0KYloTGxvz8TOmz9iQVg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "sauté de porc",
@@ -10329,6 +10330,9 @@
         "Ajouter la purée de tomates, le vin blanc, les olives, les herbes, sel, poivre et laisser mijoter une dizaine de minutes à feu doux"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:29.123Z"
     },
