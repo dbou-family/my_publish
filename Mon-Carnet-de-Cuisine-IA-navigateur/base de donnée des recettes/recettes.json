@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:46:26.773Z",
+  "updatedAt": "2026-12-27T08:46:47.526Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6575,22 +6575,24 @@
     },
     {
       "id": "imp1795269116123_130",
-      "name": "Nougat montelimard",
+      "name": "Nougat Montélimar",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQImYrAbDZh-QlKw2mLkmSE2DbKyHczccWMirqd7okImQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [],
       "steps": [
         "Voir pc"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:46.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760774
+      "createdAt": "2026-11-21T13:49:46.123Z"
     },
     {
       "id": "imp1795269116123_131",
