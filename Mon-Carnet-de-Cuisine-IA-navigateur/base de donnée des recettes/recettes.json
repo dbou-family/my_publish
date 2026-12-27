@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:41:07.316Z",
+  "updatedAt": "2026-12-27T07:41:30.922Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -2584,11 +2584,12 @@
       "id": "imp1795269116123_47",
       "name": "Creme au beurre perso",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDxXQ0xTpQVChaahKljEe038mja9WqA9HZUtuOiV_nMg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "bouchon de vanille",
@@ -2617,10 +2618,10 @@
         "C est magique"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:51:09.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1798049955323,
-      "training": true
+      "weekend": false,
+      "training": true,
+      "noel": false,
+      "createdAt": "2026-11-21T13:51:09.123Z"
     },
     {
       "id": "imp1795269116123_48",
