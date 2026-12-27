@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:54:26.299Z",
+  "updatedAt": "2026-12-27T08:54:38.612Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -7779,9 +7779,10 @@
       "category": "Plat",
       "time": 10,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://www.galbani.fr/wp-content/uploads/2017/07/Image4.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcA_fv0rH9lKHiJoR8MCJqFIbYJsHIeq4eYa2-PTlrGg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "pâtes",
@@ -7815,6 +7816,9 @@
         "Mélanger avec les oeufs sur feu doux puis saupoudrer de parmesan"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:26.123Z"
     },
