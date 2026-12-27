@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:34:25.388Z",
+  "updatedAt": "2026-12-27T08:42:45.851Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -5769,11 +5769,12 @@
       "id": "imp1795269116123_114",
       "name": "Lasagnes",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 6,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Pr%C3%A9paration_des_lasagnes_%28mars_2020%29_-_%28018%29_%C3%A0_table.jpg/960px-Pr%C3%A9paration_des_lasagnes_%28mars_2020%29_-_%28018%29_%C3%A0_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8pgaXAXmZxDJJRUfe7Pzwe1fzo8ATIefNgm0pMx8eVw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "litre de lait",
@@ -5834,17 +5835,11 @@
         "Chauffer four à 200 Dans un plat mettre en couche Béchamel.gruyere/lasagne/sauce tomate.bechamel.gruyere/ continuer ainsi. Dernière couche lasagne béchamel gruyere"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:02.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Benoît Prieur",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9paration_des_lasagnes_(mars_2020)_-_(018)_%C3%A0_table.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9paration_des_lasagnes_(mars_2020)_-_(018)_%C3%A0_table.jpg",
-      "imageLicense": "CC0",
-      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Préparation des lasagnes (mars 2020) - (018) à table",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:50:02.123Z"
     },
     {
       "id": "imp1795269116123_115",
