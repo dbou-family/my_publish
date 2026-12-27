@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:21:29.355Z",
+  "updatedAt": "2026-12-27T08:21:53.332Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3897,13 +3897,14 @@
     },
     {
       "id": "imp1795269116123_77",
-      "name": "Flan patissier ok",
+      "name": "Flan patissier",
       "category": "Dessert",
       "time": 60,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc9q4jz62gcMohEu3Lu80ZidtIbUlb6BYPsWKtCgp4PQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "pate brisée",
@@ -3941,9 +3942,10 @@
         "Lisser la surface et cuire 30 à 40 min"
       ],
       "favorite": true,
-      "createdAt": "2026-11-21T13:50:39.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760752
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:50:39.123Z"
     },
     {
       "id": "imp1795269116123_78",
