@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:35:09.031Z",
+  "updatedAt": "2026-12-27T07:35:27.608Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -1406,9 +1406,10 @@
       "category": "Apéritif",
       "time": 65,
       "servings": 6,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1b2d8wP_xXv77rslXode51iPCFk5GuZUxbjWxKuaqig&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "farine",
@@ -1450,10 +1451,11 @@
         "Servir froid en apéritif"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:33.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798372615754
+      "createdAt": "2026-11-21T13:51:33.123Z"
     },
     {
       "id": "imp1795269116123_24",
