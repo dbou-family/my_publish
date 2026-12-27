@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:06:49.982Z",
+  "updatedAt": "2026-12-27T09:07:02.753Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -11034,11 +11034,12 @@
       "id": "imp1795269116123_221",
       "name": "Tartelettes citrons",
       "category": "Dessert",
-      "time": 0,
+      "time": 30,
       "servings": 11,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOcO_A83k5RQUiV6zefJhJuJ0GA5F5wjLEguCyn-VZ7Q&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "pate sable",
@@ -11084,10 +11085,11 @@
         "Meringue. Monter les oeufs en neige et serrer en ajoutant le sucre"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:15.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760875
+      "createdAt": "2026-11-21T13:48:15.123Z"
     },
     {
       "id": "imp1795269116123_222",
