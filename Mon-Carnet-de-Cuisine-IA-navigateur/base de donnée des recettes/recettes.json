@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:21:53.332Z",
+  "updatedAt": "2026-12-27T08:22:09.699Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3951,11 +3951,12 @@
       "id": "imp1795269116123_78",
       "name": "Foie gras poele",
       "category": "Entrée",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Foie_gras_de_canard_po%C3%AAl%C3%A9_aux_poires_et_aux_raisins_poudre_de_pain_d%27%C3%A9pices_et_r%C3%A9duction_de_Juran%C3%A7on_%C3%A0_l%27Auberge_de_la_Brie_de_Couilly-Pont-aux-Dames.jpg/960px-Foie_gras_de_canard_po%C3%AAl%C3%A9_aux_poires_et_aux_raisins_poudre_de_pain_d%27%C3%A9pices_et_r%C3%A9duction_de_Juran%C3%A7on_%C3%A0_l%27Auberge_de_la_Brie_de_Couilly-Pont-aux-Dames.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVNU7ciqPPkrbWRtp0A65vPisG4XJZ7hyDRc6NmN_EsQ&s",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Foie gras cru",
@@ -3970,16 +3971,10 @@
         "Assaisonner en fin de cuisson"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:50:38.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Guillaume Capron",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Foie_gras_de_canard_po%C3%AAl%C3%A9_aux_poires_et_aux_raisins_poudre_de_pain_d%27%C3%A9pices_et_r%C3%A9duction_de_Juran%C3%A7on_%C3%A0_l%27Auberge_de_la_Brie_de_Couilly-Pont-aux-Dames.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Foie_gras_de_canard_po%C3%AAl%C3%A9_aux_poires_et_aux_raisins_poudre_de_pain_d%27%C3%A9pices_et_r%C3%A9duction_de_Juran%C3%A7on_%C3%A0_l%27Auberge_de_la_Brie_de_Couilly-Pont-aux-Dames.jpg",
-      "imageLicense": "CC BY-SA 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Foie gras de canard poêlé aux poires et aux raisins poudre de pain d'épices et réduction de Jurançon à l'Auberge de la Brie de Couilly-Pont-aux-Dames",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:50:38.123Z"
     },
     {
       "id": "imp1795269116123_79",
