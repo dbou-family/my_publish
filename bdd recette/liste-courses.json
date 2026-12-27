@@ -19,12 +19,6 @@
       "category": "epicerie-salee"
     },
     {
-      "id": "item_1797789977904_vldq8",
-      "name": "verveine",
-      "qty": "",
-      "category": "epicerie-salee"
-    },
-    {
       "id": "item_1798009310603_k8w3p",
       "name": "metre en bois",
       "qty": "",
@@ -43,7 +37,7 @@
       "category": "bricolage"
     }
   ],
-  "initialTotal": 31,
+  "initialTotal": 6,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
