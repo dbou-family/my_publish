@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:19:36.431Z",
+  "updatedAt": "2026-12-27T08:19:50.060Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3547,9 +3547,10 @@
       "category": "Plat",
       "time": 35,
       "servings": 4,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWiEjg1LSD65XsazRey5H4DC1MtNxvUEDvNDx5SBnsfA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "sachet de brunoise de légumes",
@@ -3571,10 +3572,11 @@
         "Cuire au four 20min à 180°c"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:46.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760740
+      "createdAt": "2026-11-21T13:50:46.123Z"
     },
     {
       "id": "imp1795269116123_71",
