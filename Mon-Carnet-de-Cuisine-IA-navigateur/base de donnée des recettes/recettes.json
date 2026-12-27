@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:38:59.037Z",
+  "updatedAt": "2026-12-27T07:39:16.967Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -2007,11 +2007,12 @@
       "id": "imp1795269116123_35",
       "name": "Chips maison",
       "category": "Apéritif",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYVDYkkr-_9v4NP3_gASdhQP_URCBdzj42msox_NxxSQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "pomme de terre",
@@ -2027,9 +2028,10 @@
         "Mettre au four a 180 pendant 9 minutes en surveillant bine"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:51:21.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1798049955310
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:51:21.123Z"
     },
     {
       "id": "imp1795269116123_36",
