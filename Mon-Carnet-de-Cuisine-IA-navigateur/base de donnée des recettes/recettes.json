@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:30:35.687Z",
+  "updatedAt": "2026-12-27T08:30:56.568Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -4725,10 +4725,11 @@
       "name": "Gâteau de foie",
       "category": "Plat",
       "time": 45,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2019-01-19_G%C3%A2teau_de_foie_002.jpg/960px-2019-01-19_G%C3%A2teau_de_foie_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1yed2tYQMmpH_WCe9P8HZawByjCLIA70eX9eJEucuRA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "foie",
@@ -4776,17 +4777,11 @@
         "Servir avec une sauce tomate assez relevée, des olives et des quenelles"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 3.5,
-      "createdAt": "2026-11-21T13:50:23.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "FarceRéjeane",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:2019-01-19_G%C3%A2teau_de_foie_002.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:2019-01-19_G%C3%A2teau_de_foie_002.jpg",
-      "imageLicense": "CC BY-SA 4.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "2019-01-19 Gâteau de foie 002",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:50:23.123Z"
     },
     {
       "id": "imp1795269116123_94",
