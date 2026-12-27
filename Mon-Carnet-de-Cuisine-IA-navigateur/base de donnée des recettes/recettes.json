@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:01:36.297Z",
+  "updatedAt": "2026-12-27T09:01:53.108Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9473,20 +9473,22 @@
       "id": "imp1795269116123_188",
       "name": "Rognons autres recettes",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4KVuHj1FuL3gQu4KPLiYBlaY0oDMeuLiP1B9-fWp-lQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [],
       "steps": [
         "https://www.la-viande.fr/nos-recettes-viande/morceau/rognon",
         "https://recettes.de/rognons-de-porc"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:48:48.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760828
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:48:48.123Z"
     },
     {
       "id": "imp1795269116123_189",
