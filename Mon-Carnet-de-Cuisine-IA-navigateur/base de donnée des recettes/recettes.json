@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:13:39.135Z",
+  "updatedAt": "2026-12-27T08:13:45.269Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -1330,7 +1330,7 @@
         "sauce fumée (2 mayo,1 ke tchup, liquide fumée)"
       ],
       "favorite": true,
-      "weekend": false,
+      "weekend": true,
       "training": false,
       "noel": false,
       "rating": 5,
