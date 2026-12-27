@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:59:10.904Z",
+  "updatedAt": "2026-12-27T08:59:32.246Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -8908,8 +8908,9 @@
       "category": "Plat",
       "time": 75,
       "servings": 3,
-      "difficulty": "",
-      "image": "https://static.750g.com/images/600-600/f12eeece09ec126826a543adaceb1668/ravioles-du-dauphine.png",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhLmOMVyjVWPIasEfFU1jzx3iEBgDyhobnsa9QxRzIKA&s=10",
+      "videoName": "",
       "description": "Voici la recette traditionnelle des ravioles du Dauphiné !",
       "ingredients": [
         [
@@ -8956,8 +8957,10 @@
         "Servir aussitôt avec le reste de comté râpé et éventuellement un peu de crème fraîche !"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:49:01.123Z",
-      "sourceUrl": "https://www.750g.com/ravioles-du-dauphine-r35571.htm"
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:49:01.123Z"
     },
     {
       "id": "imp1795269116123_176",
