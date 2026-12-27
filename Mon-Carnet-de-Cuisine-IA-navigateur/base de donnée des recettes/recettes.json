@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:04:24.572Z",
+  "updatedAt": "2026-12-27T09:05:13.911Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -10231,11 +10231,12 @@
       "id": "imp1795269116123_206",
       "name": "Saumon fumee",
       "category": "Entrée",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
       "image": "",
-      "description": "",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "saumon",
@@ -10255,15 +10256,16 @@
         "Parer le saumon en enlèvent les arrêtés,la peau",
         "Faire un saumon gravelax en mettant le saumon dans le melange sucre pendant 12 h au frigo",
         "Au matin soritr du frigo,rincer,et laisser sécher 18 heures au frigo",
-        "Fumer 5h",
+        "Fumer 5h  soit 2 lignes de serpentin",
         "Mettre sous film.et laisser reposer une.nuit au frigo"
       ],
       "favorite": true,
-      "createdAt": "2026-11-21T13:48:30.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760852,
+      "weekend": false,
+      "training": false,
+      "noel": true,
       "rating": 5,
-      "noel": true
+      "createdAt": "2026-11-21T13:48:30.123Z",
+      "imageSearchState": "pending"
     },
     {
       "id": "imp1795269116123_207",
