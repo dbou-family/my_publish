@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:43:22.947Z",
+  "updatedAt": "2026-12-27T08:43:34.121Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6018,11 +6018,12 @@
       "id": "imp1795269116123_118",
       "name": "Marmelade orange",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Tulpe_%27Orange_Marmelade%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg/960px-Tulpe_%27Orange_Marmelade%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3vcslVlR57-YIuWPiUjhGINQyQfWUmWaHtaSYoDiBmQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Quantite base sur un bocal,",
@@ -6047,16 +6048,10 @@
         "Ajouter 1,5  feuille de gelatine pour 250g d eau test avec 0.5 ca C agar agar c est trop"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:49:58.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Kritzolina",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Orange_Marmelade%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Orange_Marmelade%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg",
-      "imageLicense": "CC BY-SA 4.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Tulpe 'Orange Marmelade' im botanischen Garten in München 01",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:49:58.123Z"
     },
     {
       "id": "imp1795269116123_119",
