@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:51:51.977Z",
+  "updatedAt": "2026-12-27T08:52:08.857Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -7326,8 +7326,9 @@
       "category": "Dessert",
       "time": 90,
       "servings": 6,
-      "difficulty": "",
-      "image": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJgROSh7_gp5qNngoBSmbvDLsB55P2YdDIqgGA8pDktw&s=10",
+      "videoName": "",
       "description": "Pour un tour de France des pâtisseries... n'oubliez pas l'étape du Paris-Brest facile, avec notre recette en photos et vidéo ! Vos papilles ne feront qu'un tour !",
       "ingredients": [
         [
@@ -7445,10 +7446,10 @@
         "Au moment du service, saupoudrer la surface du Paris-Brest de sucre glace, à l'aide d'une saupoudreuse. Puis dresser sur un plat de service."
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:49:33.123Z",
-      "sourceUrl": "https://www.meilleurduchef.com/fr/recette/paris-brest.html",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760789
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:49:33.123Z"
     },
     {
       "id": "imp1795269116123_144",
