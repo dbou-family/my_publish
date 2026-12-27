@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:58:39.500Z",
+  "updatedAt": "2026-12-27T08:59:10.904Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -8835,11 +8835,12 @@
       "id": "imp1795269116123_174",
       "name": "Raviole foies gras",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUOxJs8hCNG3icKv8nCVdMMLBhF68URr1PRmL4Djk5w&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Pate à pate",
@@ -8896,9 +8897,10 @@
         "À côté faire une sauce champignon"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:49:02.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760822
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:49:02.123Z"
     },
     {
       "id": "imp1795269116123_175",
