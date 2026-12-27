@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:02:08.640Z",
+  "updatedAt": "2026-12-27T09:02:26.483Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9618,11 +9618,12 @@
       "id": "imp1795269116123_192",
       "name": "Rouille",
       "category": "Sauce",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Fort_Rouille_2008.jpg/960px-Fort_Rouille_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqtJKMWmap-X-_nMSF4KgjyXImEJPSNNMhsipGsxbO7Q&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "huile",
@@ -9656,16 +9657,10 @@
         "sel poivre"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:48:44.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "GTD Aquitaine",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Fort_Rouille_2008.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Rouille_2008.jpg",
-      "imageLicense": "Public domain",
-      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Fort_Rouille_2008.jpg",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Fort Rouille 2008",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:48:44.123Z"
     },
     {
       "id": "imp1795269116123_193",
