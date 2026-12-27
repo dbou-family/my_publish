@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:52:46.625Z",
+  "updatedAt": "2026-12-27T08:53:00.743Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -7628,11 +7628,12 @@
       "id": "imp1795269116123_147",
       "name": "Pate à pizza",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4zZ0AxX4TH3ROK0Ecj8nHPNBJphHIn63Jpb03e859eA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "farine",
@@ -7664,9 +7665,10 @@
         "Four 200 20 minutes mi hauteur Ou 3 minutes au four à pizza à 250 Sans fumee Ou 6 minutes À 200 Cuisson 90 au lazer"
       ],
       "favorite": true,
-      "createdAt": "2026-11-21T13:49:29.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760798
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:49:29.123Z"
     },
     {
       "id": "imp1795269116123_148",
