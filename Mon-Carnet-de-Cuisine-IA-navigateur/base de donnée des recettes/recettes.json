@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:05:48.895Z",
+  "updatedAt": "2026-12-27T09:06:14.484Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -10497,11 +10497,12 @@
       "id": "imp1795269116123_211",
       "name": "Sponge cake",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Sponge_cake.jpg/960px-Sponge_cake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqXdTLjIuIscU7vVrNwR9x3E0xfSrd8mJ8BKCEckyMDQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "oeuf",
@@ -10534,16 +10535,10 @@
         "Mettre au micro onde 45 secondes 1000 watt"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:48:25.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Auteur Wikimedia Commons",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sponge_cake.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sponge_cake.jpg",
-      "imageLicense": "CC BY-SA 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Sponge cake",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:48:25.123Z"
     },
     {
       "id": "imp1795269116123_212",
