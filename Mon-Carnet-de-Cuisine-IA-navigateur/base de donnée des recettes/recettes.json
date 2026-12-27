@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:47:02.242Z",
+  "updatedAt": "2026-12-27T08:47:15.387Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6743,9 +6743,10 @@
       "category": "Plat",
       "time": 95,
       "servings": 8,
-      "difficulty": "",
-      "image": "https://assets.afcdn.com/recipe/20190827/96838_w1024h1024c1cx2100cy1400cxb4200cyb2800.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUlI2qB3MwIJa37Gevmxw1F-bk2-UYBVMzfrvLkMR4cA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "crevettes",
@@ -6813,8 +6814,10 @@
         "Mettre l'huile dans le plat et faire dorer les morceaux de poulet. Réserver Ajouter les calamars, les oignons,poivrons tout en remuant puis mettre les tomates, l'ail, le sel et le poivre. Laisser cuire 5 minutes en remuant avant d'incorporer le riz, le chorizo,le bouillon et le safran. laisser cuire environ 30-35 minutes Le riz va absorber le bouillon. 5 minutes  avant la fin mettre les moules A la fin de cuisson, positionner les crevettes le poulet couvrir et laisser reposer 5 minutes"
       ],
       "favorite": true,
-      "createdAt": "2026-11-21T13:49:42.123Z",
-      "sourceUrl": "https://www.marmiton.org/recettes/recette_paella-fruits-de-mer-chorizo-et-poulet-de-patou_50730.aspx"
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:49:42.123Z"
     },
     {
       "id": "imp1795269116123_135",
