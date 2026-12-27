@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:02:38.675Z",
+  "updatedAt": "2026-12-27T09:02:52.000Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9705,20 +9705,22 @@
       "id": "imp1795269116123_194",
       "name": "Saint Jacques en persillade",
       "category": "Entrée",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbZO5BL2b9V7NV4U0b8mQTz9Rv689xez5oLV1_Wqp_Mg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [],
       "steps": [
         "Personnes crues dans les coquillages avec un beurre d escargot",
         "Cuisson direct 200 deg 8 minutes"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:48:42.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760835
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:48:42.123Z"
     },
     {
       "id": "imp1795269116123_195",
