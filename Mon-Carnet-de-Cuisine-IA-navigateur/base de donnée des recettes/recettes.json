@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:38:44.311Z",
+  "updatedAt": "2026-12-27T07:38:59.037Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -1928,11 +1928,12 @@
       "id": "imp1795269116123_33",
       "name": "chipolatas  aux épices",
       "category": "Charcuterie",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKYy6jD-o26KsYabGxQrmzC8kIYIm2q2QM5CUXqPaH0Q&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "viande maigre",
@@ -1965,10 +1966,11 @@
       ],
       "steps": [],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:51:23.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1798049955307
+      "createdAt": "2026-11-21T13:51:23.123Z"
     },
     {
       "id": "imp1795269116123_34",
