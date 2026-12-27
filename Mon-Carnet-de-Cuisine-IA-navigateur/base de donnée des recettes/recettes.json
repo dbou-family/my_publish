@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:32:52.374Z",
+  "updatedAt": "2026-12-27T08:33:03.003Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -5273,11 +5273,12 @@
       "id": "imp1795269116123_104",
       "name": "Iles flottantes",
       "category": "Dessert",
-      "time": 0,
+      "time": 30,
       "servings": 3,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Iles_Flottantes_Titicaca_%28pixinn.net%29.jpg/960px-Iles_Flottantes_Titicaca_%28pixinn.net%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6QvrKZA6UREWbAay2rqwSB6H3n9__FkToc2gTAEt10g&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "oeufs",
@@ -5322,16 +5323,10 @@
         "Faire chauffer au micro onde 1.3 min à 160 watts"
       ],
       "favorite": true,
-      "createdAt": "2026-11-21T13:50:12.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Christophe Meneboeuf",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Iles_Flottantes_Titicaca_(pixinn.net).jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Iles_Flottantes_Titicaca_(pixinn.net).jpg",
-      "imageLicense": "CC BY-SA 2.5",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Iles Flottantes Titicaca (pixinn.net)",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:50:12.123Z"
     },
     {
       "id": "imp1795269116123_105",
