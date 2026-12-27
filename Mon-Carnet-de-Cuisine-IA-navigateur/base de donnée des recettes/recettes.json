@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:51:02.811Z",
+  "updatedAt": "2026-12-27T08:51:15.405Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6926,9 +6926,10 @@
       "category": "Dessert",
       "time": 90,
       "servings": 6,
-      "difficulty": "",
-      "image": "https://assets.afcdn.com/recipe/20221011/135945_w1024h768c1cx1060cy707cxt115cyt94cxb2045cyb1326.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDAnEtYPy4yVNU-bA8gIbfp_vNeWB-qvlYTlX1gDmQbQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "miel",
@@ -6991,9 +6992,11 @@
         "Il se garde une semaine, enveloppé dans du papier d'aluminium."
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:49:39.123Z",
-      "sourceUrl": "https://www.marmiton.org/recettes/recette_pain-d-epices_11087.aspx"
+      "createdAt": "2026-11-21T13:49:39.123Z"
     },
     {
       "id": "imp1795269116123_138",
