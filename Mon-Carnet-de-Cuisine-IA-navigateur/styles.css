@@ -99,3 +99,5 @@ body{background:#f5f5f0;color:#252c25;letter-spacing:.005em}
 .card-noel{display:inline-flex;align-items:center;border-left:1px solid #d6dfd0;padding-left:5px}
 .santa-icon{line-height:1;display:block}
 .santa-icon svg{width:21px;height:18px;display:block}
+.card-training{color:#586b4f}
+.card-training svg{width:20px;height:16px;display:block}
