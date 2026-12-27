@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:32:29.571Z",
+  "updatedAt": "2026-12-27T08:32:52.374Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -5235,9 +5235,10 @@
       "category": "Sauce",
       "time": 3,
       "servings": 25,
-      "difficulty": "",
-      "image": "https://assets.afcdn.com/recipe/20151118/64793_w1024h768c1cx844cy1500.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxJDExhOdFO5WTivkH2_K6FFJk33ISxwKy_bxvhJD4gw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "huile d'olive",
@@ -5263,8 +5264,10 @@
         "J'y ajoute à mon gout personnel un peu d'ail et clous de girofle, mais attention très peu pour pas dénaturer le gout du basilic."
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:50:13.123Z",
-      "sourceUrl": "https://www.marmiton.org/recettes/recette_huile-d-olive-au-basilic_342636.aspx"
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:50:13.123Z"
     },
     {
       "id": "imp1795269116123_104",
