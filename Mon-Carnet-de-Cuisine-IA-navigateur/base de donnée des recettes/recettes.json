@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:24:18.717Z",
+  "updatedAt": "2026-12-27T08:24:38.065Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -4099,11 +4099,12 @@
       "id": "imp1795269116123_81",
       "name": "Frite",
       "category": "Plat",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Carpe_frite_du_Sundgau-Ferrette_%283%29.jpg/960px-Carpe_frite_du_Sundgau-Ferrette_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgBZyoy4l9hg0wvtmzzZvW2zlSzxSLEDaws6A0HS0mVA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [],
       "steps": [
         "Couper les patates et les rincer",
@@ -4112,17 +4113,11 @@
         "190 5 minutes _1 huile vielle"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:50:35.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Ji-Elle",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Carpe_frite_du_Sundgau-Ferrette_(3).jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Carpe_frite_du_Sundgau-Ferrette_(3).jpg",
-      "imageLicense": "CC BY-SA 3.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Carpe frite du Sundgau-Ferrette (3)",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:50:35.123Z"
     },
     {
       "id": "imp1795269116123_82",
