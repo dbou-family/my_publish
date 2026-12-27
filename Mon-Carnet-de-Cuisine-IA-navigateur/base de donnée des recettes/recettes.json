@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:16:56.386Z",
+  "updatedAt": "2026-12-27T08:17:51.544Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3125,13 +3125,14 @@
     },
     {
       "id": "imp1795269116123_60",
-      "name": "Croissant pate feiillete",
+      "name": "Croissant pâte feuilleté",
       "category": "Boulangerie",
       "time": 30,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX3wHeBupaQ6WXvDoHlq8v0q-tejamji5r_hEFSyquJQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "pâte feuilletée",
@@ -3146,13 +3147,14 @@
         "Décongeler la pâte feuilletée au four à 40 degrés pendant une heure",
         "préchauffer le four à 180°",
         "Suivre le découpage et monter les croissants",
-        "enfourner les croissants à 180° pendant 15 minutes"
+        "enfourner les croissants à 180° durant 15 minutes"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:50:56.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760723
+      "createdAt": "2026-11-21T13:50:56.123Z"
     },
     {
       "id": "imp1795269116123_61",
