@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:31:28.733Z",
+  "updatedAt": "2026-12-27T08:31:46.985Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -4928,9 +4928,10 @@
       "category": "Plat",
       "time": 60,
       "servings": 3,
-      "difficulty": "",
-      "image": "https://cac.img.pmdstatic.net/fit/http.3A.2F.2Fprd2-bone-image.2Es3-website-eu-west-1.2Eamazonaws.2Ecom.2Fcac.2F2018.2F09.2F25.2F05f03e8d-e242-4ed7-9b73-853e386b3594.2Ejpeg/410x230/quality/80/crop-from/center/gratin-d-oignons.jpeg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK0x8pg_k5reG91dF4C3z_HSy0eKLGMknLWwfJ07VqyQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "d oignons",
@@ -4963,9 +4964,11 @@
         "Versez la préparation sur les oignons et répartissez le fromage râpé. Enfournez pour 20 min et dégustez bien chaud."
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:19.123Z",
-      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/gratin-d-oignons-255407"
+      "createdAt": "2026-11-21T13:50:19.123Z"
     },
     {
       "id": "imp1795269116123_98",
