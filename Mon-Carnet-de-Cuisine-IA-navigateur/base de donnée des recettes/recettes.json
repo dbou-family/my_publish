@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:51:37.127Z",
+  "updatedAt": "2026-12-27T08:51:51.977Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -7212,10 +7212,11 @@
       "name": "Panacotta",
       "category": "Dessert",
       "time": 135,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Panacotta%2C_Puffed_Barley%2C_Malted_Milk_Ice_Cream%2C_Corn_Rocks_Corriander_%2813348040723%29.jpg/960px-Panacotta%2C_Puffed_Barley%2C_Malted_Milk_Ice_Cream%2C_Corn_Rocks_Corriander_%2813348040723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpH40-hIf5vzpKTiTd7Z32mrBdgp1uNpq21_s1l32ZdQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Trop liquide",
@@ -7251,16 +7252,10 @@
         "Pour démouler tremper les verrines dans un bac d'eau chaude"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:49:35.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Charles Haynes",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Panacotta,_Puffed_Barley,_Malted_Milk_Ice_Cream,_Corn_Rocks_Corriander_(13348040723).jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Panacotta,_Puffed_Barley,_Malted_Milk_Ice_Cream,_Corn_Rocks_Corriander_(13348040723).jpg",
-      "imageLicense": "CC BY-SA 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Panacotta, Puffed Barley, Malted Milk Ice Cream, Corn Rocks Corriander (13348040723)",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:49:35.123Z"
     },
     {
       "id": "imp1795269116123_142",
