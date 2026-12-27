@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:45:56.527Z",
+  "updatedAt": "2026-12-27T08:46:12.628Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6447,9 +6447,10 @@
       "category": "Apéritif",
       "time": 45,
       "servings": 6,
-      "difficulty": "",
-      "image": "https://www.guydemarle.com/rails/active_storage/representations/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNUtWQWc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f1ced8076c54a90c18f5da9cc6d550e755f98e53/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCam9VWTI5dFltbHVaVjl2Y0hScGIyNXpld2c2QzNKbGMybDZaVWtpRFRZd01IZ3pPREJlQmpvR1JWUTZER2R5WVhacGRIbEpJZ3REWlc1MFpYSUdPd2RVT2dsamNtOXdTU0lRTmpBd2VETTRNQ3N3S3pBR093ZFUiLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--742eade4ff75bd4a937ab6b424a27ad234b94e62/mes-muffins-aux-courgettes.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmioZxEUN1ZDFFjSZg4MQsY9zjFjv-WM9LNA07IweGNA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "farine",
@@ -6495,6 +6496,9 @@
         "Cuire au four pendant 25 min à 180°c"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "createdAt": "2026-11-21T13:49:48.123Z"
     },
     {
