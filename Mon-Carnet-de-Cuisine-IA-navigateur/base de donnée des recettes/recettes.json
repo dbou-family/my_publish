@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:46:12.628Z",
+  "updatedAt": "2026-12-27T08:46:26.773Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6505,11 +6505,12 @@
       "id": "imp1795269116123_129",
       "name": "Nems au poulet ou porc",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 20,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIylwXGYNHKgqkZ9OvxcotYQlJMHLRmQQL-wMTJsY5Xg&s",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "quart.de galette de riz",
@@ -6566,10 +6567,11 @@
         "Sortie de congeler 150  1 min a tester"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:47.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760781
+      "createdAt": "2026-11-21T13:49:47.123Z"
     },
     {
       "id": "imp1795269116123_130",
