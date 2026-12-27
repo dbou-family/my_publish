@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:33:39.234Z",
+  "updatedAt": "2026-12-27T07:34:49.198Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -946,9 +946,10 @@
       "category": "Plat",
       "time": 170,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://www.cuisineactuelle.fr/imgre/fit/https.3A.2F.2Fi.2Epmdstatic.2Enet.2Fcac.2F2021.2F11.2F09.2Ff0ac5cdb-489e-4f97-a4d1-4267c5b692b2.2Ejpeg/410x230/quality/80/crop-from/center/focus-point/3525%2C3279/bouillon-de-carcasses-de-poulets.jpeg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjbM8apfbB0SBwxmSVDWuvGhQMnu7_7kCSB8UAgKa6A&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Carcasses de poulets",
@@ -1002,9 +1003,11 @@
         "Poursuivez la cuisson à frémissement pendant 2 heures en écument régulièrement."
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:51:40.123Z",
-      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/bouillon-de-carcasses-de-poulets-213516"
+      "createdAt": "2026-11-21T13:51:40.123Z"
     },
     {
       "id": "imp1795269116123_17",
