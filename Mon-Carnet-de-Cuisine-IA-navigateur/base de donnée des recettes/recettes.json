@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:57:26.257Z",
+  "updatedAt": "2026-12-27T08:57:48.217Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -8527,9 +8527,10 @@
       "category": "Plat",
       "time": 25,
       "servings": 2,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx9F0acdeypFd2JNphjtW3Z2nlQRHImob9pffoPBcUOA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "blancs de poulets",
@@ -8565,10 +8566,11 @@
         "Cuire avec la sonde à 74 degre"
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 3,
-      "createdAt": "2026-11-21T13:49:09.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760821
+      "createdAt": "2026-11-21T13:49:09.123Z"
     },
     {
       "id": "imp1795269116123_168",
