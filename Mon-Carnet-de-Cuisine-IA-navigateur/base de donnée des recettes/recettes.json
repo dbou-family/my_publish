@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:32:14.671Z",
+  "updatedAt": "2026-12-27T08:32:29.571Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -5187,8 +5187,9 @@
       "category": "Apéritif",
       "time": 10,
       "servings": 6,
-      "difficulty": "",
-      "image": "https://img-3.journaldesfemmes.fr/2l6ANCElcbBnO4MVDgZqaIjCENI=/750x500/cf519ec38e434a5d85f0edd449f6d9b7/ccmcms-jdf/39910671.jpg",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYZu82AssH4VtSc7yj0t9IQTHAv8TM1KPvMxyWMw5QYg&s=10",
+      "videoName": "",
       "description": "Une recette rapide à faire pour un apéro improvisé. Ce houmous onctueux est un plat traditionnel réalisable avec des pois chiche en boîte : c'est très facile et super bon !",
       "ingredients": [
         [
@@ -5222,6 +5223,9 @@
         "Rectifiez avec de l'huile si la mousse est trop compacte. Salez, poivrez et ajouter un peu de cumin."
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:14.123Z"
     },
