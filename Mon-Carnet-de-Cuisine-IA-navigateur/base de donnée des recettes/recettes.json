@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:24:48.300Z",
+  "updatedAt": "2026-12-27T09:25:12.723Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -30,8 +30,8 @@
           "à votre goût"
         ],
         [
-          "crème liquide 10 cl",
-          "à votre goût"
+          "crème liquide",
+          "10 cl"
         ]
       ],
       "steps": [
