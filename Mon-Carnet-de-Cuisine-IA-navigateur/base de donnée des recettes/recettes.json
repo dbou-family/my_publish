@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:07:02.753Z",
+  "updatedAt": "2026-12-27T09:07:50.985Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -11338,9 +11338,10 @@
       "category": "Dessert",
       "time": 20,
       "servings": 6,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxnumVY38sAi_78wMQk7F3ugMlNruSbpuaVIBQme3lKQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "oeufs",
@@ -11382,10 +11383,11 @@
         "- Saupoudrer de cacao non sucré."
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:09.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760878
+      "createdAt": "2026-11-21T13:48:09.123Z"
     },
     {
       "id": "imp1795269116123_228",
