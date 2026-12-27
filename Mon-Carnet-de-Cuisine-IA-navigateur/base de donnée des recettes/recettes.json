@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:24:38.065Z",
+  "updatedAt": "2026-12-27T08:25:05.481Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -4123,11 +4123,12 @@
       "id": "imp1795269116123_82",
       "name": "Fromage ail et fines herbes",
       "category": "Fromage",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrn9azskTdU4Ioy-ThUF5DKoSLBISWSj7Jp5W5aK-OVQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "litre de lait",
@@ -4176,9 +4177,10 @@
         "Ajouter les epices"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:50:34.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760753
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:50:34.123Z"
     },
     {
       "id": "imp1795269116123_83",
