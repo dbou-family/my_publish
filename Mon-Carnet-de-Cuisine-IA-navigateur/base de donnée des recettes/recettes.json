@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:52:08.857Z",
+  "updatedAt": "2026-12-27T08:52:46.625Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -7457,9 +7457,10 @@
       "category": "Plat",
       "time": 50,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://img-3.journaldesfemmes.fr/rWA9WmwsexVdZ279rt5FxzLX068=/1500x/0e8bfecd78c0465988f39ee041151de2/ccmcms-jdf/39909994.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvR0Yz3tBLBNUozG4bNiowePnYSqgmLC3XmFlgMywueQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "purée mousseline",
@@ -7503,6 +7504,9 @@
         "Parsemer de chapelure et mettre au four à mi hauteur à 210°c"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:32.123Z"
     },
