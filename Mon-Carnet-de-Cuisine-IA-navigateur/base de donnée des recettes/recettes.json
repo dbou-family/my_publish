@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:43:34.121Z",
+  "updatedAt": "2026-12-27T08:44:08.378Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -6059,9 +6059,10 @@
       "category": "Dessert",
       "time": 15,
       "servings": 8,
-      "difficulty": "",
-      "image": "https://assets.afcdn.com/recipe/20171019/73465_w1024h576c1cx1296cy864.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvdInQlK_i5yZPFrdHQsTUvbs2U2iCmpMXYdxhnckNOg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "crème liquide",
@@ -6083,9 +6084,11 @@
         "Mettre au réfrigérateur pendant 4 heures minimum avant de servir."
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:57.123Z",
-      "sourceUrl": "https://www.marmiton.org/recettes/recette_mousse-aux-marrons_344497.aspx"
+      "createdAt": "2026-11-21T13:49:57.123Z"
     },
     {
       "id": "imp1795269116123_120",
