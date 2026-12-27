@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:20:09.358Z",
+  "updatedAt": "2026-12-27T08:20:24.800Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3629,9 +3629,10 @@
       "category": "Plat",
       "time": 16,
       "servings": 4,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhN3fOaSyTXbw9Kp_79YQ-DU8SUKqt3wjZfvb9o-Dcsg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "filets de poisson",
@@ -3665,10 +3666,11 @@
         "Servir avec la sauce à côté. Idéal avec du riz"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:44.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760742
+      "createdAt": "2026-11-21T13:50:44.123Z"
     },
     {
       "id": "imp1795269116123_73",
