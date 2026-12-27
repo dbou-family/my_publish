@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:12:27.911Z",
+  "updatedAt": "2026-12-27T08:13:02.024Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -775,7 +775,8 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:44.123Z",
-      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/blancs-de-poulet-sauce-miel-et-balsamique-244246"
+      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/blancs-de-poulet-sauce-miel-et-balsamique-244246",
+      "training": true
     },
     {
       "id": "imp1795269116123_13",
