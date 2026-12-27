@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:31:46.985Z",
+  "updatedAt": "2026-12-27T08:32:14.671Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -5119,11 +5119,12 @@
       "id": "imp1795269116123_101",
       "name": "Gyoza",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 50,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Vegan_curry_gyoza_at_SOJO.jpg/960px-Vegan_curry_gyoza_at_SOJO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkKFuLfZbE1Sh47ZscJzPAS9vBVXeKrESL_MC1QHMc1A&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "farine",
@@ -5174,17 +5175,11 @@
         "A tester avant degustation passer en friteuse 1  minute"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:50:15.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "NMaia",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vegan_curry_gyoza_at_SOJO.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Vegan_curry_gyoza_at_SOJO.jpg",
-      "imageLicense": "CC BY-SA 4.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Vegan curry gyoza at SOJO",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:50:15.123Z"
     },
     {
       "id": "imp1795269116123_102",
