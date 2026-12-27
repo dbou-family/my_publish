@@ -97,4 +97,5 @@ body{background:#f5f5f0;color:#252c25;letter-spacing:.005em}
 .recipe-correction-button:disabled{opacity:.65;cursor:wait}
 .card-category{display:inline-flex;align-items:center;gap:5px}
 .card-noel{display:inline-flex;align-items:center;border-left:1px solid #d6dfd0;padding-left:5px}
-.card-noel svg{width:15px;height:15px;display:block}
+.santa-icon{line-height:1;display:block}
+.santa-icon svg{width:21px;height:18px;display:block}
