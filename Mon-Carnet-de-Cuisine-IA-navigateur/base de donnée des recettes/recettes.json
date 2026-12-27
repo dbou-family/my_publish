@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:16:30.407Z",
+  "updatedAt": "2026-12-27T08:16:56.386Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -2907,11 +2907,12 @@
       "id": "imp1795269116123_55",
       "name": "Creme patissiere au chocolat",
       "category": "Dessert",
-      "time": 0,
+      "time": 30,
       "servings": 6,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Course_-9_%28Part_1%29_Malted_Banana_Banana_%22Parfait%2C%22_Macallan_12%2C_Malt_%22Genoise%22_and_%22Cr%C3%A8me_P%C3%A2tissi%C3%A8re_au_Chocolat%22_%289168968704%29.jpg/960px-Course_-9_%28Part_1%29_Malted_Banana_Banana_%22Parfait%2C%22_Macallan_12%2C_Malt_%22Genoise%22_and_%22Cr%C3%A8me_P%C3%A2tissi%C3%A8re_au_Chocolat%22_%289168968704%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfn8-Gmd1FuiEzLbuz4EBRttvOitZMsGSNk9rkP8__EA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "lait",
@@ -2938,17 +2939,11 @@
         "Faire fondre ne chocolat dans le lait Faire emulsionner les oeufs et le sucre Ensuite incorporer la farine Puis mettre le chocolat et lait dans l appareil Melanger et remettre sur le feu pour épaissir"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:01.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "City Foodsters",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Course_-9_(Part_1)_Malted_Banana_Banana_%22Parfait,%22_Macallan_12,_Malt_%22Genoise%22_and_%22Cr%C3%A8me_P%C3%A2tissi%C3%A8re_au_Chocolat%22_(9168968704).jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Course_-9_(Part_1)_Malted_Banana_Banana_%22Parfait,%22_Macallan_12,_Malt_%22Genoise%22_and_%22Cr%C3%A8me_P%C3%A2tissi%C3%A8re_au_Chocolat%22_(9168968704).jpg",
-      "imageLicense": "CC BY 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Course -9 (Part 1) Malted Banana Banana \"Parfait,\" Macallan 12, Malt \"Genoise\" and \"Crème Pâtissière au Chocolat\" (9168968704)",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:51:01.123Z"
     },
     {
       "id": "imp1795269116123_56",
