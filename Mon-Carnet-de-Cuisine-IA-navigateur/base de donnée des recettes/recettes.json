@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:20:24.800Z",
+  "updatedAt": "2026-12-27T08:20:43.288Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3678,9 +3678,10 @@
       "category": "Plat",
       "time": 25,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://assets.afcdn.com/recipe/20141010/57420_w1024h1024c1cx2000cy1500.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdw73QK2CsYqjvibjFGFMjJRfS4iPtXJfbQgJauwuDQw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "cuillères à soupe de moutarde",
@@ -3723,6 +3724,9 @@
         "Mettre au four à 180 °c pendant 20 min à mi-hauteur"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:43.123Z"
     },
