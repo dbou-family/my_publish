@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:54:38.612Z",
+  "updatedAt": "2026-12-27T08:54:54.240Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -7906,11 +7906,12 @@
       "id": "imp1795269116123_153",
       "name": "Paupiette  de porc",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWpRV9dC5IGI9Lgah6IswDj_awKmXudUqv8whXfbx20A&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "escalopes de porc",
@@ -7942,10 +7943,11 @@
         "Arrêter  à 65 degré"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 3.5,
-      "createdAt": "2026-11-21T13:49:23.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760807
+      "createdAt": "2026-11-21T13:49:23.123Z"
     },
     {
       "id": "imp1795269116123_154",
