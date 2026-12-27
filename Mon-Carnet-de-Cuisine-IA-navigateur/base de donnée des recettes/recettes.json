@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:33:24.687Z",
+  "updatedAt": "2026-12-27T08:33:56.940Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -5574,9 +5574,10 @@
       "category": "Plat",
       "time": 75,
       "servings": 6,
-      "difficulty": "",
-      "image": "https://cac.img.pmdstatic.net/fit/http.3A.2F.2Fprd2-bone-image.2Es3-website-eu-west-1.2Eamazonaws.2Ecom.2Fcac.2F2018.2F09.2F25.2F86069858-6e58-41ba-92ed-f9366aaea8a2.2Ejpeg/410x230/quality/80/crop-from/center/la-tarte-aux-poireaux-delicieuse.jpeg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwnxz4gP3tnJa9RoVch0kA6XNzGOEN_Wl5wqAkUTOEkQ&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "Rouleau de pâte brisée ou feuilletée",
@@ -5615,6 +5616,9 @@
         "Enfournez 35 minutes. Servez chaud, avec une salade verte."
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:50:07.123Z"
     },
