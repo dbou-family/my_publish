@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:20:43.288Z",
+  "updatedAt": "2026-12-27T08:21:01.225Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -3734,11 +3734,12 @@
       "id": "imp1795269116123_74",
       "name": "Flamby",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Flamby.jpg/960px-Flamby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVgPzzcboagWVKhZu9amQL8P1EbwcnL2d4JkXq0jUFNA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "lait",
@@ -3786,16 +3787,10 @@
         "Mettre au frigo 1 heures"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:50:42.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "HAF 932",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Flamby.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Flamby.jpg",
-      "imageLicense": "Public domain",
-      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Flamby.jpg",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Flamby",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:50:42.123Z"
     },
     {
       "id": "imp1795269116123_75",
