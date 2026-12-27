@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:25:46.891Z",
+  "updatedAt": "2026-12-27T08:28:16.493Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -4435,11 +4435,12 @@
       "id": "imp1795269116123_88",
       "name": "Ganache noisette",
       "category": "Dessert",
-      "time": 0,
-      "servings": 0,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Le_Grand_Casse-noisette_du_25_Juillet_ou_la_Ganache_impuissante._Paris_Mus%C3%A9es_20230520194626.jpg/960px-Le_Grand_Casse-noisette_du_25_Juillet_ou_la_Ganache_impuissante._Paris_Mus%C3%A9es_20230520194626.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR98ZqVP2SbXYlwVYH3aYPyn-M7p-KdRMbl300jxcO_2g&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "chocolat blanc",
@@ -4469,17 +4470,11 @@
         "Mettre au frais pour monter la ganache ensuite"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:50:28.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Anonyme, dessinateur-lithographe",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Le_Grand_Casse-noisette_du_25_Juillet_ou_la_Ganache_impuissante._Paris_Mus%C3%A9es_20230520194626.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Grand_Casse-noisette_du_25_Juillet_ou_la_Ganache_impuissante._Paris_Mus%C3%A9es_20230520194626.jpg",
-      "imageLicense": "CC0",
-      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Le Grand Casse-noisette du 25 Juillet ou la Ganache impuissante. Paris Musées 20230520194626",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:50:28.123Z"
     },
     {
       "id": "imp1795269116123_89",
