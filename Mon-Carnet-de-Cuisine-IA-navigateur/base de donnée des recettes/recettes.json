@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:55:38.960Z",
+  "updatedAt": "2026-12-27T08:55:57.749Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -8286,11 +8286,12 @@
       "id": "imp1795269116123_161",
       "name": "Pomme dauphine",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 6,
-      "difficulty": "",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Th%C3%A9%C3%A2tre_de_l%27Op%C3%A9ra%2C_Tabarin%2C_op%C3%A9ra_en_deux_actes%2C_po%C3%A8me_de_M._Paul_Ferrier%2C_musique_de_M._%C3%89mile_Pessard_-_1._Le_cabaret_de_la_Pomme-de-Pin%2C_1er_acte%2C_d%C3%A9cor_de_M._Lavastre._2._La_place_Dauphine%2C_2e_acte%2C_d%C3%A9cor..._-_btv1b531181500.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn0l107Nl6XsJxsr1he-FGAqZr9nRIszBtbeskFe9lIw&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "pomne de terre",
@@ -8322,17 +8323,11 @@
         "cuire directement dans la friteuse 3 minutes à 170 degrés"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:15.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "Toussaint, Henri (1849-1911). Dessinateur du modèle Fernique, Ph.. Graveur",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_de_l%27Op%C3%A9ra,_Tabarin,_op%C3%A9ra_en_deux_actes,_po%C3%A8me_de_M._Paul_Ferrier,_musique_de_M._%C3%89mile_Pessard_-_1._Le_cabaret_de_la_Pomme-de-Pin,_1er_acte,_d%C3%A9cor_de_M._Lavastre._2._La_place_Dauphine,_2e_acte,_d%C3%A9cor..._-_btv1b531181500.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_de_l%27Op%C3%A9ra,_Tabarin,_op%C3%A9ra_en_deux_actes,_po%C3%A8me_de_M._Paul_Ferrier,_musique_de_M._%C3%89mile_Pessard_-_1._Le_cabaret_de_la_Pomme-de-Pin,_1er_acte,_d%C3%A9cor_de_M._Lavastre._2._La_place_Dauphine,_2e_acte,_d%C3%A9cor..._-_btv1b531181500.jpg",
-      "imageLicense": "Public domain",
-      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_de_l%27Op%C3%A9ra,_Tabarin,_op%C3%A9ra_en_deux_actes,_po%C3%A8me_de_M._Paul_Ferrier,_musique_de_M._%C3%89mile_Pessard_-_1._Le_cabaret_de_la_Pomme-de-Pin,_1er_acte,_d%C3%A9cor_de_M._Lavastre._2._La_place_Dauphine,_2e_acte,_d%C3%A9cor..._-_btv1b531181500.jpg",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Théâtre de l'Opéra, Tabarin, opéra en deux actes, poème de M. Paul Ferrier, musique de M. Émile Pessard - 1. Le cabaret de la Pomme-de-Pin, 1er acte, décor de M. Lavastre. 2. La place Dauphine, 2e acte, décor... - btv1b531181500",
-      "imageSearchRetryAt": 0
+      "createdAt": "2026-11-21T13:49:15.123Z"
     },
     {
       "id": "imp1795269116123_162",
