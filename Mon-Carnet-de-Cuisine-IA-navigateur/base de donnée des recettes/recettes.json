@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:39:16.967Z",
+  "updatedAt": "2026-12-27T07:40:05.824Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -2080,11 +2080,12 @@
       "id": "imp1795269116123_37",
       "name": "Chou vert aux pommes de terre",
       "category": "Plat",
-      "time": 0,
+      "time": 30,
       "servings": 2,
-      "difficulty": "",
-      "image": "",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5H6vp56xgWqUD5FUVDHlB8Bg6tKMLjVTr_76g7-uYIg&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "petit chou frisé",
@@ -2129,10 +2130,11 @@
         "Saler, poivrer puis servir"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:19.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1798049955323
+      "createdAt": "2026-11-21T13:51:19.123Z"
     },
     {
       "id": "imp1795269116123_38",
