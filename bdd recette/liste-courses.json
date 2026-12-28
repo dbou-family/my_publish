@@ -41,6 +41,12 @@
       "name": "Pq",
       "qty": "",
       "category": "hygiene-entretien"
+    },
+    {
+      "id": "item_1798475313763_u405f",
+      "name": "Creme",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
   "initialTotal": 11,
