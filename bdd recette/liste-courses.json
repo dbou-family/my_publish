@@ -47,9 +47,15 @@
       "name": "Enduit lissage",
       "qty": "",
       "category": "bricolage"
+    },
+    {
+      "id": "item_1798459427223_mkxjy",
+      "name": "maquereau",
+      "qty": "",
+      "category": "boissons"
     }
   ],
-  "initialTotal": 8,
+  "initialTotal": 9,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
