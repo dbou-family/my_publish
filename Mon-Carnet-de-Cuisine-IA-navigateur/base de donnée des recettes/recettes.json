@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:42:27.218Z",
+  "updatedAt": "2026-12-28T12:02:01.385Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -1575,14 +1575,14 @@
     },
     {
       "id": "imp1795269116123_26",
-      "name": "Carotte rôtie",
+      "name": "carotte rotie",
       "category": "Plat",
       "time": 30,
       "servings": 4,
       "difficulty": "Facile",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuBpXynokUR_7Jl2xiS_bhjOxtBUg8hgCEF-xLyjwNrg&s=10",
       "videoName": "",
-      "description": "Préférer une cuisson à la poêle",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "des carottes",
@@ -1590,8 +1590,8 @@
         ]
       ],
       "steps": [
-        "Éplucher les carottes mettre sur une plaque four et badigeonner de partout sur la carotte d'huile et de sel",
-        "Mettre au four à 200 pendant 20 minutes retourner les carottes et continuer 10 minutes Terminer à la poêle avec du beurre et un peu de bouillon pour mouiller"
+        "eplucher les carottes mettre sur une plaque four et badigeonner de partout sur la carotte  d'huile et de sel",
+        "Mettre au four a 200 pendant 20 minutes retourner les carottes et continuer 10 minutes Terminer à la poele avec du beurre et un peu de de bouillon pour moiller"
       ],
       "favorite": true,
       "weekend": false,
@@ -1599,6 +1599,48 @@
       "noel": false,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:30.123Z"
+    },
+    {
+      "id": "imp1795269116123_27",
+      "name": "Carottes rôties au miel et au thym",
+      "category": "Plat",
+      "time": 35,
+      "servings": 4,
+      "difficulty": "",
+      "image": "https://ellemijotequelquechose.com/wp-content/uploads/2019/02/Carottes-rôties-au-miel-et-au-four-recette.jpg",
+      "description": "Ces carottes rôties au miel et au thym sont pleines de saveurs. Des carottes tendres et juteuses à la fois. Une recette simple et élégante !",
+      "ingredients": [
+        [
+          "botte de carottes ((de préférence pas trop grosses))",
+          "1"
+        ],
+        [
+          "cuillères à soupe de miel",
+          "2"
+        ],
+        [
+          "cuillères à soupe d'huile d'olive",
+          "3"
+        ],
+        [
+          "Thym ((séché ou frais))",
+          "Non précisée"
+        ],
+        [
+          "sel, poivre",
+          "Non précisée"
+        ]
+      ],
+      "steps": [
+        "Préchauffer le four à 200°. Laver et sécher les carottes puis couper les fanes en n'en gardant que 2 centimètres sur chaque carotte.",
+        "Disposer les carottes en une seule rangée sur une plaque de cuisson recouverte de papier cuisson.",
+        "Dans une petite casserole, mélanger l'huile, le miel et le thym. Faire chauffer quelques minutes afin que le mélange devienne liquide.",
+        "Recouvrir les carottes du mélange en les massant bien afin que l'huile et le miel recouvrent chaque carotte de façon homogène. Arroser d'un filet d'huile d'olive si besoin. Saler et poivrer.",
+        "Cuire à 200° pendant 30 à 35 minutes jusqu'à ce que les carottes soient tendres. Piquer avec une fourchette pour vérifier la cuisson."
+      ],
+      "favorite": false,
+      "createdAt": "2026-11-21T13:51:29.123Z",
+      "sourceUrl": "https://ellemijotequelquechose.com/carottes-roties-au-miel-et-au-thym/"
     },
     {
       "id": "imp1795269116123_28",
@@ -9873,44 +9915,37 @@
       "id": "imp1795269116123_200",
       "name": "Sauce foie gras champignons",
       "category": "Sauce",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
+      "difficulty": "",
       "image": "",
-      "videoName": "",
-      "description": "Vérifier si les quantités sont pour 2 ou 4\nC'est une sauce de nappage\nTester une sauce pure foie gras",
+      "description": "",
       "ingredients": [
         [
           "champignons",
-          "60g"
+          "200 g"
         ],
         [
           "foie gras",
-          "25 g"
+          "40 g"
         ],
         [
-          "crème",
-          "5 cl"
+          "creme",
+          "20 cl"
         ],
         [
           "échalote",
-          "1/2"
+          "1"
         ]
       ],
       "steps": [
-        "Faire blondir les échalotes dans du beurre dans une poêle",
-        "Ajouter ensuite les champignons",
-        "Ajouter la crème et ajouter le four gras",
-        "Saler poivrer"
+        "Faire blondir les échalotes dans du beurre dans une poêle Ajouter ensuite les champignon Réserver Dans une casserole faire chauffer la crème et ajouter le four gras Une fois fondu verser dans les champignons et maintenir à temperature Saler poivrer"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:36.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798530145821
+      "imageSearchState": "pending",
+      "imageSearchRetryAt": 1798444760845
     },
     {
       "id": "imp1795269116123_201",
@@ -10455,7 +10490,7 @@
       "favorite": true,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:26.123Z",
-      "imageSearchState": "not-found",
+      "imageSearchState": "pending",
       "imageSearchRetryAt": 1798444760861
     },
     {
