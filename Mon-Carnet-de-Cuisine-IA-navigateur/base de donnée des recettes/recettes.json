@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:34:50.517Z",
+  "updatedAt": "2026-12-28T07:35:40.995Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -1575,14 +1575,14 @@
     },
     {
       "id": "imp1795269116123_26",
-      "name": "carotte rotie",
+      "name": "Carotte rôtie",
       "category": "Plat",
       "time": 30,
       "servings": 4,
       "difficulty": "Facile",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuBpXynokUR_7Jl2xiS_bhjOxtBUg8hgCEF-xLyjwNrg&s=10",
       "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "description": "Préférer une cuisson à la poêle",
       "ingredients": [
         [
           "des carottes",
@@ -1590,8 +1590,8 @@
         ]
       ],
       "steps": [
-        "eplucher les carottes mettre sur une plaque four et badigeonner de partout sur la carotte  d'huile et de sel",
-        "Mettre au four a 200 pendant 20 minutes retourner les carottes et continuer 10 minutes Terminer à la poele avec du beurre et un peu de de bouillon pour moiller"
+        "Éplucher les carottes mettre sur une plaque four et badigeonner de partout sur la carotte d'huile et de sel",
+        "Mettre au four à 200 pendant 20 minutes retourner les carottes et continuer 10 minutes Terminer à la poêle avec du beurre et un peu de bouillon pour mouiller"
       ],
       "favorite": true,
       "weekend": false,
