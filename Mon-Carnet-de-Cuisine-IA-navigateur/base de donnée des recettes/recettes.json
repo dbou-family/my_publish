@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:40:41.206Z",
+  "updatedAt": "2026-12-28T07:42:27.218Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9878,7 +9878,7 @@
       "difficulty": "Facile",
       "image": "",
       "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "description": "Vérifier si les quantités sont pour 2 ou 4\nC'est une sauce de nappage\nTester une sauce pure foie gras",
       "ingredients": [
         [
           "champignons",
@@ -9910,7 +9910,7 @@
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:36.123Z",
       "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798530037986
+      "imageSearchRetryAt": 1798530145821
     },
     {
       "id": "imp1795269116123_201",
