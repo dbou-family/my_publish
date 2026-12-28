@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:33:10.548Z",
+  "updatedAt": "2026-12-28T07:34:50.517Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -1599,49 +1599,6 @@
       "noel": false,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:30.123Z"
-    },
-    {
-      "id": "imp1795269116123_27",
-      "name": "Carottes rôties au miel et au thym",
-      "category": "Plat",
-      "time": 35,
-      "servings": 4,
-      "difficulty": "",
-      "image": "https://ellemijotequelquechose.com/wp-content/uploads/2019/02/Carottes-rôties-au-miel-et-au-four-recette.jpg",
-      "description": "Ces carottes rôties au miel et au thym sont pleines de saveurs. Des carottes tendres et juteuses à la fois. Une recette simple et élégante !",
-      "ingredients": [
-        [
-          "botte de carottes ((de préférence pas trop grosses))",
-          "1"
-        ],
-        [
-          "cuillères à soupe de miel",
-          "2"
-        ],
-        [
-          "cuillères à soupe d'huile d'olive",
-          "3"
-        ],
-        [
-          "Thym ((séché ou frais))",
-          "Non précisée"
-        ],
-        [
-          "sel, poivre",
-          "Non précisée"
-        ]
-      ],
-      "steps": [
-        "Préchauffer le four à 200°. Laver et sécher les carottes puis couper les fanes en n'en gardant que 2 centimètres sur chaque carotte.",
-        "Disposer les carottes en une seule rangée sur une plaque de cuisson recouverte de papier cuisson.",
-        "Dans une petite casserole, mélanger l'huile, le miel et le thym. Faire chauffer quelques minutes afin que le mélange devienne liquide.",
-        "Recouvrir les carottes du mélange en les massant bien afin que l'huile et le miel recouvrent chaque carotte de façon homogène. Arroser d'un filet d'huile d'olive si besoin. Saler et poivrer.",
-        "Cuire à 200° pendant 30 à 35 minutes jusqu'à ce que les carottes soient tendres. Piquer avec une fourchette pour vérifier la cuisson."
-      ],
-      "favorite": false,
-      "createdAt": "2026-11-21T13:51:29.123Z",
-      "sourceUrl": "https://ellemijotequelquechose.com/carottes-roties-au-miel-et-au-thym/",
-      "rating": 3
     },
     {
       "id": "imp1795269116123_28",
