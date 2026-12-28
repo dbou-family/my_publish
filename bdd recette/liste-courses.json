@@ -47,6 +47,12 @@
       "name": "Creme",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798475336901_vh27s",
+      "name": "Dentifrice",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
   "initialTotal": 11,
