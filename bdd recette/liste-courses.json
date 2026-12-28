@@ -53,6 +53,12 @@
       "name": "blanc",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1798471147300_0w6kk",
+      "name": "Pq",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
   "initialTotal": 11,
