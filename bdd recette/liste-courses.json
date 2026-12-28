@@ -41,9 +41,15 @@
       "name": "Ampoule a vis",
       "qty": "",
       "category": "bricolage"
+    },
+    {
+      "id": "item_1798457762927_hxtv4",
+      "name": "Enduit lissage",
+      "qty": "",
+      "category": "bricolage"
     }
   ],
-  "initialTotal": 7,
+  "initialTotal": 8,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
