@@ -35,9 +35,15 @@
       "name": "tisane verveine",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1798457007134_auo4g",
+      "name": "Ampoule a vis",
+      "qty": "",
+      "category": "bricolage"
     }
   ],
-  "initialTotal": 6,
+  "initialTotal": 7,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
