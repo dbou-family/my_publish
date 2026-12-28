@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:35:40.995Z",
+  "updatedAt": "2026-12-28T07:40:36.997Z",
   "recipes": [
     {
       "id": "r1798187895182",
@@ -9873,37 +9873,43 @@
       "id": "imp1795269116123_200",
       "name": "Sauce foie gras champignons",
       "category": "Sauce",
-      "time": 0,
+      "time": 30,
       "servings": 4,
-      "difficulty": "",
+      "difficulty": "Facile",
       "image": "",
-      "description": "",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "champignons",
-          "200 g"
+          "60g"
         ],
         [
           "foie gras",
-          "40 g"
+          "25 g"
         ],
         [
-          "creme",
-          "20 cl"
+          "crème",
+          "5 cl"
         ],
         [
           "échalote",
-          "1"
+          "1/2"
         ]
       ],
       "steps": [
-        "Faire blondir les échalotes dans du beurre dans une poêle Ajouter ensuite les champignon Réserver Dans une casserole faire chauffer la crème et ajouter le four gras Une fois fondu verser dans les champignons et maintenir à temperature Saler poivrer"
+        "Faire blondir les échalotes dans du beurre dans une poêle",
+        "Ajouter ensuite les champignons",
+        "Ajouter la crème et ajouter le four gras",
+        "Saler poivrer"
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:36.123Z",
-      "imageSearchState": "not-found",
-      "imageSearchRetryAt": 1798444760845
+      "imageSearchState": "pending"
     },
     {
       "id": "imp1795269116123_201",
