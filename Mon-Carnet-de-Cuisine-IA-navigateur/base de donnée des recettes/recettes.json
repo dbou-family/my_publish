@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T12:02:05.671Z",
+  "updatedAt": "2026-12-28T12:34:14.758Z",
   "recipes": [
+    {
+      "id": "r1798461252013",
+      "name": "Sushi",
+      "category": "Apéritif",
+      "time": 30,
+      "servings": 4,
+      "difficulty": "Facile",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sushi_platter.jpg/960px-Sushi_platter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "videoName": "",
+      "imageCredit": "chidorian from Japan",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "description": "Une délicieuse recette à partager.",
+      "ingredients": [],
+      "steps": [],
+      "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-12-28T12:34:12.013Z"
+    },
     {
       "id": "r1798187895182",
       "name": "Coquille saint jacques",
