@@ -137,9 +137,15 @@
       "name": "St félicien",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798658336345_zwsdi",
+      "name": "Oeufs de lump",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 23,
+  "initialTotal": 24,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
