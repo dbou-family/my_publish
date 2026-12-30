@@ -173,9 +173,15 @@
       "name": "Bières",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1798658527440_ewcs1",
+      "name": "4 ates feuilletées rectanglulaires",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 29,
+  "initialTotal": 30,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
