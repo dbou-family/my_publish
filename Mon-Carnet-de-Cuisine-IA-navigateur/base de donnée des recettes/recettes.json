@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:01:05.366Z",
+  "updatedAt": "2026-12-30T08:01:35.282Z",
   "recipes": [
     {
       "id": "r1798136903271",
@@ -9248,7 +9248,7 @@
       "time": 30,
       "servings": 6,
       "difficulty": "Facile",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Bol_de_riz_au_lait.jpg/960px-Bol_de_riz_au_lait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpRLY8TREadS5zbuMrVWDxEEpzFQ8WFnPw4TqFVKc_1g&s=10",
       "videoName": "",
       "description": "Une délicieuse recette à partager.",
       "ingredients": [
@@ -9283,8 +9283,8 @@
       "weekend": false,
       "training": false,
       "noel": false,
-      "createdAt": "2026-11-21T13:48:51.123Z",
-      "rating": 5
+      "rating": 5,
+      "createdAt": "2026-11-21T13:48:51.123Z"
     },
     {
       "id": "imp1795269116123_186",
