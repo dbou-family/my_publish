@@ -107,9 +107,15 @@
       "name": "Filet mignon",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1798658296214_tl3i3",
+      "name": "Gruyère",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 18,
+  "initialTotal": 19,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
