@@ -179,9 +179,15 @@
       "name": "Vin blanc sauvignon",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1798665740185_mnx42",
+      "name": "Collants",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
-  "initialTotal": 30,
+  "initialTotal": 31,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
