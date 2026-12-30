@@ -85,12 +85,6 @@
       "category": "boucherie-poisson"
     },
     {
-      "id": "item_1798658254142_d27ln",
-      "name": "4 pates feuilletées",
-      "qty": "",
-      "category": "boucherie-poisson"
-    },
-    {
       "id": "item_1798658262000_2be9a",
       "name": "Mozza",
       "qty": "",
@@ -175,7 +169,7 @@
       "category": "hygiene-entretien"
     }
   ],
-  "initialTotal": 29,
+  "initialTotal": 28,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
