@@ -167,6 +167,12 @@
       "name": "Bières",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1798658591763_xw9t0",
+      "name": "4 pâtes feuilletées rectangulaires",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
   "initialTotal": 29,
