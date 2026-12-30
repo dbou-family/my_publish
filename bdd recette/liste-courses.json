@@ -53,12 +53,6 @@
       "name": "Maquereau",
       "qty": "",
       "category": "epicerie-salee"
-    },
-    {
-      "id": "item_1798658165638_idwb7",
-      "name": "Pop s/alcool",
-      "qty": "",
-      "category": "boissons"
     }
   ],
   "initialTotal": 11,
