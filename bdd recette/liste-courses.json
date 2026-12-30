@@ -125,9 +125,15 @@
       "name": "Chèvre",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798658314305_tehdt",
+      "name": "Bleu",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 21,
+  "initialTotal": 22,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
