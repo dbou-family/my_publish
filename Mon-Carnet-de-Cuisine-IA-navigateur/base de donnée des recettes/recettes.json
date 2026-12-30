@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:05:05.258Z",
+  "updatedAt": "2026-12-30T08:05:41.618Z",
   "recipes": [
     {
       "id": "r1798136903271",
@@ -581,9 +581,10 @@
       "category": "Plat",
       "time": 35,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://assets.afcdn.com/recipe/20111107/46048_w1024h1024c1cx256cy192.jpg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlFzqPp6XxqvfiUi5BFUAzXHkT7CWDJEKGfllYPHEHCA&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "oignon",
@@ -624,6 +625,9 @@
         "Ajouter les marrons avec leur jus et la crème. Saler, poivrer et laisser réduire."
       ],
       "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "createdAt": "2026-11-21T13:51:45.123Z"
     },
     {
