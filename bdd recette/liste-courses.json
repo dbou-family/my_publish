@@ -119,9 +119,15 @@
       "name": "Fromage frais",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798658306812_fh5ga",
+      "name": "Chèvre",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 20,
+  "initialTotal": 21,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
