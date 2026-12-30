@@ -161,9 +161,15 @@
       "name": "Pdt",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1798658378204_qvhro",
+      "name": "Bûches glacées x 3",
+      "qty": "",
+      "category": "surgeles"
     }
   ],
-  "initialTotal": 27,
+  "initialTotal": 28,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
