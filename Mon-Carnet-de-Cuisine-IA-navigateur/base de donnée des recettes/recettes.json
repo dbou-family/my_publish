@@ -1,114 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T07:55:45.513Z",
+  "updatedAt": "2026-12-30T07:55:50.334Z",
   "recipes": [
-    {
-      "id": "r1798461252013",
-      "name": "Sushi",
-      "category": "Apéritif",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sushi_platter.jpg/960px-Sushi_platter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "videoName": "",
-      "imageCredit": "chidorian from Japan",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg",
-      "imageLicense": "CC BY-SA 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "imageProvider": "Wikimedia Commons",
-      "description": "Une délicieuse recette à partager.",
-      "ingredients": [],
-      "steps": [],
-      "favorite": true,
-      "weekend": false,
-      "training": true,
-      "noel": false,
-      "createdAt": "2026-12-28T12:34:12.013Z"
-    },
-    {
-      "id": "r1798187895182",
-      "name": "Coquille saint jacques",
-      "category": "Entrée",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5cBvyn7IFBu6hYXXSBf5kxqX7gEcXY6rzTD0YmRk-Wg&s=10",
-      "videoName": "",
-      "description": "Coquilles saint jacques gratinées",
-      "ingredients": [
-        [
-          "coquilles saint jacques",
-          "4"
-        ],
-        [
-          "saints jacques",
-          "12"
-        ],
-        [
-          "parmesans",
-          "à votre goût"
-        ],
-        [
-          "Panure",
-          "à votre goût"
-        ],
-        [
-          "crème liquide",
-          "10 cl"
-        ]
-      ],
-      "steps": [
-        "Marquer les noix de saint jacques dans une poele beurrée",
-        "Disposer 3 noix par coquilles",
-        "Déglacer le poêle avec la crème liquide",
-        "une pincée de sel",
-        "Mettre la crème dans les coquilles",
-        "saupoudrer de panure et de parmesan",
-        "Mettre au four en mode grill 70% et bien surveiller",
-        "Servir chaud"
-      ],
-      "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": true,
-      "rating": 5,
-      "createdAt": "2026-12-25T08:38:15.182Z"
-    },
-    {
-      "id": "r1798186772011",
-      "name": "Ballotine de Volaille au foie gras",
-      "category": "Plat",
-      "time": 60,
-      "servings": 4,
-      "difficulty": "Intermédiaire",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMuY30U8XIm9vPIKMZtKXzIwQFtsk-sWDu0q1NzqfE4Q&s=10",
-      "videoName": "",
-      "description": "Ballotine de foie gras. prévoir une sauce d'accompagnement et du riz ou champignons\n\nNotes : \nPochage de 10 min trop long, ça fait fondre le gras du foie gras : réduction prise en compte dans la recette actuelle",
-      "ingredients": [
-        [
-          "filets de volaille",
-          "2"
-        ],
-        [
-          "médaillons de foie gras",
-          "2"
-        ]
-      ],
-      "steps": [
-        "Mettre les filets de volaille en plaque pour faire de ballotines",
-        "Mettre au centre le foie gras",
-        "Rouler en ballotine par double serrage en papier sulfurisé",
-        "Faire cuire en pochage pendant 5 minutes",
-        "Enfin finir de marquer dans une poêlé avec du beurre 3 minutes"
-      ],
-      "favorite": false,
-      "weekend": false,
-      "training": true,
-      "noel": true,
-      "rating": 2.5,
-      "createdAt": "2026-12-25T08:19:32.011Z"
-    },
     {
       "id": "r1798136903271",
       "name": "Chips de peau de saumon",
@@ -116,7 +9,7 @@
       "time": 30,
       "servings": 4,
       "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQQz55WQpAui0TQ80B3RgWIBA8esXH9G2O78efbs-Z5Q&s=10",
+      "image": "data:image/jpeg;base64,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",
       "videoName": "",
       "description": "Des chips de peau de saumon",
       "ingredients": [
@@ -143,7 +36,6 @@
       "weekend": false,
       "training": false,
       "noel": false,
-      "rating": 4,
       "createdAt": "2026-12-24T18:28:23.271Z"
     },
     {
@@ -153,13 +45,13 @@
       "time": 60,
       "servings": 4,
       "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNRxh0WT24Uq24Mz59O3Q2TVUVFtgGk2_KA28tEQTrZg&s=10",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO1z1OH6KUhZF-_ohEhniEC-Xym-QcVSVhaxMNUi_fHg&s=10",
       "videoName": "feuilletté apero",
       "description": "Une délicieuse recette à partager. de 30 pieces",
       "ingredients": [
         [
-          "pâtes feuilletées",
-          "2"
+          "2 pâtes feuilletées",
+          "à votre goût"
         ],
         [
           "Fromage frais",
@@ -195,8 +87,6 @@
       ],
       "favorite": true,
       "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
       "createdAt": "2026-12-13T09:06:44.237Z"
     },
@@ -207,7 +97,7 @@
       "time": 20,
       "servings": 4,
       "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU3v8tTGrNPvHMIOnjxpagt1liVOKxYLTRuwr5YKXoVA&s",
+      "image": "https://static.750g.com/images/600-600/c42117db086bcf5bdc1444a57575bc7a/ail-marine-au-vinaigre.jpg",
       "videoName": "",
       "description": "Ail au vinaigre: une idée originale à présenter au moment de l'apéritif. Dégustez l'ail comme vous ne l'avez jamais goûté... Une petite ressemblance aux olives marinées, à essayer !",
       "ingredients": [
@@ -254,8 +144,6 @@
       ],
       "favorite": false,
       "weekend": false,
-      "training": false,
-      "noel": false,
       "createdAt": "2026-11-21T13:51:56.123Z"
     },
     {
@@ -293,8 +181,7 @@
       ],
       "favorite": false,
       "weekend": false,
-      "createdAt": "2026-11-21T13:51:55.123Z",
-      "training": false
+      "createdAt": "2026-11-21T13:51:55.123Z"
     },
     {
       "id": "imp1795269116123_2",
@@ -529,7 +416,7 @@
     {
       "id": "imp1795269116123_7",
       "name": "Barbecue",
-      "category": "Barbecue",
+      "category": "Plat",
       "time": 30,
       "servings": 4,
       "difficulty": "Facile",
@@ -552,9 +439,6 @@
       ],
       "favorite": false,
       "weekend": false,
-      "training": false,
-      "noel": false,
-      "rating": 3.5,
       "createdAt": "2026-11-21T13:51:49.123Z"
     },
     {
@@ -801,8 +685,7 @@
       "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:44.123Z",
-      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/blancs-de-poulet-sauce-miel-et-balsamique-244246",
-      "training": true
+      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/blancs-de-poulet-sauce-miel-et-balsamique-244246"
     },
     {
       "id": "imp1795269116123_13",
@@ -976,10 +859,9 @@
       "category": "Plat",
       "time": 170,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjbM8apfbB0SBwxmSVDWuvGhQMnu7_7kCSB8UAgKa6A&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://www.cuisineactuelle.fr/imgre/fit/https.3A.2F.2Fi.2Epmdstatic.2Enet.2Fcac.2F2021.2F11.2F09.2Ff0ac5cdb-489e-4f97-a4d1-4267c5b692b2.2Ejpeg/410x230/quality/80/crop-from/center/focus-point/3525%2C3279/bouillon-de-carcasses-de-poulets.jpeg",
+      "description": "",
       "ingredients": [
         [
           "Carcasses de poulets",
@@ -1033,11 +915,9 @@
         "Poursuivez la cuisson à frémissement pendant 2 heures en écument régulièrement."
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:51:40.123Z"
+      "createdAt": "2026-11-21T13:51:40.123Z",
+      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/bouillon-de-carcasses-de-poulets-213516"
     },
     {
       "id": "imp1795269116123_17",
@@ -1088,8 +968,7 @@
       "weekend": false,
       "training": false,
       "noel": false,
-      "createdAt": "2026-11-21T13:51:39.123Z",
-      "rating": 5
+      "createdAt": "2026-11-21T13:51:39.123Z"
     },
     {
       "id": "imp1795269116123_18",
@@ -1303,19 +1182,17 @@
       "favorite": true,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:51:36.123Z",
-      "sourceUrl": "https://cuisine.journaldesfemmes.fr/recette/314735-buche-de-noel-chocolat-et-creme-aux-marrons",
-      "noel": true
+      "sourceUrl": "https://cuisine.journaldesfemmes.fr/recette/314735-buche-de-noel-chocolat-et-creme-aux-marrons"
     },
     {
       "id": "imp1795269116123_21",
       "name": "Burger BBQ cheese bacon",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgxZjgchmBhpCygpQu3BFmcq6TAs2S5wiYZAy4UrC2pg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg/960px-Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Pain burger",
@@ -1356,22 +1233,27 @@
         "sauce fumée (2 mayo,1 ke tchup, liquide fumée)"
       ],
       "favorite": true,
-      "weekend": true,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:35.123Z"
+      "createdAt": "2026-11-21T13:51:35.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Cortney Martin from Houston, Texas, USA",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Smashburger_BBQ_bacon_cheddar_burger_with_deep-fried_onions.jpg",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Smashburger BBQ bacon cheddar burger with deep-fried onions",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_22",
       "name": "Burger steak house",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw3gVxKnxKPZ_9XObkxWgLVloz5-0WSJkmF_a2vViU2Q&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Eastbound_FL_44_%40_Wildwood_Burger_King.JPG/960px-Eastbound_FL_44_%40_Wildwood_Burger_King.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Pain burger",
@@ -1426,11 +1308,17 @@
         "Mayo"
       ],
       "favorite": true,
-      "weekend": true,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:34.123Z"
+      "createdAt": "2026-11-21T13:51:34.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "DanTD",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Eastbound_FL_44_@_Wildwood_Burger_King.JPG",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Eastbound_FL_44_@_Wildwood_Burger_King.JPG",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Eastbound FL 44 @ Wildwood Burger King",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_23",
@@ -1438,10 +1326,9 @@
       "category": "Apéritif",
       "time": 65,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1b2d8wP_xXv77rslXode51iPCFk5GuZUxbjWxKuaqig&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "farine",
@@ -1483,11 +1370,10 @@
         "Servir froid en apéritif"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:33.123Z"
+      "createdAt": "2026-11-21T13:51:33.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593079
     },
     {
       "id": "imp1795269116123_24",
@@ -1565,12 +1451,11 @@
       "id": "imp1795269116123_25",
       "name": "Caramel liquide",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8fuE4rIFzYlJ-6NAlAGnSK08gRFEioXeFlMzWIcfnLQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "sucre",
@@ -1592,21 +1477,19 @@
         "Faire réduire jusqu a obtenir la consistance voulu, on peut aussi allonger avec de la crème liquide"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:51:31.123Z"
+      "createdAt": "2026-11-21T13:51:31.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593688
     },
     {
       "id": "imp1795269116123_26",
-      "name": "Carotte rôtie",
+      "name": "carotte rotie",
       "category": "Plat",
       "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuBpXynokUR_7Jl2xiS_bhjOxtBUg8hgCEF-xLyjwNrg&s=10",
-      "videoName": "",
-      "description": "Préférer une cuisson à la poêle",
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "des carottes",
@@ -1614,15 +1497,56 @@
         ]
       ],
       "steps": [
-        "Éplucher les carottes mettre sur une plaque four et badigeonner de partout sur la carotte d'huile et de sel",
-        "Mettre au four à 200 pendant 20 minutes retourner les carottes et continuer 10 minutes Terminer à la poêle avec du beurre et un peu de bouillon pour mouiller"
+        "eplucher les carottes mettre sur une plaque four et badigeonner de partout sur la carotte  d'huile et de sel",
+        "Mettre au four a 200 pendant 20 minutes retourner les carottes et continuer 10 minutes Terminer à la poele avec du beurre et un peu de de bouillon pour moiller"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:51:30.123Z"
+      "createdAt": "2026-11-21T13:51:30.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593698
+    },
+    {
+      "id": "imp1795269116123_27",
+      "name": "Carottes rôties au miel et au thym",
+      "category": "Plat",
+      "time": 35,
+      "servings": 4,
+      "difficulty": "",
+      "image": "https://ellemijotequelquechose.com/wp-content/uploads/2019/02/Carottes-rôties-au-miel-et-au-four-recette.jpg",
+      "description": "Ces carottes rôties au miel et au thym sont pleines de saveurs. Des carottes tendres et juteuses à la fois. Une recette simple et élégante !",
+      "ingredients": [
+        [
+          "botte de carottes ((de préférence pas trop grosses))",
+          "1"
+        ],
+        [
+          "cuillères à soupe de miel",
+          "2"
+        ],
+        [
+          "cuillères à soupe d'huile d'olive",
+          "3"
+        ],
+        [
+          "Thym ((séché ou frais))",
+          "Non précisée"
+        ],
+        [
+          "sel, poivre",
+          "Non précisée"
+        ]
+      ],
+      "steps": [
+        "Préchauffer le four à 200°. Laver et sécher les carottes puis couper les fanes en n'en gardant que 2 centimètres sur chaque carotte.",
+        "Disposer les carottes en une seule rangée sur une plaque de cuisson recouverte de papier cuisson.",
+        "Dans une petite casserole, mélanger l'huile, le miel et le thym. Faire chauffer quelques minutes afin que le mélange devienne liquide.",
+        "Recouvrir les carottes du mélange en les massant bien afin que l'huile et le miel recouvrent chaque carotte de façon homogène. Arroser d'un filet d'huile d'olive si besoin. Saler et poivrer.",
+        "Cuire à 200° pendant 30 à 35 minutes jusqu'à ce que les carottes soient tendres. Piquer avec une fourchette pour vérifier la cuisson."
+      ],
+      "favorite": false,
+      "createdAt": "2026-11-21T13:51:29.123Z",
+      "sourceUrl": "https://ellemijotequelquechose.com/carottes-roties-au-miel-et-au-thym/"
     },
     {
       "id": "imp1795269116123_28",
@@ -1687,12 +1611,11 @@
       "id": "imp1795269116123_29",
       "name": "Chantilly au siphon",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrUtpa8KMLcYUo6c63VXoEBaau3SU_RhKEQYhG18yvcA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "creme liquide",
@@ -1713,10 +1636,9 @@
       ],
       "steps": [],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:51:27.123Z"
+      "createdAt": "2026-11-21T13:51:27.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593739
     },
     {
       "id": "imp1795269116123_30",
@@ -1912,19 +1834,17 @@
       ],
       "favorite": true,
       "weekend": false,
-      "createdAt": "2026-11-21T13:51:24.123Z",
-      "rating": 4
+      "createdAt": "2026-11-21T13:51:24.123Z"
     },
     {
       "id": "imp1795269116123_33",
       "name": "chipolatas  aux épices",
       "category": "Charcuterie",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKYy6jD-o26KsYabGxQrmzC8kIYIm2q2QM5CUXqPaH0Q&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "viande maigre",
@@ -1957,22 +1877,20 @@
       ],
       "steps": [],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:51:23.123Z"
+      "createdAt": "2026-11-21T13:51:23.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593781
     },
     {
       "id": "imp1795269116123_34",
       "name": "Chips de crevettes",
       "category": "Apéritif",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLk2WTP2_MV0pUlXB_DBSc5cVe_NawIIb2P1mjgWcujQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Shrimp_%26_Chips_%283457809211%29.jpg/960px-Shrimp_%26_Chips_%283457809211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Chips préparée",
@@ -1983,22 +1901,27 @@
         "Huile à 170 degre"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:51:22.123Z"
+      "createdAt": "2026-11-21T13:51:22.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Mack Male from Edmonton, AB, Canada",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Shrimp_%26_Chips_(3457809211).jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Shrimp_%26_Chips_(3457809211).jpg",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Shrimp & Chips (3457809211)",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_35",
       "name": "Chips maison",
       "category": "Apéritif",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYVDYkkr-_9v4NP3_gASdhQP_URCBdzj42msox_NxxSQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "pomme de terre",
@@ -2014,10 +1937,9 @@
         "Mettre au four a 180 pendant 9 minutes en surveillant bine"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:51:21.123Z"
+      "createdAt": "2026-11-21T13:51:21.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593805
     },
     {
       "id": "imp1795269116123_36",
@@ -2066,12 +1988,11 @@
       "id": "imp1795269116123_37",
       "name": "Chou vert aux pommes de terre",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 2,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5H6vp56xgWqUD5FUVDHlB8Bg6tKMLjVTr_76g7-uYIg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "petit chou frisé",
@@ -2116,22 +2037,20 @@
         "Saler, poivrer puis servir"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:19.123Z"
+      "createdAt": "2026-11-21T13:51:19.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593840
     },
     {
       "id": "imp1795269116123_38",
       "name": "Confit d'oignons maison",
       "category": "Sauce",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaMlJ1D7Hab6TB6dhphFwEOrnmtC_GB4MmLP6VNIACvg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://img-3.journaldesfemmes.fr/ENZS830WIml8UCDkPmXVx_O_9ao=/1500x/4f163ff19f704403aeb6eda100692784/ccmcms-jdf/39694833.jpg",
+      "description": "",
       "ingredients": [
         [
           "oignons",
@@ -2155,9 +2074,6 @@
         "Ajouter le vin, sel, poivre et sucre. Mélanger régulièrement jusqu'à la réduction complète du vin. (Ne pas mettre le vin avant la cuisson des oignons car le vin à pour effet d'empêcher la cuisson des légumes!)"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:18.123Z"
     },
@@ -2378,12 +2294,11 @@
       "id": "imp1795269116123_43",
       "name": "Cordon bleu",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAmqy5OFmiuLiiWqsoJTa4qIPwzijYTCpd2tcTJXEZHw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Schnitzel_Cordon_bleu.JPG/960px-Schnitzel_Cordon_bleu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Filet de poulet ou porc",
@@ -2408,11 +2323,17 @@
       ],
       "steps": [],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:13.123Z"
+      "createdAt": "2026-11-21T13:51:13.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Thomas Richter, User:THOMAS",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Schnitzel_Cordon_bleu.JPG",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Schnitzel_Cordon_bleu.JPG",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Schnitzel Cordon bleu",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_44",
@@ -2462,10 +2383,9 @@
       "category": "Plat",
       "time": 20,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCB0SzTlD5A80ZKVE2GjrEQeR8xAq-FwXYRDu4P5sX6Q&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://files.meilleurduchef.com/mdc/photo/recette/courgette-creme/courgette-creme-320.jpg",
+      "description": "",
       "ingredients": [
         [
           "citron",
@@ -2509,10 +2429,8 @@
         "Ajouter les courgettes, remuer pendant 1 minutes à feu doux et servir chaud."
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:51:11.123Z"
+      "createdAt": "2026-11-21T13:51:11.123Z",
+      "sourceUrl": "https://www.meilleurduchef.com/fr/recette/courgette-creme.html"
     },
     {
       "id": "imp1795269116123_46",
@@ -2570,12 +2488,11 @@
       "id": "imp1795269116123_47",
       "name": "Creme au beurre perso",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDxXQ0xTpQVChaahKljEe038mja9WqA9HZUtuOiV_nMg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "bouchon de vanille",
@@ -2604,10 +2521,9 @@
         "C est magique"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": true,
-      "noel": false,
-      "createdAt": "2026-11-21T13:51:09.123Z"
+      "createdAt": "2026-11-21T13:51:09.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593874
     },
     {
       "id": "imp1795269116123_48",
@@ -2819,12 +2735,11 @@
       "id": "imp1795269116123_53",
       "name": "Creme mascarpone",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7lrgt_X7rDVsNIRlIEAvmErleBKLM8VtveK2bYmo50Q&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Cr%C3%A8me_mascarpone_et_pommes_caram%C3%A9lis%C3%A9es_%28du_local_au_bocal%29.jpg/960px-Cr%C3%A8me_mascarpone_et_pommes_caram%C3%A9lis%C3%A9es_%28du_local_au_bocal%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "crème",
@@ -2844,21 +2759,26 @@
         "Mettre au frais pour durcir et mettre en poche à douille"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:51:03.123Z"
+      "createdAt": "2026-11-21T13:51:03.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Benoît Prieur",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_mascarpone_et_pommes_caram%C3%A9lis%C3%A9es_(du_local_au_bocal).jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_mascarpone_et_pommes_caram%C3%A9lis%C3%A9es_(du_local_au_bocal).jpg",
+      "imageLicense": "CC0",
+      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Crème mascarpone et pommes caramélisées (du local au bocal)",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_54",
       "name": "Creme patissiere",
       "category": "Dessert",
-      "time": 30,
+      "time": 0,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvUaxLrYQ8iDmZpPguqlCTGuR7J-Lbr7v1a5rL08hDzQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Cr%C3%A8me_p%C3%A2tissi%C3%A8re_%288718516095%29.jpg/960px-Cr%C3%A8me_p%C3%A2tissi%C3%A8re_%288718516095%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "lait",
@@ -2881,22 +2801,27 @@
         "Faire emulsionner les oeufs et le sucre Ensuite incorporer la farine Mettre la lait à bouillir Verser en 2 partie dans l appareil Remettre sur le feu pour épaissir"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:02.123Z"
+      "createdAt": "2026-11-21T13:51:02.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Divya Kudua from Chennai, India",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_p%C3%A2tissi%C3%A8re_(8718516095).jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_p%C3%A2tissi%C3%A8re_(8718516095).jpg",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Crème pâtissière (8718516095)",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_55",
       "name": "Creme patissiere au chocolat",
       "category": "Dessert",
-      "time": 30,
+      "time": 0,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfn8-Gmd1FuiEzLbuz4EBRttvOitZMsGSNk9rkP8__EA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Course_-9_%28Part_1%29_Malted_Banana_Banana_%22Parfait%2C%22_Macallan_12%2C_Malt_%22Genoise%22_and_%22Cr%C3%A8me_P%C3%A2tissi%C3%A8re_au_Chocolat%22_%289168968704%29.jpg/960px-Course_-9_%28Part_1%29_Malted_Banana_Banana_%22Parfait%2C%22_Macallan_12%2C_Malt_%22Genoise%22_and_%22Cr%C3%A8me_P%C3%A2tissi%C3%A8re_au_Chocolat%22_%289168968704%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "lait",
@@ -2923,11 +2848,17 @@
         "Faire fondre ne chocolat dans le lait Faire emulsionner les oeufs et le sucre Ensuite incorporer la farine Puis mettre le chocolat et lait dans l appareil Melanger et remettre sur le feu pour épaissir"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:01.123Z"
+      "createdAt": "2026-11-21T13:51:01.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "City Foodsters",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Course_-9_(Part_1)_Malted_Banana_Banana_%22Parfait,%22_Macallan_12,_Malt_%22Genoise%22_and_%22Cr%C3%A8me_P%C3%A2tissi%C3%A8re_au_Chocolat%22_(9168968704).jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Course_-9_(Part_1)_Malted_Banana_Banana_%22Parfait,%22_Macallan_12,_Malt_%22Genoise%22_and_%22Cr%C3%A8me_P%C3%A2tissi%C3%A8re_au_Chocolat%22_(9168968704).jpg",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Course -9 (Part 1) Malted Banana Banana \"Parfait,\" Macallan 12, Malt \"Genoise\" and \"Crème Pâtissière au Chocolat\" (9168968704)",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_56",
@@ -3109,14 +3040,13 @@
     },
     {
       "id": "imp1795269116123_60",
-      "name": "Croissant pâte feuilleté",
+      "name": "Croissant pate feiillete",
       "category": "Boulangerie",
       "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX3wHeBupaQ6WXvDoHlq8v0q-tejamji5r_hEFSyquJQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "pâte feuilletée",
@@ -3131,14 +3061,13 @@
         "Décongeler la pâte feuilletée au four à 40 degrés pendant une heure",
         "préchauffer le four à 180°",
         "Suivre le découpage et monter les croissants",
-        "enfourner les croissants à 180° durant 15 minutes"
+        "enfourner les croissants à 180° pendant 15 minutes"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:50:56.123Z"
+      "createdAt": "2026-11-21T13:50:56.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593881
     },
     {
       "id": "imp1795269116123_61",
@@ -3246,12 +3175,11 @@
       "id": "imp1795269116123_63",
       "name": "Éclair au chocolat",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWf8ibLMBmzHFKRXraFWl99kRKloMGcl2H0SfZBIOkZA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%C3%89clair_au_chocolat%2C_chantilly_et_sucre_glace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "description": "",
       "ingredients": [
         [
           "Voir recette creme pâtissière et pate a choux",
@@ -3260,10 +3188,16 @@
       ],
       "steps": [],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:50:53.123Z"
+      "createdAt": "2026-11-21T13:50:53.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Nikchick",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:%C3%89clair_au_chocolat,_chantilly_et_sucre_glace.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89clair_au_chocolat,_chantilly_et_sucre_glace.jpg",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Éclair au chocolat, chantilly et sucre glace",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_64",
@@ -3401,12 +3335,11 @@
       "id": "imp1795269116123_67",
       "name": "Faisselle maison",
       "category": "Dessert",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmbZIrf_K8iwJRQ5L0zoMtvQz_uQ41h6a2qF3B3mPRtQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "lait",
@@ -3424,22 +3357,20 @@
         "Continuer 1 heure pour finir le caillage"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:50:49.123Z"
+      "createdAt": "2026-11-21T13:50:49.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593948
     },
     {
       "id": "imp1795269116123_68",
       "name": "Farce à garnir",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhKOVRr1PcpW0JRGkSGVqDjpWt3xRo8Ni475os-Sayjg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "viande",
@@ -3474,22 +3405,19 @@
         "Faire tremper le pain dans le lait Mixer persil ail oignons Hacher la viande et la mélanger avec le pain de mie, l appareil et les oeufs Ajouter huile d olive Poivre sel Gouter"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "createdAt": "2026-11-21T13:50:48.123Z",
-      "rating": 4
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593966
     },
     {
       "id": "imp1795269116123_69",
       "name": "Fenouil braisé",
       "category": "Plat",
       "time": 50,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBSS_zTjdshxQ0r5PCA8uemB9emfJcvU-747vsMDeIcA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "bulbe de fenouil par personne",
@@ -3520,10 +3448,9 @@
         "Saupoudrer de sucre et flamber au pastis"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:50:47.123Z"
+      "createdAt": "2026-11-21T13:50:47.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653593977
     },
     {
       "id": "imp1795269116123_70",
@@ -3531,10 +3458,9 @@
       "category": "Plat",
       "time": 35,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWiEjg1LSD65XsazRey5H4DC1MtNxvUEDvNDx5SBnsfA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "sachet de brunoise de légumes",
@@ -3556,11 +3482,10 @@
         "Cuire au four 20min à 180°c"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:46.123Z"
+      "createdAt": "2026-11-21T13:50:46.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594043
     },
     {
       "id": "imp1795269116123_71",
@@ -3568,10 +3493,9 @@
       "category": "Plat",
       "time": 40,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzkpjX33jJAnDqi-69od4_vM_ltXG_-wAV40wczicFBg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://res.cloudinary.com/hv9ssmzrz/image/fetch/c_fill,f_auto,h_360,q_auto,w_740/https://s3-eu-west-1.amazonaws.com/images-ca-1-0-1-eu/recipe_photos/original/94225/fondue-de-poirreaux-004.jpg",
+      "description": "",
       "ingredients": [
         [
           "filets de poissons",
@@ -3601,11 +3525,9 @@
         "Ajouter les poissons décongelés et faire mijoter 5 min"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:50:45.123Z"
+      "createdAt": "2026-11-21T13:50:45.123Z",
+      "sourceUrl": "https://chefsimon.com/gourmets/amour-de-cuisine--2/recettes/dos-de-cabillaud-et-sa-fondue-de-poireaux"
     },
     {
       "id": "imp1795269116123_72",
@@ -3613,10 +3535,9 @@
       "category": "Plat",
       "time": 16,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhN3fOaSyTXbw9Kp_79YQ-DU8SUKqt3wjZfvb9o-Dcsg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "filets de poisson",
@@ -3650,11 +3571,10 @@
         "Servir avec la sauce à côté. Idéal avec du riz"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:44.123Z"
+      "createdAt": "2026-11-21T13:50:44.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594035
     },
     {
       "id": "imp1795269116123_73",
@@ -3662,10 +3582,9 @@
       "category": "Plat",
       "time": 25,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdw73QK2CsYqjvibjFGFMjJRfS4iPtXJfbQgJauwuDQw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://assets.afcdn.com/recipe/20141010/57420_w1024h1024c1cx2000cy1500.jpg",
+      "description": "",
       "ingredients": [
         [
           "cuillères à soupe de moutarde",
@@ -3708,9 +3627,6 @@
         "Mettre au four à 180 °c pendant 20 min à mi-hauteur"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:43.123Z"
     },
@@ -3718,12 +3634,11 @@
       "id": "imp1795269116123_74",
       "name": "Flamby",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVgPzzcboagWVKhZu9amQL8P1EbwcnL2d4JkXq0jUFNA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Flamby.jpg/960px-Flamby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "lait",
@@ -3771,25 +3686,34 @@
         "Mettre au frigo 1 heures"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:50:42.123Z"
+      "createdAt": "2026-11-21T13:50:42.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "HAF 932",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Flamby.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Flamby.jpg",
+      "imageLicense": "Public domain",
+      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Flamby.jpg",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Flamby",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_75",
-      "name": "Flammekueche",
+      "name": "Flamenkuche",
       "category": "Plat",
       "time": 110,
       "servings": 1,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKH6DYqUXcJ1StMWHe4w392tms1FOXES3kMmjjzyjIng&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://www.gustave.com/images/recettes/grandes/tarte-flambee-flammenkueche-_239.jpg",
+      "description": "",
       "ingredients": [
         [
           "Faire une pâte à pizza (voir recette)",
-          "Non précisés lardons: 200 g"
+          "Non précisée"
+        ],
+        [
+          "lardons",
+          "200 g"
         ],
         [
           "oignons",
@@ -3801,15 +3725,13 @@
         ]
       ],
       "steps": [
-        "Préparer la pâte à pizza (cf. recette de pâte à pizza) Étaler une couche de crème fraîche et recouvrir du mélange oignons/lardons",
-        "Cuire 15 min à 250°c à mi-hauteur"
+        "Préparer la pâte à pizza (cf recette de pâte à pizza) Étaler une couche de crème fraîche et recouvrir du mélange oignons/lardons",
+        "Cuire 15min à 250°c à mi hauteur"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:41.123Z"
+      "createdAt": "2026-11-21T13:50:41.123Z",
+      "sourceUrl": "https://www.gustave.com/recettes/239/"
     },
     {
       "id": "imp1795269116123_76",
@@ -3881,14 +3803,13 @@
     },
     {
       "id": "imp1795269116123_77",
-      "name": "Flan patissier",
+      "name": "Flan patissier ok",
       "category": "Dessert",
       "time": 60,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc9q4jz62gcMohEu3Lu80ZidtIbUlb6BYPsWKtCgp4PQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "pate brisée",
@@ -3926,21 +3847,19 @@
         "Lisser la surface et cuire 30 à 40 min"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:50:39.123Z"
+      "createdAt": "2026-11-21T13:50:39.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594038
     },
     {
       "id": "imp1795269116123_78",
       "name": "Foie gras poele",
       "category": "Entrée",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVNU7ciqPPkrbWRtp0A65vPisG4XJZ7hyDRc6NmN_EsQ&s",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Foie_gras_de_canard_po%C3%AAl%C3%A9_aux_poires_et_aux_raisins_poudre_de_pain_d%27%C3%A9pices_et_r%C3%A9duction_de_Juran%C3%A7on_%C3%A0_l%27Auberge_de_la_Brie_de_Couilly-Pont-aux-Dames.jpg/960px-Foie_gras_de_canard_po%C3%AAl%C3%A9_aux_poires_et_aux_raisins_poudre_de_pain_d%27%C3%A9pices_et_r%C3%A9duction_de_Juran%C3%A7on_%C3%A0_l%27Auberge_de_la_Brie_de_Couilly-Pont-aux-Dames.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Foie gras cru",
@@ -3955,21 +3874,26 @@
         "Assaisonner en fin de cuisson"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:50:38.123Z"
+      "createdAt": "2026-11-21T13:50:38.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Guillaume Capron",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Foie_gras_de_canard_po%C3%AAl%C3%A9_aux_poires_et_aux_raisins_poudre_de_pain_d%27%C3%A9pices_et_r%C3%A9duction_de_Juran%C3%A7on_%C3%A0_l%27Auberge_de_la_Brie_de_Couilly-Pont-aux-Dames.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Foie_gras_de_canard_po%C3%AAl%C3%A9_aux_poires_et_aux_raisins_poudre_de_pain_d%27%C3%A9pices_et_r%C3%A9duction_de_Juran%C3%A7on_%C3%A0_l%27Auberge_de_la_Brie_de_Couilly-Pont-aux-Dames.jpg",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Foie gras de canard poêlé aux poires et aux raisins poudre de pain d'épices et réduction de Jurançon à l'Auberge de la Brie de Couilly-Pont-aux-Dames",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_79",
       "name": "Fricassée de volaille à la tomate olive",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1LevzU90wVOA8PJi-XEJDFnNbylMoLN7p8Dhdh5QCrQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://odelices.ouest-france.fr/images/recettes/poulet_saute_au_chorizo.jpg",
+      "description": "",
       "ingredients": [
         [
           "escalopes de volaille",
@@ -4013,9 +3937,6 @@
         "Ajouter la volaille, les olives et laisser mijoter 10 min en remuant de temps en temps."
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
       "createdAt": "2026-11-21T13:50:37.123Z"
     },
@@ -4023,12 +3944,11 @@
       "id": "imp1795269116123_80",
       "name": "Fricassée de volaille au blé et curry",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTplGhYWRTJGflMiafznid_kymxA7PfqBpftR7UVNG88w&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://www.lesfoodies.com/_recipeimage/107732/ble-ebly-au-poulet-et-poivron-rouge.jpg",
+      "description": "",
       "ingredients": [
         [
           "escalopes de volaille",
@@ -4073,9 +3993,6 @@
         "Lorsque le blé est cuit, l'ajouter au mélange poivron/ volaille. Ajouter la crème, sel, poivre tout en mélangeant. Saupoudrer de curry jusqu'à obtention d'une couleur orangée."
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:50:36.123Z"
     },
@@ -4083,12 +4000,11 @@
       "id": "imp1795269116123_81",
       "name": "Frite",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgBZyoy4l9hg0wvtmzzZvW2zlSzxSLEDaws6A0HS0mVA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Carpe_frite_du_Sundgau-Ferrette_%283%29.jpg/960px-Carpe_frite_du_Sundgau-Ferrette_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [],
       "steps": [
         "Couper les patates et les rincer",
@@ -4097,22 +4013,27 @@
         "190 5 minutes _1 huile vielle"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:50:35.123Z"
+      "createdAt": "2026-11-21T13:50:35.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Ji-Elle",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Carpe_frite_du_Sundgau-Ferrette_(3).jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Carpe_frite_du_Sundgau-Ferrette_(3).jpg",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Carpe frite du Sundgau-Ferrette (3)",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_82",
       "name": "Fromage ail et fines herbes",
       "category": "Fromage",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrn9azskTdU4Ioy-ThUF5DKoSLBISWSj7Jp5W5aK-OVQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "litre de lait",
@@ -4161,21 +4082,19 @@
         "Ajouter les epices"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:50:34.123Z"
+      "createdAt": "2026-11-21T13:50:34.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594107
     },
     {
       "id": "imp1795269116123_83",
       "name": "Fromage maison",
       "category": "Fromage",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZqd-8ow7KW793TL4ecfuL5XRA_m_rdeK2zu0lkUtEgA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Espelette_maison_du_fromage.jpg/960px-Espelette_maison_du_fromage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Fromage frais",
@@ -4243,21 +4162,26 @@
         "Fromage frais Monter le lait à 85 degre et 37 pour le fromage fermenté Hors feu ajouter le vinaigre cuillère après cuillère en tournant Laisser reposer 1 heure Passer à la passoir Laisser reposer 1 heure Presser la pomme pour faire sortir le dernier jus Ajouter la crème liquide , revoir la dose en versant pas à pas"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:50:33.123Z"
+      "createdAt": "2026-11-21T13:50:33.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Pierre Bona",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Espelette_maison_du_fromage.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Espelette_maison_du_fromage.jpg",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Espelette maison du fromage",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_84",
       "name": "Fromage yaourt",
       "category": "Prepastock",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFG1Nz06qYLzfk_-uL-QZtF9-h9-M7SqXtBIqfIcYLoQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "yaourt",
@@ -4274,10 +4198,9 @@
       ],
       "steps": [],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:50:32.123Z"
+      "createdAt": "2026-11-21T13:50:32.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594096
     },
     {
       "id": "imp1795269116123_85",
@@ -4419,12 +4342,11 @@
       "id": "imp1795269116123_88",
       "name": "Ganache noisette",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR98ZqVP2SbXYlwVYH3aYPyn-M7p-KdRMbl300jxcO_2g&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Le_Grand_Casse-noisette_du_25_Juillet_ou_la_Ganache_impuissante._Paris_Mus%C3%A9es_20230520194626.jpg/960px-Le_Grand_Casse-noisette_du_25_Juillet_ou_la_Ganache_impuissante._Paris_Mus%C3%A9es_20230520194626.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "chocolat blanc",
@@ -4454,11 +4376,17 @@
         "Mettre au frais pour monter la ganache ensuite"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:50:28.123Z"
+      "createdAt": "2026-11-21T13:50:28.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Anonyme, dessinateur-lithographe",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Le_Grand_Casse-noisette_du_25_Juillet_ou_la_Ganache_impuissante._Paris_Mus%C3%A9es_20230520194626.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Grand_Casse-noisette_du_25_Juillet_ou_la_Ganache_impuissante._Paris_Mus%C3%A9es_20230520194626.jpg",
+      "imageLicense": "CC0",
+      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Le Grand Casse-noisette du 25 Juillet ou la Ganache impuissante. Paris Musées 20230520194626",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_89",
@@ -4504,12 +4432,11 @@
       "id": "imp1795269116123_90",
       "name": "Gateau agrume",
       "category": "Dessert",
-      "time": 30,
+      "time": 0,
       "servings": 8,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzieK4twVc2nlxHWFAbboyce4TVRWCw3RvsnHdSCUS1g&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "oeufs",
@@ -4580,22 +4507,20 @@
         "Mettre dans un plat et faire une.couronne de sucre glace"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4.5,
-      "createdAt": "2026-11-21T13:50:26.123Z"
+      "createdAt": "2026-11-21T13:50:26.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594090
     },
     {
       "id": "imp1795269116123_91",
       "name": "Gateau chocolat anniv alison",
       "category": "Dessert",
-      "time": 30,
+      "time": 0,
       "servings": 8,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXyqwSMt7B8dT2A2IixGjAwqE83QQ4yN4Oh5xFtK-QIQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "chocolat",
@@ -4636,11 +4561,10 @@
         "Four 180 40 minutes"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:25.123Z"
+      "createdAt": "2026-11-21T13:50:25.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594143
     },
     {
       "id": "imp1795269116123_92",
@@ -4709,11 +4633,10 @@
       "name": "Gâteau de foie",
       "category": "Plat",
       "time": 45,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1yed2tYQMmpH_WCe9P8HZawByjCLIA70eX9eJEucuRA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2019-01-19_G%C3%A2teau_de_foie_002.jpg/960px-2019-01-19_G%C3%A2teau_de_foie_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "foie",
@@ -4761,11 +4684,17 @@
         "Servir avec une sauce tomate assez relevée, des olives et des quenelles"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 3.5,
-      "createdAt": "2026-11-21T13:50:23.123Z"
+      "createdAt": "2026-11-21T13:50:23.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "FarceRéjeane",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:2019-01-19_G%C3%A2teau_de_foie_002.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:2019-01-19_G%C3%A2teau_de_foie_002.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "2019-01-19 Gâteau de foie 002",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_94",
@@ -4832,10 +4761,9 @@
       "category": "Dessert",
       "time": 105,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK0fhmD_0DOGNuijd55N5RhaYIV9NGdEqernN9-i0Xcw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://www.cuisineactuelle.fr/imgre/fit/~1~cac~2018~09~25~92ecae43-b689-4493-a24a-5f662fc5e3fe.jpeg/410x230/quality/80/crop-from/center/glace-au-chocolat-en-sorbetiere.jpeg",
+      "description": "",
       "ingredients": [
         [
           "Chocolat noir à pâtisser",
@@ -4865,11 +4793,9 @@
         "Transvasez la crème dans une sorbetière et faites prendre la glace pendant environ 30 min."
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:21.123Z"
+      "createdAt": "2026-11-21T13:50:21.123Z",
+      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/glace-au-chocolat-en-sorbetiere-309333"
     },
     {
       "id": "imp1795269116123_96",
@@ -4912,10 +4838,9 @@
       "category": "Plat",
       "time": 60,
       "servings": 3,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK0x8pg_k5reG91dF4C3z_HSy0eKLGMknLWwfJ07VqyQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://cac.img.pmdstatic.net/fit/http.3A.2F.2Fprd2-bone-image.2Es3-website-eu-west-1.2Eamazonaws.2Ecom.2Fcac.2F2018.2F09.2F25.2F05f03e8d-e242-4ed7-9b73-853e386b3594.2Ejpeg/410x230/quality/80/crop-from/center/gratin-d-oignons.jpeg",
+      "description": "",
       "ingredients": [
         [
           "d oignons",
@@ -4948,11 +4873,9 @@
         "Versez la préparation sur les oignons et répartissez le fromage râpé. Enfournez pour 20 min et dégustez bien chaud."
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:19.123Z"
+      "createdAt": "2026-11-21T13:50:19.123Z",
+      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/gratin-d-oignons-255407"
     },
     {
       "id": "imp1795269116123_98",
@@ -5103,12 +5026,11 @@
       "id": "imp1795269116123_101",
       "name": "Gyoza",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 50,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkKFuLfZbE1Sh47ZscJzPAS9vBVXeKrESL_MC1QHMc1A&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Vegan_curry_gyoza_at_SOJO.jpg/960px-Vegan_curry_gyoza_at_SOJO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "farine",
@@ -5159,11 +5081,17 @@
         "A tester avant degustation passer en friteuse 1  minute"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:50:15.123Z"
+      "createdAt": "2026-11-21T13:50:15.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "NMaia",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vegan_curry_gyoza_at_SOJO.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Vegan_curry_gyoza_at_SOJO.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Vegan curry gyoza at SOJO",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_102",
@@ -5171,9 +5099,8 @@
       "category": "Apéritif",
       "time": 10,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYZu82AssH4VtSc7yj0t9IQTHAv8TM1KPvMxyWMw5QYg&s=10",
-      "videoName": "",
+      "difficulty": "",
+      "image": "https://img-3.journaldesfemmes.fr/2l6ANCElcbBnO4MVDgZqaIjCENI=/750x500/cf519ec38e434a5d85f0edd449f6d9b7/ccmcms-jdf/39910671.jpg",
       "description": "Une recette rapide à faire pour un apéro improvisé. Ce houmous onctueux est un plat traditionnel réalisable avec des pois chiche en boîte : c'est très facile et super bon !",
       "ingredients": [
         [
@@ -5207,9 +5134,6 @@
         "Rectifiez avec de l'huile si la mousse est trop compacte. Salez, poivrez et ajouter un peu de cumin."
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:14.123Z"
     },
@@ -5219,10 +5143,9 @@
       "category": "Sauce",
       "time": 3,
       "servings": 25,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxJDExhOdFO5WTivkH2_K6FFJk33ISxwKy_bxvhJD4gw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://assets.afcdn.com/recipe/20151118/64793_w1024h768c1cx844cy1500.jpg",
+      "description": "",
       "ingredients": [
         [
           "huile d'olive",
@@ -5248,21 +5171,18 @@
         "J'y ajoute à mon gout personnel un peu d'ail et clous de girofle, mais attention très peu pour pas dénaturer le gout du basilic."
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:50:13.123Z"
+      "createdAt": "2026-11-21T13:50:13.123Z",
+      "sourceUrl": "https://www.marmiton.org/recettes/recette_huile-d-olive-au-basilic_342636.aspx"
     },
     {
       "id": "imp1795269116123_104",
       "name": "Iles flottantes",
       "category": "Dessert",
-      "time": 30,
+      "time": 0,
       "servings": 3,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6QvrKZA6UREWbAay2rqwSB6H3n9__FkToc2gTAEt10g&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Iles_Flottantes_Titicaca_%28pixinn.net%29.jpg/960px-Iles_Flottantes_Titicaca_%28pixinn.net%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "oeufs",
@@ -5307,10 +5227,16 @@
         "Faire chauffer au micro onde 1.3 min à 160 watts"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:50:12.123Z"
+      "createdAt": "2026-11-21T13:50:12.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Christophe Meneboeuf",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Iles_Flottantes_Titicaca_(pixinn.net).jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Iles_Flottantes_Titicaca_(pixinn.net).jpg",
+      "imageLicense": "CC BY-SA 2.5",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Iles Flottantes Titicaca (pixinn.net)",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_105",
@@ -5440,12 +5366,11 @@
       "id": "imp1795269116123_107",
       "name": "Jus de tomate",
       "category": "Entrée",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUWxU3pB_YSmif98FlfZGZJfri-ZYAAYn7UxwbqW-Pww&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Atassi_accompagn%C3%A9_du_jus_de_tomate_et_du_poisson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "description": "",
       "ingredients": [
         [
           "tomates env 140g",
@@ -5471,10 +5396,16 @@
         "Sel"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:50:09.123Z"
+      "createdAt": "2026-11-21T13:50:09.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Leocyriaque",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Atassi_accompagn%C3%A9_du_jus_de_tomate_et_du_poisson.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Atassi_accompagn%C3%A9_du_jus_de_tomate_et_du_poisson.jpg",
+      "imageLicense": "CC0",
+      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Atassi accompagné du jus de tomate et du poisson",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_108",
@@ -5558,10 +5489,9 @@
       "category": "Plat",
       "time": 75,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwnxz4gP3tnJa9RoVch0kA6XNzGOEN_Wl5wqAkUTOEkQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://cac.img.pmdstatic.net/fit/http.3A.2F.2Fprd2-bone-image.2Es3-website-eu-west-1.2Eamazonaws.2Ecom.2Fcac.2F2018.2F09.2F25.2F86069858-6e58-41ba-92ed-f9366aaea8a2.2Ejpeg/410x230/quality/80/crop-from/center/la-tarte-aux-poireaux-delicieuse.jpeg",
+      "description": "",
       "ingredients": [
         [
           "Rouleau de pâte brisée ou feuilletée",
@@ -5600,9 +5530,6 @@
         "Enfournez 35 minutes. Servez chaud, avec une salade verte."
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4.5,
       "createdAt": "2026-11-21T13:50:07.123Z"
     },
@@ -5612,10 +5539,9 @@
       "category": "Plat",
       "time": 1,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT3uX56R7DDb_DbMDAY4bx9zAjDdUqLr0RSTdjNjn1cA&s",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://i0.wp.com/temps-de-cuisson.fr/wp-content/uploads/2024/07/cuisson-langue-de-porc.webp?fit=800%2C533&#038;ssl=1",
+      "description": "",
       "ingredients": [
         [
           "langue de porc",
@@ -5627,9 +5553,6 @@
         "Faire une sauce moutarde cornichon maison pour accompagner la langue"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
       "createdAt": "2026-11-21T13:50:06.123Z"
     },
@@ -5753,12 +5676,11 @@
       "id": "imp1795269116123_114",
       "name": "Lasagnes",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8pgaXAXmZxDJJRUfe7Pzwe1fzo8ATIefNgm0pMx8eVw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Pr%C3%A9paration_des_lasagnes_%28mars_2020%29_-_%28018%29_%C3%A0_table.jpg/960px-Pr%C3%A9paration_des_lasagnes_%28mars_2020%29_-_%28018%29_%C3%A0_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "litre de lait",
@@ -5819,11 +5741,17 @@
         "Chauffer four à 200 Dans un plat mettre en couche Béchamel.gruyere/lasagne/sauce tomate.bechamel.gruyere/ continuer ainsi. Dernière couche lasagne béchamel gruyere"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:50:02.123Z"
+      "createdAt": "2026-11-21T13:50:02.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Benoît Prieur",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9paration_des_lasagnes_(mars_2020)_-_(018)_%C3%A0_table.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9paration_des_lasagnes_(mars_2020)_-_(018)_%C3%A0_table.jpg",
+      "imageLicense": "CC0",
+      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Préparation des lasagnes (mars 2020) - (018) à table",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_115",
@@ -5831,10 +5759,9 @@
       "category": "Dessert",
       "time": 135,
       "servings": 5,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgzk_DQVWf8pXqAUO8kcIrNzSlrhsW-zf84npjG-NuCQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://cdn.lacuisinedannie.com/images/541.jpg",
+      "description": "",
       "ingredients": [
         [
           "lait",
@@ -5867,9 +5794,6 @@
         "Laisser reposer au frais 2h avant de servir."
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:50:01.123Z"
     },
@@ -5951,12 +5875,11 @@
       "id": "imp1795269116123_117",
       "name": "Madeleine",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmkTZriRXtwHpzwfFopDpzyf_xt86zgQq8g0-KVi61rw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%C3%89glise_de_la_Madeleine_2907x2028.jpg/960px-%C3%89glise_de_la_Madeleine_2907x2028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "beurre",
@@ -5992,22 +5915,27 @@
         "Mettre les empreintes.au congélateur Remplir les empreintes à moitié Cuire au four à 200 pendant 11 minutes"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 3.5,
-      "createdAt": "2026-11-21T13:49:59.123Z"
+      "createdAt": "2026-11-21T13:49:59.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "wagner51",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:%C3%89glise_de_la_Madeleine_2907x2028.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89glise_de_la_Madeleine_2907x2028.jpg",
+      "imageLicense": "CC BY-SA 2.0 fr",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Église de la Madeleine 2907x2028",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_118",
       "name": "Marmelade orange",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3vcslVlR57-YIuWPiUjhGINQyQfWUmWaHtaSYoDiBmQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Tulpe_%27Orange_Marmelade%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg/960px-Tulpe_%27Orange_Marmelade%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Quantite base sur un bocal,",
@@ -6032,10 +5960,16 @@
         "Ajouter 1,5  feuille de gelatine pour 250g d eau test avec 0.5 ca C agar agar c est trop"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:49:58.123Z"
+      "createdAt": "2026-11-21T13:49:58.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Kritzolina",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Orange_Marmelade%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Orange_Marmelade%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Tulpe 'Orange Marmelade' im botanischen Garten in München 01",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_119",
@@ -6043,10 +5977,9 @@
       "category": "Dessert",
       "time": 15,
       "servings": 8,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvdInQlK_i5yZPFrdHQsTUvbs2U2iCmpMXYdxhnckNOg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://assets.afcdn.com/recipe/20171019/73465_w1024h576c1cx1296cy864.jpg",
+      "description": "",
       "ingredients": [
         [
           "crème liquide",
@@ -6068,11 +6001,9 @@
         "Mettre au réfrigérateur pendant 4 heures minimum avant de servir."
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:57.123Z"
+      "createdAt": "2026-11-21T13:49:57.123Z",
+      "sourceUrl": "https://www.marmiton.org/recettes/recette_mousse-aux-marrons_344497.aspx"
     },
     {
       "id": "imp1795269116123_120",
@@ -6080,10 +6011,9 @@
       "category": "Sauce",
       "time": 15,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnGBWg3i0Oek49uNYxWJN8wPa70OevDKTHl3gtWG4H-A&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://assets.afcdn.com/recipe/20170308/63934_w1024h576c1cx1589cy1077.jpg",
+      "description": "",
       "ingredients": [
         [
           "jaunes d'oeuf",
@@ -6115,11 +6045,9 @@
         "Ajoutez enfin le jus du citron et osn zeste finement haché. Ne pas oubliier le sel en tant que exausteur de gout"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:56.123Z"
+      "createdAt": "2026-11-21T13:49:56.123Z",
+      "sourceUrl": "https://www.marmiton.org/recettes/recette_mayonnaise-au-citron_28550.aspx"
     },
     {
       "id": "imp1795269116123_121",
@@ -6127,10 +6055,9 @@
       "category": "Dessert",
       "time": 60,
       "servings": 24,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWfk3FeOqKM9sSG81cgL8o3KTN5QaYGJTG-lO8vYBrLA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "blancs d oeuf",
@@ -6171,11 +6098,10 @@
         "Enfourner pour 1h30 pour une cuisson  parfaite"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:55.123Z"
+      "createdAt": "2026-11-21T13:49:55.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594148
     },
     {
       "id": "imp1795269116123_122",
@@ -6291,12 +6217,11 @@
       "id": "imp1795269116123_125",
       "name": "Moules roquefort",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 2,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrsLD8YJ0ddcdsQSbq-QAi7HrSH5LH4nG4b-yg_-3qxQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Vieux_moules_%28faisselles%29_terre_cuite_fabriqu%C3%A9s_%C3%A0_Saint_Jean_du_bruel.Aveyron.France_pour_fromages_brebis-P%C3%A9rail_de_ferme_et_Roquefort.JPG/960px-Vieux_moules_%28faisselles%29_terre_cuite_fabriqu%C3%A9s_%C3%A0_Saint_Jean_du_bruel.Aveyron.France_pour_fromages_brebis-P%C3%A9rail_de_ferme_et_Roquefort.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "moules",
@@ -6339,11 +6264,17 @@
         "Des ouverture des moules servir"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:51.123Z"
+      "createdAt": "2026-11-21T13:49:51.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "LAGRIC",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vieux_moules_(faisselles)_terre_cuite_fabriqu%C3%A9s_%C3%A0_Saint_Jean_du_bruel.Aveyron.France_pour_fromages_brebis-P%C3%A9rail_de_ferme_et_Roquefort.JPG",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Vieux_moules_(faisselles)_terre_cuite_fabriqu%C3%A9s_%C3%A0_Saint_Jean_du_bruel.Aveyron.France_pour_fromages_brebis-P%C3%A9rail_de_ferme_et_Roquefort.JPG",
+      "imageLicense": "Public domain",
+      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Vieux_moules_(faisselles)_terre_cuite_fabriqu%C3%A9s_%C3%A0_Saint_Jean_du_bruel.Aveyron.France_pour_fromages_brebis-P%C3%A9rail_de_ferme_et_Roquefort.JPG",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Vieux moules (faisselles) terre cuite fabriqués à Saint Jean du bruel.Aveyron.France pour fromages brebis-Pérail de ferme et Roquefort",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_126",
@@ -6384,12 +6315,11 @@
       "id": "imp1795269116123_127",
       "name": "Mousse coco",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_abCrUdriadwoWroQRrK5UMz_9kpIWuhXo1Up3KgI8Q&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Verrine_de_caill%C3%A9%2C_de_mangue%2C_mousse_coco_et_perles_de_pamplemousse.jpg/960px-Verrine_de_caill%C3%A9%2C_de_mangue%2C_mousse_coco_et_perles_de_pamplemousse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "lait de coco",
@@ -6420,10 +6350,16 @@
         "Incorporer le lait de  coco un fois frais"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:49:49.123Z"
+      "createdAt": "2026-11-21T13:49:49.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "traaf",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Verrine_de_caill%C3%A9,_de_mangue,_mousse_coco_et_perles_de_pamplemousse.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Verrine_de_caill%C3%A9,_de_mangue,_mousse_coco_et_perles_de_pamplemousse.jpg",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Verrine de caillé, de mangue, mousse coco et perles de pamplemousse",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_128",
@@ -6431,10 +6367,9 @@
       "category": "Apéritif",
       "time": 45,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmioZxEUN1ZDFFjSZg4MQsY9zjFjv-WM9LNA07IweGNA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://www.guydemarle.com/rails/active_storage/representations/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNUtWQWc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f1ced8076c54a90c18f5da9cc6d550e755f98e53/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCam9VWTI5dFltbHVaVjl2Y0hScGIyNXpld2c2QzNKbGMybDZaVWtpRFRZd01IZ3pPREJlQmpvR1JWUTZER2R5WVhacGRIbEpJZ3REWlc1MFpYSUdPd2RVT2dsamNtOXdTU0lRTmpBd2VETTRNQ3N3S3pBR093ZFUiLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--742eade4ff75bd4a937ab6b424a27ad234b94e62/mes-muffins-aux-courgettes.jpg",
+      "description": "",
       "ingredients": [
         [
           "farine",
@@ -6480,21 +6415,17 @@
         "Cuire au four pendant 25 min à 180°c"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "createdAt": "2026-11-21T13:49:48.123Z"
     },
     {
       "id": "imp1795269116123_129",
       "name": "Nems au poulet ou porc",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 20,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIylwXGYNHKgqkZ9OvxcotYQlJMHLRmQQL-wMTJsY5Xg&s",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "quart.de galette de riz",
@@ -6551,43 +6482,39 @@
         "Sortie de congeler 150  1 min a tester"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:47.123Z"
+      "createdAt": "2026-11-21T13:49:47.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594174
     },
     {
       "id": "imp1795269116123_130",
-      "name": "Nougat Montélimar",
+      "name": "Nougat montelimard",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQImYrAbDZh-QlKw2mLkmSE2DbKyHczccWMirqd7okImQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [],
       "steps": [
         "Voir pc"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:46.123Z"
+      "createdAt": "2026-11-21T13:49:46.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594166
     },
     {
       "id": "imp1795269116123_131",
       "name": "Nouilles crevettes au curry",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-a9ilWNYexPG7r_SL7cMCMaCLhCMWoK9VYkX3rFChqQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "crevettes",
@@ -6599,7 +6526,7 @@
         ],
         [
           "curry",
-          "3 CAC"
+          "3 cac"
         ],
         [
           "farine",
@@ -6610,23 +6537,22 @@
           "10 cl"
         ],
         [
-          "nuoc-mâm",
+          "nuoc mam",
           "2 cas"
         ],
         [
-          "portions de nouille aux œufs",
+          "portions de nouille aux oeufS",
           "3"
         ]
       ],
       "steps": [
-        "Décortiquer les crevettes et couper en petit des Émincés les oignons Faire revenir dans le wok crevettes et oignons dans un fond d'huile Lancer là. Cuisson des nouilles en parallèle Ajouter le mélange curry farine et 5 cl d'eau Laisser, épaissir, Ajouter les nouilles Ajouter lait de coco et nuoc-mâm Servir"
+        "Décortiquer  les crevettes et couper en petit  des Émincer l oignons Faire revenir dans le wok crevettes et oignons dans un fond d huile Lancer la.cuisson des nouilles en parallele Ajouter le melange curry farine et 5cl d eau Laisser épaissir Ajouter les nouilles Ajouter lait de coco et nuoc mam Servir"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:45.123Z"
+      "createdAt": "2026-11-21T13:49:45.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594211
     },
     {
       "id": "imp1795269116123_132",
@@ -6682,10 +6608,9 @@
       "category": "Plat",
       "time": 20,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUh3QoQAi_DkWKTzJyNikboeiH1AnyynXleL0Fq-gXNg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://www.cuisineactuelle.fr/imgre/fit/~1~cac~2018~09~25~e2ba0473-2426-4572-a432-74c7d497e064.jpeg/410x230/quality/80/crop-from/center/oeuf-cocotte-au-jambon.jpeg",
+      "description": "",
       "ingredients": [
         [
           "jambon blanc",
@@ -6717,11 +6642,9 @@
         "Enfourner les ramequins au bain marie et laissez cuire 6 à 8 min. Servir chaud avec des mouillettes de baguette grillées."
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:43.123Z"
+      "createdAt": "2026-11-21T13:49:43.123Z",
+      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/oeuf-cocotte-au-jambon-238695"
     },
     {
       "id": "imp1795269116123_134",
@@ -6729,10 +6652,9 @@
       "category": "Plat",
       "time": 95,
       "servings": 8,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUlI2qB3MwIJa37Gevmxw1F-bk2-UYBVMzfrvLkMR4cA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://assets.afcdn.com/recipe/20190827/96838_w1024h1024c1cx2100cy1400cxb4200cyb2800.jpg",
+      "description": "",
       "ingredients": [
         [
           "crevettes",
@@ -6800,21 +6722,18 @@
         "Mettre l'huile dans le plat et faire dorer les morceaux de poulet. Réserver Ajouter les calamars, les oignons,poivrons tout en remuant puis mettre les tomates, l'ail, le sel et le poivre. Laisser cuire 5 minutes en remuant avant d'incorporer le riz, le chorizo,le bouillon et le safran. laisser cuire environ 30-35 minutes Le riz va absorber le bouillon. 5 minutes  avant la fin mettre les moules A la fin de cuisson, positionner les crevettes le poulet couvrir et laisser reposer 5 minutes"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:49:42.123Z"
+      "createdAt": "2026-11-21T13:49:42.123Z",
+      "sourceUrl": "https://www.marmiton.org/recettes/recette_paella-fruits-de-mer-chorizo-et-poulet-de-patou_50730.aspx"
     },
     {
       "id": "imp1795269116123_135",
       "name": "Pain",
       "category": "Boulangerie",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnWTpEpNRU_hK_KbSMb45TG6dB903I4-3LLUzNe-dv2g&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pain_au_chocolat_Luc_Viatour.jpg/960px-Pain_au_chocolat_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "farine",
@@ -6838,11 +6757,17 @@
         "Pain de 170g"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:49:41.123Z"
+      "createdAt": "2026-11-21T13:49:41.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Luc Viatour",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Pain_au_chocolat_Luc_Viatour.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pain_au_chocolat_Luc_Viatour.jpg",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Pain au chocolat Luc Viatour",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_136",
@@ -6908,10 +6833,9 @@
       "category": "Dessert",
       "time": 90,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDAnEtYPy4yVNU-bA8gIbfp_vNeWB-qvlYTlX1gDmQbQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://assets.afcdn.com/recipe/20221011/135945_w1024h768c1cx1060cy707cxt115cyt94cxb2045cyb1326.jpg",
+      "description": "",
       "ingredients": [
         [
           "miel",
@@ -6974,22 +6898,19 @@
         "Il se garde une semaine, enveloppé dans du papier d'aluminium."
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:49:39.123Z"
+      "createdAt": "2026-11-21T13:49:39.123Z",
+      "sourceUrl": "https://www.marmiton.org/recettes/recette_pain-d-epices_11087.aspx"
     },
     {
       "id": "imp1795269116123_138",
       "name": "Pain de thon",
       "category": "Entrée",
       "time": 55,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMa5Zt9wi2FI99LykkYTIIJhoBOMrmYI3RMFeRXZOGIA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Plat_de_hrissa_et_de_thon_avec_de_ka_kissra%2C_Tunisie_2019.jpg/960px-Plat_de_hrissa_et_de_thon_avec_de_ka_kissra%2C_Tunisie_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "thon au naturel (soit 2x130g)",
@@ -7033,11 +6954,17 @@
         "Servir tiède ou froid avec un coulis de tomates et salade verte"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:38.123Z"
+      "createdAt": "2026-11-21T13:49:38.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Habib M'henni",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Plat_de_hrissa_et_de_thon_avec_de_ka_kissra,_Tunisie_2019.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Plat_de_hrissa_et_de_thon_avec_de_ka_kissra,_Tunisie_2019.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Plat de hrissa et de thon avec de ka kissra, Tunisie 2019",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_139",
@@ -7194,11 +7121,10 @@
       "name": "Panacotta",
       "category": "Dessert",
       "time": 135,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpH40-hIf5vzpKTiTd7Z32mrBdgp1uNpq21_s1l32ZdQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Panacotta%2C_Puffed_Barley%2C_Malted_Milk_Ice_Cream%2C_Corn_Rocks_Corriander_%2813348040723%29.jpg/960px-Panacotta%2C_Puffed_Barley%2C_Malted_Milk_Ice_Cream%2C_Corn_Rocks_Corriander_%2813348040723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Trop liquide",
@@ -7234,10 +7160,16 @@
         "Pour démouler tremper les verrines dans un bac d'eau chaude"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:49:35.123Z"
+      "createdAt": "2026-11-21T13:49:35.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Charles Haynes",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Panacotta,_Puffed_Barley,_Malted_Milk_Ice_Cream,_Corn_Rocks_Corriander_(13348040723).jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Panacotta,_Puffed_Barley,_Malted_Milk_Ice_Cream,_Corn_Rocks_Corriander_(13348040723).jpg",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Panacotta, Puffed Barley, Malted Milk Ice Cream, Corn Rocks Corriander (13348040723)",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_142",
@@ -7308,9 +7240,8 @@
       "category": "Dessert",
       "time": 90,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJgROSh7_gp5qNngoBSmbvDLsB55P2YdDIqgGA8pDktw&s=10",
-      "videoName": "",
+      "difficulty": "",
+      "image": "",
       "description": "Pour un tour de France des pâtisseries... n'oubliez pas l'étape du Paris-Brest facile, avec notre recette en photos et vidéo ! Vos papilles ne feront qu'un tour !",
       "ingredients": [
         [
@@ -7428,10 +7359,10 @@
         "Au moment du service, saupoudrer la surface du Paris-Brest de sucre glace, à l'aide d'une saupoudreuse. Puis dresser sur un plat de service."
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:49:33.123Z"
+      "createdAt": "2026-11-21T13:49:33.123Z",
+      "sourceUrl": "https://www.meilleurduchef.com/fr/recette/paris-brest.html",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594236
     },
     {
       "id": "imp1795269116123_144",
@@ -7439,10 +7370,9 @@
       "category": "Plat",
       "time": 50,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvR0Yz3tBLBNUozG4bNiowePnYSqgmLC3XmFlgMywueQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://img-3.journaldesfemmes.fr/rWA9WmwsexVdZ279rt5FxzLX068=/1500x/0e8bfecd78c0465988f39ee041151de2/ccmcms-jdf/39909994.jpg",
+      "description": "",
       "ingredients": [
         [
           "purée mousseline",
@@ -7486,9 +7416,6 @@
         "Parsemer de chapelure et mettre au four à mi hauteur à 210°c"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:32.123Z"
     },
@@ -7610,12 +7537,11 @@
       "id": "imp1795269116123_147",
       "name": "Pate à pizza",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4zZ0AxX4TH3ROK0Ecj8nHPNBJphHIn63Jpb03e859eA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "farine",
@@ -7647,10 +7573,9 @@
         "Four 200 20 minutes mi hauteur Ou 3 minutes au four à pizza à 250 Sans fumee Ou 6 minutes À 200 Cuisson 90 au lazer"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:49:29.123Z"
+      "createdAt": "2026-11-21T13:49:29.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594242
     },
     {
       "id": "imp1795269116123_148",
@@ -7720,14 +7645,13 @@
     },
     {
       "id": "imp1795269116123_149",
-      "name": "Pâte noisette",
+      "name": "Pate noisette",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5_AzTrNQQ2ZMQJJbYx9BZQVaBk-eW-Hwh-Zy-Dvm57A&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "noisette",
@@ -7743,17 +7667,16 @@
         ]
       ],
       "steps": [
-        "Faire torréfié à 180 pendanjusqu’àn",
+        "Faire torrefie à 180 pendant 10 min",
         "Passer au mixer",
-        "Intégrer le sucre et mixer jusqu à obtenir un début de pâte",
-        "Finir au petit robot pour transformer en pâte en intégrant l'huile"
+        "Intégrer le sucre et mixer jusqu a obtenir un début de pate",
+        "Finir au petit robot pour transformer en pate en intégrant l huile"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:27.123Z"
+      "createdAt": "2026-11-21T13:49:27.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594284
     },
     {
       "id": "imp1795269116123_150",
@@ -7761,10 +7684,9 @@
       "category": "Plat",
       "time": 10,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcA_fv0rH9lKHiJoR8MCJqFIbYJsHIeq4eYa2-PTlrGg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://www.galbani.fr/wp-content/uploads/2017/07/Image4.jpg",
+      "description": "",
       "ingredients": [
         [
           "pâtes",
@@ -7798,9 +7720,6 @@
         "Mélanger avec les oeufs sur feu doux puis saupoudrer de parmesan"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:26.123Z"
     },
@@ -7888,12 +7807,11 @@
       "id": "imp1795269116123_153",
       "name": "Paupiette  de porc",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWpRV9dC5IGI9Lgah6IswDj_awKmXudUqv8whXfbx20A&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "escalopes de porc",
@@ -7925,22 +7843,20 @@
         "Arrêter  à 65 degré"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 3.5,
-      "createdAt": "2026-11-21T13:49:23.123Z"
+      "createdAt": "2026-11-21T13:49:23.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594298
     },
     {
       "id": "imp1795269116123_154",
       "name": "Pesto",
       "category": "Sauce",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY1tqs2T0dekAQg89AYbbj14CG4fFR_6kuFADeV7u7vw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Pesto_pasta_-_Stierch.jpg/960px-Pesto_pasta_-_Stierch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "huie olive",
@@ -7978,10 +7894,16 @@
         "Mixer"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:49:22.123Z"
+      "createdAt": "2026-11-21T13:49:22.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Missvain",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Pesto_pasta_-_Stierch.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pesto_pasta_-_Stierch.jpg",
+      "imageLicense": "CC BY 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Pesto pasta - Stierch",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_155",
@@ -8060,12 +7982,11 @@
       "id": "imp1795269116123_157",
       "name": "Poisson à la catalane",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToJpLjKC1atQZxeyRcV39htCo_R1w-o6DIrJoHQo7YEw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "poisson",
@@ -8116,11 +8037,10 @@
         "Faire cuire le poisson avec un peu de chapelure et servir"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:49:19.123Z"
+      "createdAt": "2026-11-21T13:49:19.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594306
     },
     {
       "id": "imp1795269116123_158",
@@ -8226,12 +8146,11 @@
       "id": "imp1795269116123_160",
       "name": "Polenta gratinée",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGXiJq9BgmXmXu3bVUGxKRgWijCCOwVeEIDClFGogMHQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://www.lesfoodies.com/_recipeimage/208703/gratin-de-polenta-aux-fromages.jpg",
+      "description": "",
       "ingredients": [
         [
           "polenta",
@@ -8259,21 +8178,17 @@
         "La présenter coupée en carrés avec un plat en sauce ou une sauce tomate"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "createdAt": "2026-11-21T13:49:16.123Z"
     },
     {
       "id": "imp1795269116123_161",
       "name": "Pomme dauphine",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn0l107Nl6XsJxsr1he-FGAqZr9nRIszBtbeskFe9lIw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Th%C3%A9%C3%A2tre_de_l%27Op%C3%A9ra%2C_Tabarin%2C_op%C3%A9ra_en_deux_actes%2C_po%C3%A8me_de_M._Paul_Ferrier%2C_musique_de_M._%C3%89mile_Pessard_-_1._Le_cabaret_de_la_Pomme-de-Pin%2C_1er_acte%2C_d%C3%A9cor_de_M._Lavastre._2._La_place_Dauphine%2C_2e_acte%2C_d%C3%A9cor..._-_btv1b531181500.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "pomne de terre",
@@ -8305,11 +8220,17 @@
         "cuire directement dans la friteuse 3 minutes à 170 degrés"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:15.123Z"
+      "createdAt": "2026-11-21T13:49:15.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Toussaint, Henri (1849-1911). Dessinateur du modèle Fernique, Ph.. Graveur",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_de_l%27Op%C3%A9ra,_Tabarin,_op%C3%A9ra_en_deux_actes,_po%C3%A8me_de_M._Paul_Ferrier,_musique_de_M._%C3%89mile_Pessard_-_1._Le_cabaret_de_la_Pomme-de-Pin,_1er_acte,_d%C3%A9cor_de_M._Lavastre._2._La_place_Dauphine,_2e_acte,_d%C3%A9cor..._-_btv1b531181500.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_de_l%27Op%C3%A9ra,_Tabarin,_op%C3%A9ra_en_deux_actes,_po%C3%A8me_de_M._Paul_Ferrier,_musique_de_M._%C3%89mile_Pessard_-_1._Le_cabaret_de_la_Pomme-de-Pin,_1er_acte,_d%C3%A9cor_de_M._Lavastre._2._La_place_Dauphine,_2e_acte,_d%C3%A9cor..._-_btv1b531181500.jpg",
+      "imageLicense": "Public domain",
+      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_de_l%27Op%C3%A9ra,_Tabarin,_op%C3%A9ra_en_deux_actes,_po%C3%A8me_de_M._Paul_Ferrier,_musique_de_M._%C3%89mile_Pessard_-_1._Le_cabaret_de_la_Pomme-de-Pin,_1er_acte,_d%C3%A9cor_de_M._Lavastre._2._La_place_Dauphine,_2e_acte,_d%C3%A9cor..._-_btv1b531181500.jpg",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Théâtre de l'Opéra, Tabarin, opéra en deux actes, poème de M. Paul Ferrier, musique de M. Émile Pessard - 1. Le cabaret de la Pomme-de-Pin, 1er acte, décor de M. Lavastre. 2. La place Dauphine, 2e acte, décor... - btv1b531181500",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_162",
@@ -8342,10 +8263,9 @@
       "category": "Plat",
       "time": 55,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWnnh2VWrJ9QlXN6sYchReHX16GgW0jUO_kCpblmIe_A&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://www.aux-fourneaux.fr/wp-content/uploads/2014/09/Pommes-de-terre-a-la-lyonnaise-e1409570925504-620x300.jpg",
+      "description": "",
       "ingredients": [
         [
           "pommes de terre",
@@ -8379,9 +8299,6 @@
         "Verser la préparation dans un plat de service, réserver au chaud. Verser une cas de vinaigre dans la sauteuse et à l'aide d'une spatule récupérer les sucs de cuisson. Verser ce jus sur les pommes de terre et saupoudrer de persil haché avant de servir"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:49:13.123Z"
     },
@@ -8389,12 +8306,11 @@
       "id": "imp1795269116123_164",
       "name": "Porc laque",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXMMe0FmvrHBSf_m3Vb7p70A3bCo1szW5INzuwTS7VLA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Porc%2C_M.C._9854.jpg/960px-Porc%2C_M.C._9854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "porc",
@@ -8421,29 +8337,33 @@
         "C pret"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:49:12.123Z"
+      "createdAt": "2026-11-21T13:49:12.123Z",
+      "imageSearchState": "found",
+      "imageSearchRetryAt": 0,
+      "imageCredit": "Anonyme, sculpteur",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Porc,_M.C._9854.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Porc,_M.C._9854.jpg",
+      "imageLicense": "CC0",
+      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Porc, M.C. 9854"
     },
     {
       "id": "imp1795269116123_165",
       "name": "Potée des familles",
       "category": "Plat",
       "time": 210,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_RhoK0-tmzYEbilpDEO6pWnoYtsg1tWSMuUyNQy04w&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [],
       "steps": [],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 2.5,
-      "createdAt": "2026-11-21T13:49:11.123Z"
+      "createdAt": "2026-11-21T13:49:11.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594317
     },
     {
       "id": "imp1795269116123_166",
@@ -8509,10 +8429,9 @@
       "category": "Plat",
       "time": 25,
       "servings": 2,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx9F0acdeypFd2JNphjtW3Z2nlQRHImob9pffoPBcUOA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "blancs de poulets",
@@ -8548,22 +8467,20 @@
         "Cuire avec la sonde à 74 degre"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 3,
-      "createdAt": "2026-11-21T13:49:09.123Z"
+      "createdAt": "2026-11-21T13:49:09.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594397
     },
     {
       "id": "imp1795269116123_168",
       "name": "Praline",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQukeVNVjfTt3Vxv9UcrjWkjGTvwbVjUkinrn-GMmRquw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sparkling_praline_chocolate_%2811824705276%29.jpg/960px-Sparkling_praline_chocolate_%2811824705276%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "Voir pc",
@@ -8572,22 +8489,27 @@
       ],
       "steps": [],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:49:08.123Z"
+      "createdAt": "2026-11-21T13:49:08.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Ruth Hartnup from Vancouver, Canada",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sparkling_praline_chocolate_(11824705276).jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sparkling_praline_chocolate_(11824705276).jpg",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Sparkling praline chocolate (11824705276)",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_169",
       "name": "Prefou",
       "category": "Boulangerie",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGagJtCPTXt3H3cREkDQBqOxmg4_gGJIoKcO0IPrLr3Q&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pr%C3%A9fou.jpg/960px-Pr%C3%A9fou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "baguette de pain",
@@ -8613,11 +8535,17 @@
         "Remettre au four à 180 pendant 5 minutes"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:49:07.123Z"
+      "createdAt": "2026-11-21T13:49:07.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Thomon",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9fou.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9fou.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Préfou",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_170",
@@ -8677,11 +8605,10 @@
       "id": "imp1795269116123_171",
       "name": "Quenelles lyonnaises soufflées",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyJYwtgeXK_NJLZ2mIx-QNAy9WKG4NQ-GG0KTMRuGy0g&s=10",
-      "videoName": "",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://mitonner.fr/wp-content/uploads/2010/10/IMG_5783-450x337.jpg",
       "description": "10 quenelles",
       "ingredients": [],
       "steps": [
@@ -8699,10 +8626,8 @@
         "Imprimer la recette"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:49:05.123Z"
+      "createdAt": "2026-11-21T13:49:05.123Z",
+      "sourceUrl": "https://mitonner.fr/2010/10/15/quenelles-lyonnaises-soufflees/"
     },
     {
       "id": "imp1795269116123_172",
@@ -8817,12 +8742,11 @@
       "id": "imp1795269116123_174",
       "name": "Raviole foies gras",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUOxJs8hCNG3icKv8nCVdMMLBhF68URr1PRmL4Djk5w&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "Pate à pate",
@@ -8879,10 +8803,9 @@
         "À côté faire une sauce champignon"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:49:02.123Z"
+      "createdAt": "2026-11-21T13:49:02.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594384
     },
     {
       "id": "imp1795269116123_175",
@@ -8890,9 +8813,8 @@
       "category": "Plat",
       "time": 75,
       "servings": 3,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhLmOMVyjVWPIasEfFU1jzx3iEBgDyhobnsa9QxRzIKA&s=10",
-      "videoName": "",
+      "difficulty": "",
+      "image": "https://static.750g.com/images/600-600/f12eeece09ec126826a543adaceb1668/ravioles-du-dauphine.png",
       "description": "Voici la recette traditionnelle des ravioles du Dauphiné !",
       "ingredients": [
         [
@@ -8939,10 +8861,8 @@
         "Servir aussitôt avec le reste de comté râpé et éventuellement un peu de crème fraîche !"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:49:01.123Z"
+      "createdAt": "2026-11-21T13:49:01.123Z",
+      "sourceUrl": "https://www.750g.com/ravioles-du-dauphine-r35571.htm"
     },
     {
       "id": "imp1795269116123_176",
@@ -9050,11 +8970,10 @@
       "name": "Rhum arrangé clementine",
       "category": "Plat",
       "time": 3,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-nJvq8Q2kVmaT4VYGbtQl3hCtJVDz1LkbdcgoSdim0w&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "rhum  blanc",
@@ -9091,21 +9010,19 @@
         "Mettre tout dans la bouteille"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": true,
-      "noel": false,
-      "createdAt": "2026-11-21T13:48:58.123Z"
+      "createdAt": "2026-11-21T13:48:58.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594386
     },
     {
       "id": "imp1795269116123_179",
       "name": "Rillettes de sardine",
       "category": "Apéritif",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmyivq8ceZ9Hpt9cuCBHhZpInv8vogHFZVWOJWiHuHkQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://www.albertmenes.fr/modules/ybc_blog/views/img/bg-grey.png",
+      "description": "",
       "ingredients": [
         [
           "sardines",
@@ -9130,9 +9047,6 @@
         "Enfin, réservez votre préparation au frais pendant 1 heure"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:57.123Z"
     },
@@ -9216,12 +9130,11 @@
       "id": "imp1795269116123_183",
       "name": "Ris de veau",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkmr5X2sRB-M5q9k6gFVo94bHEbK-KglRJtirh6YvL0g&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ris_de_veau_et_d%27agneau_truff%C3%A9s.jpg/960px-Ris_de_veau_et_d%27agneau_truff%C3%A9s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "ris de veau 300g",
@@ -9243,11 +9156,17 @@
         "Servir avec une sauce morilles ou aux cèpes"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 3,
-      "createdAt": "2026-11-21T13:48:53.123Z"
+      "createdAt": "2026-11-21T13:48:53.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "nyaa_birdies_perch",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Ris_de_veau_et_d%27agneau_truff%C3%A9s.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Ris_de_veau_et_d%27agneau_truff%C3%A9s.jpg",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Ris de veau et d'agneau truffés",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_184",
@@ -9255,10 +9174,9 @@
       "category": "Plat",
       "time": 30,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6-qlyuhnUC4cYazVbRlDckNYkBVp4kz4FcLe4os4amQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://img-3.journaldesfemmes.fr/RdX6ZhN8XPbAobElt2egZQi11hk=/1500x/e3bbf2e440ea4914a56bc5427a8081f6/ccmcms-jdf/39904280.jpg",
+      "description": "",
       "ingredients": [
         [
           "riz spécial risotto",
@@ -9320,21 +9238,18 @@
         "Servez très chaud avec le reste du parmesan."
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:48:52.123Z"
+      "createdAt": "2026-11-21T13:48:52.123Z",
+      "sourceUrl": "https://cuisine.journaldesfemmes.fr/recette/313897-risotto-aux-champignons"
     },
     {
       "id": "imp1795269116123_185",
       "name": "Riz au lait",
       "category": "Dessert",
-      "time": 30,
+      "time": 0,
       "servings": 8,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRirNjohdPsWuKzXIfei6ml46X_Oju8-8qWvoPWMDvkog&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Bol_de_riz_au_lait.jpg/960px-Bol_de_riz_au_lait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "litre de lait",
@@ -9358,10 +9273,16 @@
         "Couler un caramel liquide dessus"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": true,
-      "noel": false,
-      "createdAt": "2026-11-21T13:48:51.123Z"
+      "createdAt": "2026-11-21T13:48:51.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "anonyme",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Bol_de_riz_au_lait.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_de_riz_au_lait.jpg",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Bol de riz au lait",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_186",
@@ -9455,33 +9376,30 @@
       "id": "imp1795269116123_188",
       "name": "Rognons autres recettes",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4KVuHj1FuL3gQu4KPLiYBlaY0oDMeuLiP1B9-fWp-lQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [],
       "steps": [
         "https://www.la-viande.fr/nos-recettes-viande/morceau/rognon",
         "https://recettes.de/rognons-de-porc"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:48:48.123Z"
+      "createdAt": "2026-11-21T13:48:48.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594434
     },
     {
       "id": "imp1795269116123_189",
       "name": "Rognons de porc à la moutarde",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPYXQDK8dwXeKYIwJjkFNvI_VGWuDCZ_87PFF1jb0cMw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "rognons de porc denervé",
@@ -9519,11 +9437,10 @@
         "un fois les rognons déglacé, verse la sauce moutarde dans la poêle C'est pret"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:48:47.123Z"
+      "createdAt": "2026-11-21T13:48:47.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594475
     },
     {
       "id": "imp1795269116123_190",
@@ -9600,12 +9517,11 @@
       "id": "imp1795269116123_192",
       "name": "Rouille",
       "category": "Sauce",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqtJKMWmap-X-_nMSF4KgjyXImEJPSNNMhsipGsxbO7Q&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Fort_Rouille_2008.jpg/960px-Fort_Rouille_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "huile",
@@ -9639,21 +9555,26 @@
         "sel poivre"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:48:44.123Z"
+      "createdAt": "2026-11-21T13:48:44.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "GTD Aquitaine",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Fort_Rouille_2008.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Rouille_2008.jpg",
+      "imageLicense": "Public domain",
+      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Fort_Rouille_2008.jpg",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Fort Rouille 2008",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_193",
       "name": "Sabodet",
       "category": "Charcuterie",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXrTPqN1TlHdyLD2_rFisLx2f33kl2Y0itscb7GoDhhA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lyon_5e_-_Rue_Tramassac_-_Daniel_%26_Denise_-_Sabodet.jpg/960px-Lyon_5e_-_Rue_Tramassac_-_Daniel_%26_Denise_-_Sabodet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [],
       "steps": [
         "lecochonetleboeuf - charcuterie et boucherie Recherche",
@@ -9678,31 +9599,36 @@
         "Nétiquette (charte de bonnes conduites)  Tous les Logos et Marques sont déposés, les commentaires sont sous la responsabilité de ceux qui les ont publiés. Tous droits réservés © - Enregistrement, reproduction et copie interdits Contact C.G.U. Objectifs Qui sommes nous?"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:48:43.123Z"
+      "createdAt": "2026-11-21T13:48:43.123Z",
+      "sourceUrl": "https://www.lecochonetleboeuf.fr/softbb_le-sabodet(-saucisson-de-tete-de-porc)_826_msg.html",
+      "imageSearchState": "found",
+      "imageCredit": "Romainbehar",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Lyon_5e_-_Rue_Tramassac_-_Daniel_%26_Denise_-_Sabodet.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lyon_5e_-_Rue_Tramassac_-_Daniel_%26_Denise_-_Sabodet.jpg",
+      "imageLicense": "CC0",
+      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Lyon 5e - Rue Tramassac - Daniel & Denise - Sabodet",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_194",
       "name": "Saint Jacques en persillade",
       "category": "Entrée",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbZO5BL2b9V7NV4U0b8mQTz9Rv689xez5oLV1_Wqp_Mg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [],
       "steps": [
         "Personnes crues dans les coquillages avec un beurre d escargot",
         "Cuisson direct 200 deg 8 minutes"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:48:42.123Z"
+      "createdAt": "2026-11-21T13:48:42.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594472
     },
     {
       "id": "imp1795269116123_195",
@@ -9897,55 +9823,47 @@
       "id": "imp1795269116123_200",
       "name": "Sauce foie gras champignons",
       "category": "Sauce",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
+      "difficulty": "",
       "image": "",
-      "videoName": "",
-      "description": "Vérifier si les quantités sont pour 2 ou 4\nC'est une sauce de nappage\nTester une sauce pure foie gras",
+      "description": "",
       "ingredients": [
         [
           "champignons",
-          "60g"
+          "200 g"
         ],
         [
           "foie gras",
-          "25 g"
+          "40 g"
         ],
         [
-          "crème",
-          "5 cl"
+          "creme",
+          "20 cl"
         ],
         [
           "échalote",
-          "1/2"
+          "1"
         ]
       ],
       "steps": [
-        "Faire blondir les échalotes dans du beurre dans une poêle",
-        "Ajouter ensuite les champignons",
-        "Ajouter la crème et ajouter le four gras",
-        "Saler poivrer"
+        "Faire blondir les échalotes dans du beurre dans une poêle Ajouter ensuite les champignon Réserver Dans une casserole faire chauffer la crème et ajouter le four gras Une fois fondu verser dans les champignons et maintenir à temperature Saler poivrer"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:36.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1798530145821
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594525
     },
     {
       "id": "imp1795269116123_201",
       "name": "Sauce forestiere",
       "category": "Sauce",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu3qVMm9CpbDtAfkOfXjej9moNk1xeilzT9YStXEkSRA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Filet_de_b%C5%93uf_sauce_foresti%C3%A8re%2C_crique_maison_et_l%C3%A9gumes.JPG/960px-Filet_de_b%C5%93uf_sauce_foresti%C3%A8re%2C_crique_maison_et_l%C3%A9gumes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "champignon",
@@ -9971,11 +9889,17 @@
         "Ajuster le sel"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:48:35.123Z"
+      "createdAt": "2026-11-21T13:48:35.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Benoît Prieur",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Filet_de_b%C5%93uf_sauce_foresti%C3%A8re,_crique_maison_et_l%C3%A9gumes.JPG",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Filet_de_b%C5%93uf_sauce_foresti%C3%A8re,_crique_maison_et_l%C3%A9gumes.JPG",
+      "imageLicense": "CC0",
+      "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Filet de bœuf sauce forestière, crique maison et légumes",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_202",
@@ -10016,12 +9940,11 @@
       "id": "imp1795269116123_203",
       "name": "Sauce nems",
       "category": "Sauce",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Z6AOig8z_l4KAJEUvHo6-mJsJ2pZdROX5In1b5TN0A&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "nuit man",
@@ -10046,11 +9969,10 @@
       ],
       "steps": [],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 4,
-      "createdAt": "2026-11-21T13:48:33.123Z"
+      "createdAt": "2026-11-21T13:48:33.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594538
     },
     {
       "id": "imp1795269116123_204",
@@ -10220,12 +10142,11 @@
       "id": "imp1795269116123_206",
       "name": "Saumon fumee",
       "category": "Entrée",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLUSSkUvetYMaKw6cW7X6vOGCoOFxotS6XZfzOldBoJw&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "saumon",
@@ -10245,26 +10166,23 @@
         "Parer le saumon en enlèvent les arrêtés,la peau",
         "Faire un saumon gravelax en mettant le saumon dans le melange sucre pendant 12 h au frigo",
         "Au matin soritr du frigo,rincer,et laisser sécher 18 heures au frigo",
-        "Fumer 5h  soit 2 lignes de serpentin",
+        "Fumer 5h",
         "Mettre sous film.et laisser reposer une.nuit au frigo"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": true,
-      "rating": 5,
-      "createdAt": "2026-11-21T13:48:30.123Z"
+      "createdAt": "2026-11-21T13:48:30.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594539
     },
     {
       "id": "imp1795269116123_207",
       "name": "Sauté de Porc aux olives et romarin et polenta",
       "category": "Plat",
-      "time": 30,
+      "time": 0,
       "servings": 2,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyzsDu3-3fcNBuKv_Rd6WCSm0KYloTGxvz8TOmz9iQVg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "https://p8.storage.canalblog.com/86/06/395199/22861200.jpg",
+      "description": "",
       "ingredients": [
         [
           "sauté de porc",
@@ -10319,9 +10237,6 @@
         "Ajouter la purée de tomates, le vin blanc, les olives, les herbes, sel, poivre et laisser mijoter une dizaine de minutes à feu doux"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
       "createdAt": "2026-11-21T13:48:29.123Z"
     },
@@ -10479,19 +10394,18 @@
       "favorite": true,
       "rating": 3.5,
       "createdAt": "2026-11-21T13:48:26.123Z",
-      "imageSearchState": "pending",
-      "imageSearchRetryAt": 1798545719564
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594612
     },
     {
       "id": "imp1795269116123_211",
       "name": "Sponge cake",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqXdTLjIuIscU7vVrNwR9x3E0xfSrd8mJ8BKCEckyMDQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Sponge_cake.jpg/960px-Sponge_cake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
       "ingredients": [
         [
           "oeuf",
@@ -10524,10 +10438,16 @@
         "Mettre au micro onde 45 secondes 1000 watt"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:48:25.123Z"
+      "createdAt": "2026-11-21T13:48:25.123Z",
+      "imageSearchState": "found",
+      "imageCredit": "Auteur Wikimedia Commons",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sponge_cake.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sponge_cake.jpg",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "imageProvider": "Wikimedia Commons",
+      "imageTitle": "Sponge cake",
+      "imageSearchRetryAt": 0
     },
     {
       "id": "imp1795269116123_212",
@@ -10656,12 +10576,11 @@
       "id": "imp1795269116123_214",
       "name": "Tagliatelles aux rognons moutarde",
       "category": "Plat",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXwt7Pmge9KyuNRFZSK9YAXo80f581Uad91ChkkS6Emg&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "Voir tagliatelles",
@@ -10674,10 +10593,9 @@
       ],
       "steps": [],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
-      "createdAt": "2026-11-21T13:48:22.123Z"
+      "createdAt": "2026-11-21T13:48:22.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594619
     },
     {
       "id": "imp1795269116123_215",
@@ -10985,12 +10903,11 @@
       "id": "imp1795269116123_220",
       "name": "Tartelette au pommes",
       "category": "Dessert",
-      "time": 30,
-      "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWXgJqh5pHkBPzgbspvaRD2REjBUs8e0S5g5HK2f6AvA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "time": 0,
+      "servings": 0,
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "pages feuilleté",
@@ -11013,22 +10930,20 @@
         "Préparer la compote Préparer les pommes garniture en lamelles Couper la pate feuilleté en carre puis en 6 parts égales Relever les bords Disposer la.compote Disposer les pommes Jaune d oeuf diluer sur la pate Beurre fondu sur les pommes Sucré roux par dessus"
       ],
       "favorite": false,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 3.5,
-      "createdAt": "2026-11-21T13:48:16.123Z"
+      "createdAt": "2026-11-21T13:48:16.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594621
     },
     {
       "id": "imp1795269116123_221",
       "name": "Tartelettes citrons",
       "category": "Dessert",
-      "time": 30,
+      "time": 0,
       "servings": 11,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOcO_A83k5RQUiV6zefJhJuJ0GA5F5wjLEguCyn-VZ7Q&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "pate sable",
@@ -11074,11 +10989,10 @@
         "Meringue. Monter les oeufs en neige et serrer en ajoutant le sucre"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:15.123Z"
+      "createdAt": "2026-11-21T13:48:15.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594693
     },
     {
       "id": "imp1795269116123_222",
@@ -11327,10 +11241,9 @@
       "category": "Dessert",
       "time": 20,
       "servings": 6,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxnumVY38sAi_78wMQk7F3ugMlNruSbpuaVIBQme3lKQ&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "oeufs",
@@ -11372,11 +11285,10 @@
         "- Saupoudrer de cacao non sucré."
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:09.123Z"
+      "createdAt": "2026-11-21T13:48:09.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594691
     },
     {
       "id": "imp1795269116123_228",
@@ -11514,12 +11426,11 @@
       "id": "imp1795269116123_231",
       "name": "Velouté de courgettes à la vache qui rit",
       "category": "Entrée",
-      "time": 30,
+      "time": 0,
       "servings": 4,
-      "difficulty": "Facile",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt0j0KoLYDN6fFrWGJtD4sEwvdyywowGf9inAm_UwStA&s=10",
-      "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "difficulty": "",
+      "image": "",
+      "description": "",
       "ingredients": [
         [
           "courgettes",
@@ -11545,11 +11456,10 @@
         "Servir bien frais"
       ],
       "favorite": true,
-      "weekend": false,
-      "training": false,
-      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:48:05.123Z"
+      "createdAt": "2026-11-21T13:48:05.123Z",
+      "imageSearchState": "not-found",
+      "imageSearchRetryAt": 1798653594692
     },
     {
       "id": "imp1795269116123_232",
@@ -11854,27 +11764,27 @@
           "à votre goût"
         ],
         [
-          "20g beurre",
+          "20g de beurre",
           "à votre goût"
         ],
         [
-          "400g saumon cru",
+          "400g de saumon cru",
           "à votre goût"
         ],
         [
-          "crème fraiche liquide 20cl",
+          "20cl de crème fraiche liquide",
           "à votre goût"
         ],
         [
-          "citron 1 cac",
+          "1 cas citron",
           "à votre goût"
         ],
         [
-          "persil 2cac",
+          "2cac de persil",
           "à votre goût"
         ],
         [
-          "sel  2 cac",
+          "2cac de sel",
           "à votre goût"
         ]
       ],
@@ -11892,9 +11802,6 @@
       ],
       "favorite": true,
       "weekend": false,
-      "training": false,
-      "noel": false,
-      "rating": 4,
       "createdAt": "2026-11-20T19:17:33.323Z"
     },
     {
