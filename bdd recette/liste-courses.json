@@ -167,6 +167,12 @@
       "name": "Bières",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1798658560025_ydd1i",
+      "name": "4 ppâtes feuilletées rectangulaires",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
   "initialTotal": 29,
