@@ -89,9 +89,15 @@
       "name": "4 pates feuilletées",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1798658262000_2be9a",
+      "name": "Mozza",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 15,
+  "initialTotal": 16,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
