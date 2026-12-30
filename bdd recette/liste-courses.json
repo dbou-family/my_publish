@@ -173,9 +173,15 @@
       "name": "4 pâtes feuilletées rectangulaires",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798658617578_v7bzt",
+      "name": "Vin blanc sauvignon",
+      "qty": "",
+      "category": "boissons"
     }
   ],
-  "initialTotal": 29,
+  "initialTotal": 30,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
