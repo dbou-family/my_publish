@@ -155,9 +155,15 @@
       "name": "Pain pour fromage",
       "qty": "",
       "category": "boulangerie"
+    },
+    {
+      "id": "item_1798658362110_da9un",
+      "name": "Pdt",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 26,
+  "initialTotal": 27,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
