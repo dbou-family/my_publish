@@ -53,6 +53,12 @@
       "name": "Dentifrice",
       "qty": "",
       "category": "hygiene-entretien"
+    },
+    {
+      "id": "item_1798658117160_fae46",
+      "name": "Crème +++",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
   "initialTotal": 11,
