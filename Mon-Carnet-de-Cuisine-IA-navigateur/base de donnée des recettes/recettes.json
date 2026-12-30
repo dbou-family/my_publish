@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:01:01.229Z",
+  "updatedAt": "2026-12-30T08:01:05.366Z",
   "recipes": [
     {
       "id": "r1798136903271",
@@ -9279,7 +9279,7 @@
         "Ajouter le sucre",
         "enfin ajouter le lait et un peu de vanille t laisser cuire 1h feu moyen"
       ],
-      "favorite": false,
+      "favorite": true,
       "weekend": false,
       "training": false,
       "noel": false,
