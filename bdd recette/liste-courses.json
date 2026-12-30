@@ -113,9 +113,15 @@
       "name": "Gruyère",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798658301990_le4t2",
+      "name": "Fromage frais",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 19,
+  "initialTotal": 20,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
