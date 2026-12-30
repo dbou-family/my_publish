@@ -95,9 +95,15 @@
       "name": "Mozza",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798658278412_z3qq0",
+      "name": "Jambon",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 16,
+  "initialTotal": 17,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
