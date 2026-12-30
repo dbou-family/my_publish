@@ -77,9 +77,15 @@
       "name": "Lait de coco",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1798658239068_5vcsb",
+      "name": "Crevettes",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 13,
+  "initialTotal": 14,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
