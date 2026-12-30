@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T07:59:02.511Z",
+  "updatedAt": "2026-12-30T08:00:44.945Z",
   "recipes": [
     {
       "id": "r1798136903271",
@@ -9274,8 +9274,10 @@
         ]
       ],
       "steps": [
-        "Faire bouillir la préparation pendant 50 minutes T4 puis laisser refroidir avant de servir",
-        "Couler un caramel liquide dessus"
+        "faire fondre le beurre",
+        "Ajouter le riz",
+        "Ajouter le sucre",
+        "enfin ajouter le lait et un peu de vanille t laisser cuire 1h feu moyen"
       ],
       "favorite": false,
       "weekend": false,
