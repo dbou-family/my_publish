@@ -47,6 +47,12 @@
       "name": "Crème +++",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798658145322_frwuw",
+      "name": "Maquereau",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
   "initialTotal": 11,
