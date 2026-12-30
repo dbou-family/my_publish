@@ -71,9 +71,15 @@
       "name": "Jus d'orange",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1798658227966_etrkg",
+      "name": "Lait de coco",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 12,
+  "initialTotal": 13,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
