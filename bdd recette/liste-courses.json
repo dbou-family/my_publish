@@ -167,9 +167,15 @@
       "name": "Bûches glacées x 3",
       "qty": "",
       "category": "surgeles"
+    },
+    {
+      "id": "item_1798658394677_14g2o",
+      "name": "Serviettes dorées",
+      "qty": "",
+      "category": "hygiene-entretien"
     }
   ],
-  "initialTotal": 28,
+  "initialTotal": 29,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
