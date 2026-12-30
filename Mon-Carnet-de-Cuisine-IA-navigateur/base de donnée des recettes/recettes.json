@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T07:55:50.334Z",
+  "updatedAt": "2026-12-30T07:59:02.511Z",
   "recipes": [
     {
       "id": "r1798136903271",
@@ -9245,11 +9245,12 @@
       "id": "imp1795269116123_185",
       "name": "Riz au lait",
       "category": "Dessert",
-      "time": 0,
-      "servings": 8,
-      "difficulty": "",
+      "time": 30,
+      "servings": 6,
+      "difficulty": "Facile",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Bol_de_riz_au_lait.jpg/960px-Bol_de_riz_au_lait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description": "",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "litre de lait",
@@ -9257,11 +9258,15 @@
         ],
         [
           "riz",
-          "150 g"
+          "100g"
         ],
         [
           "sucre",
-          "60 g"
+          "70 g"
+        ],
+        [
+          "beurre",
+          "30g"
         ],
         [
           "Quelques gouttes de vanille",
@@ -9273,16 +9278,10 @@
         "Couler un caramel liquide dessus"
       ],
       "favorite": false,
-      "createdAt": "2026-11-21T13:48:51.123Z",
-      "imageSearchState": "found",
-      "imageCredit": "anonyme",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Bol_de_riz_au_lait.jpg",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bol_de_riz_au_lait.jpg",
-      "imageLicense": "CC BY-SA 3.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "imageProvider": "Wikimedia Commons",
-      "imageTitle": "Bol de riz au lait",
-      "imageSearchRetryAt": 0
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2026-11-21T13:48:51.123Z"
     },
     {
       "id": "imp1795269116123_186",
