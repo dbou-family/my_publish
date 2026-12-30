@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:03:25.001Z",
+  "updatedAt": "2026-12-30T08:04:49.272Z",
   "recipes": [
     {
       "id": "r1798136903271",
@@ -632,9 +632,10 @@
       "category": "Plat",
       "time": 70,
       "servings": 4,
-      "difficulty": "",
-      "image": "https://cac.img.pmdstatic.net/fit/http.3A.2F.2Fprd2-bone-image.2Es3-website-eu-west-1.2Eamazonaws.2Ecom.2Fcac.2F2018.2F09.2F25.2F485bddce-2b60-4eab-937f-4848cc576ca0.2Ejpeg/410x230/quality/80/crop-from/center/blancs-de-poulet-sauce-miel-et-balsamique.jpeg",
-      "description": "",
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg4qhN0fRbrZjIO4smCDSBQWDFj2_CGqum9kyH4qGD0A&s=10",
+      "videoName": "",
+      "description": "Une délicieuse recette à partager.",
       "ingredients": [
         [
           "blancs de poulet",
@@ -685,9 +686,11 @@
         "Rajouter ensuite les 3 cas de crème fraiche et la maïzena et laisser sur feu doux 2 min jusqu'à obtention d'une sauce bien onctueuse."
       ],
       "favorite": true,
+      "weekend": false,
+      "training": false,
+      "noel": false,
       "rating": 5,
-      "createdAt": "2026-11-21T13:51:44.123Z",
-      "sourceUrl": "https://www.cuisineactuelle.fr/recettes/blancs-de-poulet-sauce-miel-et-balsamique-244246"
+      "createdAt": "2026-11-21T13:51:44.123Z"
     },
     {
       "id": "imp1795269116123_13",
