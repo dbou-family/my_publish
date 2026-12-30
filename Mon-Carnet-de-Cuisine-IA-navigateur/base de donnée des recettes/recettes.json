@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:05:41.618Z",
+  "updatedAt": "2026-12-30T12:12:42.276Z",
   "recipes": [
     {
       "id": "r1798136903271",
@@ -2072,7 +2072,7 @@
         "Eplucher les oignons et les émincer finement. Les faire revenir à feu doux dans une poêle avec l'huile jusqu'à ce qu'ils deviennent translucides.",
         "Ajouter le vin, sel, poivre et sucre. Mélanger régulièrement jusqu'à la réduction complète du vin. (Ne pas mettre le vin avant la cuisson des oignons car le vin à pour effet d'empêcher la cuisson des légumes!)"
       ],
-      "favorite": false,
+      "favorite": true,
       "rating": 5,
       "createdAt": "2026-11-21T13:51:18.123Z"
     },
