@@ -59,6 +59,12 @@
       "name": "Pop s/alcool 2 ou 3",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1798658198908_wmzcc",
+      "name": "Jus d'ananas",
+      "qty": "",
+      "category": "boissons"
     }
   ],
   "initialTotal": 11,
