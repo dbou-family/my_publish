@@ -131,9 +131,15 @@
       "name": "Bleu",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798658319147_sb1og",
+      "name": "St félicien",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 22,
+  "initialTotal": 23,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
