@@ -101,9 +101,15 @@
       "name": "Jambon",
       "qty": "",
       "category": "boucherie-poisson"
+    },
+    {
+      "id": "item_1798658289423_o5afi",
+      "name": "Filet mignon",
+      "qty": "",
+      "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 17,
+  "initialTotal": 18,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
