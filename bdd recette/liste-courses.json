@@ -25,12 +25,6 @@
       "category": "bricolage"
     },
     {
-      "id": "item_1798459539449_ohjax",
-      "name": "blanc",
-      "qty": "",
-      "category": "epicerie-salee"
-    },
-    {
       "id": "item_1798471147300_0w6kk",
       "name": "Pq",
       "qty": "",
@@ -181,7 +175,7 @@
       "category": "boucherie-poisson"
     }
   ],
-  "initialTotal": 30,
+  "initialTotal": 29,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
