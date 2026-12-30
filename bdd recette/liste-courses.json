@@ -65,9 +65,15 @@
       "name": "Jus d'ananas",
       "qty": "",
       "category": "boissons"
+    },
+    {
+      "id": "item_1798658206071_4rpqr",
+      "name": "Jus d'orange",
+      "qty": "",
+      "category": "boissons"
     }
   ],
-  "initialTotal": 11,
+  "initialTotal": 12,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
