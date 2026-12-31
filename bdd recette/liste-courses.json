@@ -185,9 +185,15 @@
       "name": "Collants",
       "qty": "",
       "category": "hygiene-entretien"
+    },
+    {
+      "id": "item_1798703486042_7pmwk",
+      "name": "Mandarines",
+      "qty": "",
+      "category": "fruits-legumes"
     }
   ],
-  "initialTotal": 31,
+  "initialTotal": 32,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
