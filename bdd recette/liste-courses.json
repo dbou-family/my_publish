@@ -53,9 +53,15 @@
       "name": "étirable",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1798837876258_cy0zc",
+      "name": "Oeufs",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 9,
+  "initialTotal": 10,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
