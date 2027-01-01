@@ -47,9 +47,15 @@
       "name": "Mandarines",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1798774647300_79t4f",
+      "name": "étirable",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 32,
+  "initialTotal": 9,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
