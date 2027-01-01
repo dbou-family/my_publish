@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:00:23.326Z",
+  "updatedAt": "2027-01-01T12:16:38.198Z",
   "recipes": [
     {
       "id": "r1798461252013",
@@ -148,14 +148,14 @@
     },
     {
       "id": "r1797152804237",
-      "name": "Feuilletés apéritif",
+      "name": "Feuilleté apéritif",
       "category": "Apéritif",
       "time": 60,
       "servings": 4,
       "difficulty": "Facile",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNRxh0WT24Uq24Mz59O3Q2TVUVFtgGk2_KA28tEQTrZg&s=10",
       "videoName": "feuilletté apero",
-      "description": "Une délicieuse recette à partager. de 30 pieces",
+      "description": "Une délicieuse recette à partager. De 30 pièces",
       "ingredients": [
         [
           "pâtes feuilletées",
@@ -178,20 +178,22 @@
           "à votre goût"
         ],
         [
-          "jambon gruyere",
+          "jambon gruyère",
           "à votre goût"
         ]
       ],
       "steps": [
-        "1. Déroulez la première pâte sur une plaque recouverte de papier cuisson. Étalez une fine couche de fromage frais, puis recouvrez avec la deuxième pâte.",
-        "2. Découpez des petits carrés directement sur la plaque, puis badigeonnez le dessus avec un jaune d’œuf mélangé à un peu de lait.",
-        "3. Garnissez-les sur place. Variez les garnitures selon vos envies !",
-        "4. Mes 4 garnitures:",
-        "- Saumon fumé — Fromage frais, saumon fumé et une pincée de thym",
-        "- Chèvre, noix et miel — Une rondelle de chèvre, un demi-cerneau de noix et un filet de miel par bouchée ( j’ajoute un filet de miel aussi à la fin de cuisson )",
-        "- Chorizo — Une fine rondelle par bouchée. Vous pouvez aussi choisir une autre charcuterie ou des olives.",
-        "- Pesto et mozzarella — Une petite cuillerée de pesto et un peu de mozzarella râpée",
-        "5- Enfournez dans un four préchauffé à 180 °C pendant 20 à 30 minutes, jusqu’à ce que les feuilletés soient bien dorés."
+        "1 Déroulez la première pâte sur une plaque recouverte de papier cuisson.",
+        "Étalez une fine couche de fromage frais, puis recouvrez avec la deuxième pâte.",
+        "Marquer à la roulette pour serrer la pâte",
+        "Découpez des petits carrés directement sur la plaque (dimension de la roulette)",
+        "Faire un marquage creux pour mettre la garniture au pilon",
+        "Piquer à la fourchette,",
+        "badigeonnez le dessus avec un jaune d’œuf mélangé à un peu de lait.",
+        "Garnissez-les sur place. Variez les garnitures selon vos envies !",
+        "Mes 4 garnitures – Saumon fumé — Fromage frais, saumon fumé et une pincée de thym (à mettre post cuisson). Chèvre, noix et miel — Une rondelle de chèvre, un demi-cerneau de noix et un filet de miel par bouchée (j’ajoute un filet de miel aussi à la fin de cuisson ). Chorizo — Une fine rondelle par bouchée. À mettre à mi-cuisson",
+        "- Pesto et mozzarella — Une petite cuillerée de pesto et un peu de mozzarella râpée-Jambon gruyère",
+        "5- Enfournez dans un four préchauffé à 180 °C pendant 25 minutes, jusqu’à ce que les feuilletés soient bien dorés."
       ],
       "favorite": true,
       "weekend": false,
