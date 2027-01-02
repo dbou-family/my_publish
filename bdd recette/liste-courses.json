@@ -19,12 +19,6 @@
       "category": "hygiene-entretien"
     },
     {
-      "id": "item_1798658145322_frwuw",
-      "name": "Maquereau",
-      "qty": "",
-      "category": "epicerie-salee"
-    },
-    {
       "id": "item_1798658509537_bsc08",
       "name": "Bières",
       "qty": "",
@@ -95,6 +89,12 @@
       "name": "ramen",
       "qty": "",
       "category": "epicerie-asiatique"
+    },
+    {
+      "id": "item_1797330513526_b0qm8",
+      "name": "cornichon",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
   "initialTotal": 17,
