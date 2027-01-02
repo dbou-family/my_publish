@@ -1,7 +1,57 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:16:38.198Z",
+  "updatedAt": "2027-01-02T11:46:21.188Z",
   "recipes": [
+    {
+      "id": "r1798890379380",
+      "name": "Pate sablée",
+      "category": "Dessert",
+      "time": 30,
+      "servings": 2,
+      "difficulty": "Facile",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgmzhFs8_AETES3I1LbFzJOQKxQU5BiK1Gd3XBIVoZoA&s=10",
+      "videoName": "",
+      "description": "Rentabilité:\n                Beurre 2.5€ les 250g soit 1€\n\t\tSucre 1€/k soit 0.1€\n\t\t250g de farine 1€/k soit 0.25€\n\t\tŒuf=0.2\n\t\tSoit 1.55 la pate de 450g   soit 3.44 au kilo\n\nMais le gout est 100 fois meilleur\nCette recette permet de faire 2 fonds de tarte\n\t\t\n\t\tLeclerc 5.5€/kilo     \n\t\tMarie 7.61€/kilo",
+      "ingredients": [
+        [
+          "beurre mou",
+          "100g"
+        ],
+        [
+          "sucre",
+          "100g"
+        ],
+        [
+          "farine",
+          "250g"
+        ],
+        [
+          "Pincée de sel",
+          "à votre goût"
+        ],
+        [
+          "œuf",
+          "1"
+        ]
+      ],
+      "steps": [
+        "Melanger au robot farine, sucre sel",
+        "Incorporer le beurre pommade",
+        "Incorporer l'œuf",
+        "Une fois le mélange sablée former  une boule de pate",
+        "Mettre au frais 30min",
+        "Prechauffer le four à 180",
+        "Precuire à blanc : Cuire 15 min",
+        "• Etape pour imperméabiliser le fond de tarte",
+        "dorer le fond de tarte avec de l'œuf entier si souhaité",
+        "Recuire 5 minutes"
+      ],
+      "favorite": false,
+      "weekend": false,
+      "training": false,
+      "noel": false,
+      "createdAt": "2027-01-02T11:46:19.381Z"
+    },
     {
       "id": "r1798461252013",
       "name": "Sushi",
