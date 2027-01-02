@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:28:32.089Z",
+  "updatedAt": "2027-01-02T12:40:00.673Z",
   "recipes": [
     {
       "id": "r1798890379380",
@@ -7660,14 +7660,14 @@
     },
     {
       "id": "imp1795269116123_147",
-      "name": "Pate à pizza",
+      "name": "Pâte à pizza",
       "category": "Plat",
       "time": 30,
       "servings": 4,
       "difficulty": "Facile",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4zZ0AxX4TH3ROK0Ecj8nHPNBJphHIn63Jpb03e859eA&s=10",
       "videoName": "",
-      "description": "Une délicieuse recette à partager.",
+      "description": "Truffa : hachis de champignons, huile de truffe\nNapolitaine : base tomate, thym, tomate, anchois, oignons\nMargarita : base tomate, tomate fromage\nRoyale : base tomate, champignons, olive, origan, jambon, fromage\n4 Fromages : base crème et fromages au choix\nTartiflettes : base crème, pomme de terre, oignons, lardons, reblochon\nChèvre : base tomate, chèvre, lardons et gruyère\nCourgette : base tomate, courgette, tomate, olives, champignons, fromage, thym",
       "ingredients": [
         [
           "farine",
@@ -7682,7 +7682,7 @@
           "2 cas"
         ],
         [
-          "d eau soit 52% de la part de farine",
+          "d'eau soit 52% de la part de farine",
           "220 g"
         ],
         [
@@ -7691,12 +7691,12 @@
         ],
         [
           "Levure boulangère",
-          "Non précisée"
+          "Non mentionnée"
         ]
       ],
       "steps": [
-        "Une fois la pate sortie de la machine à pain, degazer,  pétrir en ajoutant de la farine pour une pate élastique et plaquer",
-        "Four 200 20 minutes mi hauteur Ou 3 minutes au four à pizza à 250 Sans fumee Ou 6 minutes À 200 Cuisson 90 au lazer"
+        "Une fois la pâte sortie de la machine à pain, dégazer, pétrir en ajoutant de la farine pour une pâte élastique et plaquer",
+        "Four 200 20 minutes mi-hauteur Ou 3 minutes au four à pizza à 250 Sans fumée Ou 6 minutes À 200 Cuisson 90 au Lazer"
       ],
       "favorite": true,
       "weekend": false,
