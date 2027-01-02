@@ -83,9 +83,15 @@
       "name": "champignon",
       "qty": "",
       "category": "fruits-legumes"
+    },
+    {
+      "id": "item_1798891981721_jg9hd",
+      "name": "penne",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 14,
+  "initialTotal": 15,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
