@@ -95,9 +95,15 @@
       "name": "vinaigre de riz",
       "qty": "",
       "category": "epicerie-asiatique"
+    },
+    {
+      "id": "item_1798896280893_dcnqd",
+      "name": "ramen",
+      "qty": "",
+      "category": "epicerie-asiatique"
     }
   ],
-  "initialTotal": 16,
+  "initialTotal": 17,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
