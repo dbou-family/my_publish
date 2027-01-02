@@ -65,9 +65,15 @@
       "name": "Gouters",
       "qty": "",
       "category": "epicerie-sucree"
+    },
+    {
+      "id": "item_1798880232582_f45ul",
+      "name": "Beurre",
+      "qty": "",
+      "category": "cremerie"
     }
   ],
-  "initialTotal": 11,
+  "initialTotal": 12,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
