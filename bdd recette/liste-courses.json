@@ -83,9 +83,15 @@
       "name": "dauphine",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1798895894152_reqqo",
+      "name": "pomme noisette",
+      "qty": "",
+      "category": "surgeles"
     }
   ],
-  "initialTotal": 14,
+  "initialTotal": 15,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
