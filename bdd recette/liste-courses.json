@@ -89,9 +89,15 @@
       "name": "pomme noisette",
       "qty": "",
       "category": "surgeles"
+    },
+    {
+      "id": "item_1798896255092_a3shb",
+      "name": "vinaigre de riz",
+      "qty": "",
+      "category": "epicerie-asiatique"
     }
   ],
-  "initialTotal": 15,
+  "initialTotal": 16,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
