@@ -59,9 +59,15 @@
       "name": "Oeufs",
       "qty": "",
       "category": "cremerie"
+    },
+    {
+      "id": "item_1798878710409_sdw8n",
+      "name": "Gouters",
+      "qty": "",
+      "category": "epicerie-sucree"
     }
   ],
-  "initialTotal": 10,
+  "initialTotal": 11,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
