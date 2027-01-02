@@ -23,9 +23,15 @@
       "name": "ramen",
       "qty": "",
       "category": "epicerie-asiatique"
+    },
+    {
+      "id": "item_1798910114880_xzp82",
+      "name": "levure",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 17,
+  "initialTotal": 5,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
