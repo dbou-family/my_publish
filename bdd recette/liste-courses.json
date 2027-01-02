@@ -77,9 +77,15 @@
       "name": "penne",
       "qty": "",
       "category": "epicerie-salee"
+    },
+    {
+      "id": "item_1798895552040_gu18j",
+      "name": "dauphine",
+      "qty": "",
+      "category": "epicerie-salee"
     }
   ],
-  "initialTotal": 15,
+  "initialTotal": 14,
   "categoryMappings": {
     "brosse a dents": "hygiene-entretien",
     "calamar": "surgeles",
